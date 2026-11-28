@@ -1,13 +1,13 @@
 {
   "date": "2026-11-28",
-  "generatedAt": "2026-11-28T04:47:50.103Z",
+  "generatedAt": "2026-11-28T13:24:50.836Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 259,
-    "afterFilter": 37,
-    "selected": 6,
-    "domesticSelected": 3,
-    "domesticRatio": 50,
+    "totalCollected": 268,
+    "afterFilter": 53,
+    "selected": 8,
+    "domesticSelected": 5,
+    "domesticRatio": 63,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 4524
+        "ms": 2853
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 779
+        "ms": 701
       },
       {
         "id": "weibo",
@@ -37,17 +37,17 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 802
+        "ms": 562
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 9,
+        "count": 8,
         "error": null,
         "httpStatus": 200,
-        "ms": 543
+        "ms": 323
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 613
+        "ms": 430
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 937
+        "ms": 700
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 20,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 879
+        "ms": 666
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 921
+        "ms": 657
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1722
+        "ms": 1065
       }
     ],
     "ai": {
@@ -108,27 +108,97 @@
     "totalSources": 9
   },
   "mustEat": [
+    "22aad8b3c79e9bef",
     "b8e9c9115b81f99c",
-    "c1e6c760bc0c8b79"
+    "0bca4d4d606918b5"
   ],
   "sections": {
-    "life": [],
+    "life": [
+      "b8e9c9115b81f99c"
+    ],
     "romance": [
-      "615a5732aa815e63"
+      "1d040b6aaec00aa3"
     ],
     "oddity": [
-      "61d10b387c227ff1"
+      "a64a6879ed3e2d2f"
     ],
     "twist": [],
     "entertainment": [],
     "overseas": [
-      "c1e6c760bc0c8b79",
-      "d941e6c99f12d15c",
-      "1eb1a7ddd6d3882b"
+      "0bca4d4d606918b5",
+      "6939fd9ff2ee3f56",
+      "9aaba8df8bea0a4b"
     ]
   },
-  "events": [],
+  "events": [
+    {
+      "id": "ev-242529dfc8",
+      "title": "司机捡手机要100元辛苦费 乘客报警",
+      "sources": [
+        "toutiao",
+        "baidu"
+      ],
+      "fact": {
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
+        "mediaCount": 0,
+        "platformCount": 2
+      },
+      "timeline": [
+        {
+          "at": "2026-11-28T13:24:43.103Z",
+          "title": "司机捡手机要100元辛苦费 乘客报警",
+          "source": "今日头条·热榜",
+          "url": "https://www.toutiao.com/trending/7713077666341995034/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713077666341995034%22%2C%22hot_board_impr_id%22%3A%222026112821244282D3FCF05584EC4DD465%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8F%B8%E6%9C%BA%E6%8D%A1%E6%89%8B%E6%9C%BA%E8%A6%81100%E5%85%83%E8%BE%9B%E8%8B%A6%E8%B4%B9+%E4%B9%98%E5%AE%A2%E6%8A%A5%E8%AD%A6%22%7D&rank=&style_id=40132&topic_id=7713077666341995034",
+          "kind": "platform"
+        },
+        {
+          "at": "2026-11-28T13:24:45.229Z",
+          "title": "司机捡手机要100元辛苦费 乘客报警",
+          "source": "百度热搜",
+          "url": "https://m.baidu.com/s?word=%E5%8F%B8%E6%9C%BA%E6%8D%A1%E6%89%8B%E6%9C%BA%E8%A6%81100%E5%85%83%E8%BE%9B%E8%8B%A6%E8%B4%B9+%E4%B9%98%E5%AE%A2%E6%8A%A5%E8%AD%A6&sa=fyb_news",
+          "kind": "platform"
+        }
+      ],
+      "itemId": "d5fc9f5ce399f155"
+    }
+  ],
   "items": [
+    {
+      "id": "22aad8b3c79e9bef",
+      "title": "下周有的地方还能到30℃？全国多地气温将迎来大回暖",
+      "originalTitle": null,
+      "summary": "虽然早就知道接下来这波大回暖会很猛，但没想到会凶猛到这个程度！看12月初的形势场图，代表副热带高压范围的588线都顶到江南了，甚至副热带高压核心区的592线直接囊括了海南岛和广东沿海。",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739359.shtml",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "story",
+      "publishedAt": "2026-11-28T11:27:09.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 80,
+      "ruleScore": 80,
+      "eventId": "ev-e410bbf216"
+    },
     {
       "id": "b8e9c9115b81f99c",
       "title": "女人真的会30如狼吗",
@@ -139,7 +209,7 @@
       "category": "family",
       "topicClass": "family",
       "contentLevel": "story",
-      "publishedAt": "2026-11-28T04:47:41.102Z",
+      "publishedAt": "2026-11-28T13:24:43.072Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -164,16 +234,16 @@
       "eventId": "ev-ef261f8b6c"
     },
     {
-      "id": "c1e6c760bc0c8b79",
-      "title": "Jennifer Lawrence wore over $22,000 in jewelry with this $59 T-shirt",
+      "id": "0bca4d4d606918b5",
+      "title": "Charlie Sheen’s longtime friend Alan Ruck shares rare glimpse into actor’s rocky sobriety journey",
       "originalTitle": null,
-      "summary": "The A-lister's wardrobe essential just got a price slash.",
-      "url": "https://pagesix.com/2026/11/27/style/jennifer-lawrences-leset-margo-tee-is-on-sale-for-black-friday/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2F150229390.jpg?quality%3D90%26strip%3Dall",
+      "summary": "Ruck co-starred with Sheen on two seasons of \"Spin City.\"",
+      "url": "https://pagesix.com/2026/11/28/celebrity-news/charlie-sheens-pal-alan-ruck-shares-glimpse-into-actors-sobriety/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2F2026-funny-thing-happened-way-148817074.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-11-28T04:33:16.000Z",
+      "publishedAt": "2026-11-28T12:07:00.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -195,19 +265,19 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-7771a111af"
+      "eventId": "ev-1d2d44840d"
     },
     {
-      "id": "615a5732aa815e63",
-      "title": "曝徐嘉余王冰冰结婚了",
+      "id": "1d040b6aaec00aa3",
+      "title": "结婚千万不能找同村的",
       "originalTitle": null,
       "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%BE%90%E5%98%89%E4%BD%99%E7%8E%8B%E5%86%B0%E5%86%B0%E7%BB%93%E5%A9%9A%E4%BA%86%23&t=31&band_rank=27&Refer=top",
+      "url": "https://s.weibo.com/weibo?q=%E7%BB%93%E5%A9%9A%E5%8D%83%E4%B8%87%E4%B8%8D%E8%83%BD%E6%89%BE%E5%90%8C%E6%9D%91%E7%9A%84&t=31&band_rank=27&Refer=top",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-11-28T04:47:41.023Z",
+      "publishedAt": "2026-11-28T13:24:42.965Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "weibo",
@@ -229,19 +299,19 @@
       "translated": false,
       "score": 65,
       "ruleScore": 65,
-      "eventId": "ev-20c2bceda7"
+      "eventId": "ev-66fa46392d"
     },
     {
-      "id": "61d10b387c227ff1",
-      "title": "地铁上，两名女子怀疑大爷偷拍，双方爆发冲突！民警现场检查手机并无偷拍证据！",
+      "id": "a64a6879ed3e2d2f",
+      "title": "杭州居然默默跌到全国第四了……",
       "originalTitle": null,
       "summary": "",
-      "url": "https://bbs.hupu.com/644242415.html",
+      "url": "https://bbs.hupu.com/644226938.html",
       "image": "",
       "category": "oddity",
-      "topicClass": "scene",
+      "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-11-28T04:47:41.102Z",
+      "publishedAt": "2026-11-28T13:24:43.072Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -261,21 +331,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 59,
-      "ruleScore": 59,
-      "eventId": "ev-f36f9c1a28"
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-8d3d32963c"
     },
     {
-      "id": "d941e6c99f12d15c",
-      "title": "The Oura Ring 5 is on sale for its lowest price ever this Black Friday",
+      "id": "6939fd9ff2ee3f56",
+      "title": "Bob Newhart faced $6M lawsuit threat after trying to quit hit sitcom: book",
       "originalTitle": null,
-      "summary": "It's the first time the newest wearable is marked down.",
-      "url": "https://pagesix.com/2026/11/27/style/this-oura-ring-5-deal-is-its-lowest-price-ever-for-black-friday/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2Foura-ring-5-bfcm.jpg?quality%3D90%26strip%3Dall%261795814355%261795814355",
+      "summary": "\"I don't have $6 million,\" the comedian later admitted. \"And my wife wouldn't lend me any of her money.\"",
+      "url": "https://pagesix.com/2026/11/28/celebrity-news/bob-newhart-faced-6m-lawsuit-threat-from-cbs-after-trying-to-quit-hit-sitcom/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2Fbob-newhart-attends-backstage-creations-150251057.jpg?w%3D683",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-11-28T03:05:28.000Z",
+      "publishedAt": "2026-11-28T09:08:35.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -297,19 +367,19 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-45f1f880c0"
+      "eventId": "ev-3cb8fae3ce"
     },
     {
-      "id": "1eb1a7ddd6d3882b",
-      "title": "Sheri's Ranch Brothel Worker Alice Little Says She's Playing 'GTA VI' with Clients",
+      "id": "9aaba8df8bea0a4b",
+      "title": "November 2026 Hot Shots ... A Little Something To Gobble Up!",
       "originalTitle": null,
-      "summary": "\"Grand Theft Auto VI\" fans are combining the game's provocative nature with real intimacy, apparently ... because a brothel employee tells us she's getting a ton of requests to game with clients.",
-      "url": "https://www.tmz.com/2026/11/27/grand-theft-auto-vi-played-at-sheris-ranch/",
+      "summary": "FEAST YOUR EYES! November was nothing short of thong bikinis, busty sports bras, and polka dot swimwear ... The girlies were not playin' and they came to slay all month long! The question is: have YOU come to play?!",
+      "url": "https://www.tmz.com/2026/11/28/november-2026-hot-shots/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-11-27T22:30:49.000Z",
+      "publishedAt": "2026-11-28T08:45:11.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -331,7 +401,42 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-d009262ace"
+      "eventId": "ev-4c5ffbf436"
+    },
+    {
+      "id": "d5fc9f5ce399f155",
+      "title": "司机捡手机要100元辛苦费 乘客报警",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7713077666341995034/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713077666341995034%22%2C%22hot_board_impr_id%22%3A%222026112821244282D3FCF05584EC4DD465%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8F%B8%E6%9C%BA%E6%8D%A1%E6%89%8B%E6%9C%BA%E8%A6%81100%E5%85%83%E8%BE%9B%E8%8B%A6%E8%B4%B9+%E4%B9%98%E5%AE%A2%E6%8A%A5%E8%AD%A6%22%7D&rank=&style_id=40132&topic_id=7713077666341995034",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/7b42ea7a25344b7299d86e63c5697c4f~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1798416000&x-signature=oy5aWAh1TFZVjGZ7rMF7bOzFGr4%3D",
+      "category": "oddity",
+      "topicClass": "scene",
+      "contentLevel": "headline",
+      "publishedAt": "2026-11-28T13:24:43.103Z",
+      "timeBasis": "fetch",
+      "heat": 243808,
+      "sourceId": "toutiao",
+      "sourceName": "今日头条·热榜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.toutiao.com/",
+      "fact": {
+        "platformCount": 2,
+        "platformSources": [
+          "toutiao",
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 60,
+      "ruleScore": 60,
+      "eventId": "ev-242529dfc8"
     }
   ]
 }
