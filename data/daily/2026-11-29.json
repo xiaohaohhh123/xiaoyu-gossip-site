@@ -1,0 +1,409 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-28T20:28:41.731Z",
+  "timezone": "Asia/Shanghai",
+  "meta": {
+    "totalCollected": 268,
+    "afterFilter": 52,
+    "selected": 8,
+    "domesticSelected": 5,
+    "domesticRatio": 63,
+    "sources": [
+      {
+        "id": "baidu",
+        "name": "百度热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 51,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 2989
+      },
+      {
+        "id": "toutiao",
+        "name": "今日头条·热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 50,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1212
+      },
+      {
+        "id": "weibo",
+        "name": "微博热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1266
+      },
+      {
+        "id": "pagesix",
+        "name": "Page Six",
+        "group": "overseas",
+        "ok": true,
+        "count": 10,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1108
+      },
+      {
+        "id": "tmz",
+        "name": "TMZ",
+        "group": "overseas",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1171
+      },
+      {
+        "id": "zhihu",
+        "name": "知乎热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1457
+      },
+      {
+        "id": "hupu",
+        "name": "虎扑热帖",
+        "group": "cn",
+        "ok": true,
+        "count": 29,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1401
+      },
+      {
+        "id": "douyin",
+        "name": "抖音热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1438
+      },
+      {
+        "id": "chinanews-society",
+        "name": "中国新闻网·社会",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1957
+      }
+    ],
+    "ai": {
+      "applied": false,
+      "reason": "disabled(no DEEPSEEK_API_KEY)"
+    },
+    "okSources": 9,
+    "totalSources": 9
+  },
+  "mustEat": [
+    "c493e9a8b14c5395",
+    "22aad8b3c79e9bef",
+    "6edbba45f751aa90"
+  ],
+  "sections": {
+    "life": [
+      "7dc03f1ade9d7eac"
+    ],
+    "romance": [
+      "72679350618f5928"
+    ],
+    "oddity": [
+      "22aad8b3c79e9bef",
+      "a64a6879ed3e2d2f"
+    ],
+    "twist": [],
+    "entertainment": [],
+    "overseas": [
+      "6edbba45f751aa90",
+      "3ff7402d5f3a6d05",
+      "a77e06e3066c705e"
+    ]
+  },
+  "events": [],
+  "items": [
+    {
+      "id": "c493e9a8b14c5395",
+      "title": "对象被公司一个中年总助骚扰，怎么办",
+      "originalTitle": null,
+      "summary": "我对象入职不到一个月，现在还在试用期，做电商运营助理，半个月前，中午食堂吃饭，她总助就在楼下吃饭的时候，借机问我对象要不要去其它地方吃饭，我对象拒绝后，立马和我说了，我当时就觉得不对劲，后面想让我对象告诉这个总助，她有对象，但是感觉有点小题大做，后面这段时间，这个总助总是隔三差五工作APP上问我对象，要不要工作上的帮助，我怕我对象觉得我太敏感，还说可能是长辈对晚辈，但是今天发生的事情，我对象完全看出猫腻了，具体事情在我和她的聊天截图中，小弟刚毕业，这种职场上的事情应该怎么处理，我对象说她干到年前可能也不想干了。",
+      "url": "https://bbs.hupu.com/644271457.html",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "story",
+      "publishedAt": "2026-11-28T20:28:33.877Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 88,
+      "ruleScore": 88,
+      "eventId": "ev-9a584f39ed"
+    },
+    {
+      "id": "22aad8b3c79e9bef",
+      "title": "下周有的地方还能到30℃？全国多地气温将迎来大回暖",
+      "originalTitle": null,
+      "summary": "虽然早就知道接下来这波大回暖会很猛，但没想到会凶猛到这个程度！看12月初的形势场图，代表副热带高压范围的588线都顶到江南了，甚至副热带高压核心区的592线直接囊括了海南岛和广东沿海。",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739359.shtml",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "story",
+      "publishedAt": "2026-11-28T11:27:09.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 77,
+      "ruleScore": 77,
+      "eventId": "ev-e410bbf216"
+    },
+    {
+      "id": "6edbba45f751aa90",
+      "title": "We found all the best extended Black Friday Ugg deals, starting at under $80",
+      "originalTitle": null,
+      "summary": "From platform styles to classic slippers, deals like this don't come around very often.",
+      "url": "https://pagesix.com/style/black-friday-uggs-deals-sales-2026/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2Fugg-sale.jpg?quality%3D90%26strip%3Dall",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-11-28T19:51:38.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-bfd7879062"
+    },
+    {
+      "id": "7dc03f1ade9d7eac",
+      "title": "业主16个月不交物业费被起诉",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7712321209316196415/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712321209316196415%22%2C%22hot_board_impr_id%22%3A%222026112904283374CDBEF5316F71DF5D97%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%9A%E4%B8%BB16%E4%B8%AA%E6%9C%88%E4%B8%8D%E4%BA%A4%E7%89%A9%E4%B8%9A%E8%B4%B9%E8%A2%AB%E8%B5%B7%E8%AF%89%22%7D&rank=&style_id=40132&topic_id=7712321209316196415",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/7e347239e9cd44a1ac91d453a440aee2~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1798416000&x-signature=I879qZSsFQLnAAVv96qHjZA%2By9M%3D",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-11-28T20:28:33.682Z",
+      "timeBasis": "fetch",
+      "heat": 273426,
+      "sourceId": "toutiao",
+      "sourceName": "今日头条·热榜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.toutiao.com/",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "toutiao"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 59,
+      "ruleScore": 59,
+      "eventId": "ev-890b12af42"
+    },
+    {
+      "id": "72679350618f5928",
+      "title": "婚后最舒服的家庭结构",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644227093.html",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-11-28T20:28:33.877Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 65,
+      "ruleScore": 65,
+      "eventId": "ev-ef54fb6f19"
+    },
+    {
+      "id": "a64a6879ed3e2d2f",
+      "title": "杭州居然默默跌到全国第四了……",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644226938.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-11-28T20:28:33.877Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-8d3d32963c"
+    },
+    {
+      "id": "3ff7402d5f3a6d05",
+      "title": "NBC under fire for airing ‘inappropriate’ ‘Rocky Horror Show’ performance during Macy’s Thanksgiving Day Parade",
+      "originalTitle": null,
+      "summary": "A number of viewers took to X to air their grievances.",
+      "url": "https://pagesix.com/2026/11/28/entertainment/nbc-under-fire-for-airing-racy-rocky-horror-show-performance-during-macys-thanksgiving-day-parade/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2Fnbc-fire-airing-risqu-rocky-150288199.jpg?w%3D1024",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-11-28T19:32:24.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-1b1d28761c"
+    },
+    {
+      "id": "a77e06e3066c705e",
+      "title": "Chrisean Rock Reveals She’s Pregnant With Her Second Child",
+      "originalTitle": null,
+      "summary": "Chrisean Rock has revealed that she is pregnant with her second child after taking two pregnancy tests ... and claims that ex-fiancé Blueface is the father.",
+      "url": "https://www.tmz.com/2026/11/28/chrisean-rock-pregnant/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-11-28T17:51:37.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-1e8962ab07"
+    }
+  ]
+}

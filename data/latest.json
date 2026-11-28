@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T13:24:50.836Z",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-28T20:28:41.731Z",
   "timezone": "Asia/Shanghai",
   "meta": {
     "totalCollected": 268,
-    "afterFilter": 53,
+    "afterFilter": 52,
     "selected": 8,
     "domesticSelected": 5,
     "domesticRatio": 63,
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 2853
+        "ms": 2989
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 701
+        "ms": 1212
       },
       {
         "id": "weibo",
@@ -37,17 +37,17 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 562
+        "ms": 1266
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 8,
+        "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 323
+        "ms": 1108
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 430
+        "ms": 1171
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 700
+        "ms": 1457
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 666
+        "ms": 1401
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 657
+        "ms": 1438
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1065
+        "ms": 1957
       }
     ],
     "ai": {
@@ -108,63 +108,65 @@
     "totalSources": 9
   },
   "mustEat": [
+    "c493e9a8b14c5395",
     "22aad8b3c79e9bef",
-    "b8e9c9115b81f99c",
-    "0bca4d4d606918b5"
+    "6edbba45f751aa90"
   ],
   "sections": {
     "life": [
-      "b8e9c9115b81f99c"
+      "7dc03f1ade9d7eac"
     ],
     "romance": [
-      "1d040b6aaec00aa3"
+      "72679350618f5928"
     ],
     "oddity": [
+      "22aad8b3c79e9bef",
       "a64a6879ed3e2d2f"
     ],
     "twist": [],
     "entertainment": [],
     "overseas": [
-      "0bca4d4d606918b5",
-      "6939fd9ff2ee3f56",
-      "9aaba8df8bea0a4b"
+      "6edbba45f751aa90",
+      "3ff7402d5f3a6d05",
+      "a77e06e3066c705e"
     ]
   },
-  "events": [
+  "events": [],
+  "items": [
     {
-      "id": "ev-242529dfc8",
-      "title": "司机捡手机要100元辛苦费 乘客报警",
-      "sources": [
-        "toutiao",
-        "baidu"
-      ],
+      "id": "c493e9a8b14c5395",
+      "title": "对象被公司一个中年总助骚扰，怎么办",
+      "originalTitle": null,
+      "summary": "我对象入职不到一个月，现在还在试用期，做电商运营助理，半个月前，中午食堂吃饭，她总助就在楼下吃饭的时候，借机问我对象要不要去其它地方吃饭，我对象拒绝后，立马和我说了，我当时就觉得不对劲，后面想让我对象告诉这个总助，她有对象，但是感觉有点小题大做，后面这段时间，这个总助总是隔三差五工作APP上问我对象，要不要工作上的帮助，我怕我对象觉得我太敏感，还说可能是长辈对晚辈，但是今天发生的事情，我对象完全看出猫腻了，具体事情在我和她的聊天截图中，小弟刚毕业，这种职场上的事情应该怎么处理，我对象说她干到年前可能也不想干了。",
+      "url": "https://bbs.hupu.com/644271457.html",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "story",
+      "publishedAt": "2026-11-28T20:28:33.877Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
       "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
         "key": "platform",
         "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
-        "mediaCount": 0,
-        "platformCount": 2
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
       },
-      "timeline": [
-        {
-          "at": "2026-11-28T13:24:43.103Z",
-          "title": "司机捡手机要100元辛苦费 乘客报警",
-          "source": "今日头条·热榜",
-          "url": "https://www.toutiao.com/trending/7713077666341995034/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713077666341995034%22%2C%22hot_board_impr_id%22%3A%222026112821244282D3FCF05584EC4DD465%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8F%B8%E6%9C%BA%E6%8D%A1%E6%89%8B%E6%9C%BA%E8%A6%81100%E5%85%83%E8%BE%9B%E8%8B%A6%E8%B4%B9+%E4%B9%98%E5%AE%A2%E6%8A%A5%E8%AD%A6%22%7D&rank=&style_id=40132&topic_id=7713077666341995034",
-          "kind": "platform"
-        },
-        {
-          "at": "2026-11-28T13:24:45.229Z",
-          "title": "司机捡手机要100元辛苦费 乘客报警",
-          "source": "百度热搜",
-          "url": "https://m.baidu.com/s?word=%E5%8F%B8%E6%9C%BA%E6%8D%A1%E6%89%8B%E6%9C%BA%E8%A6%81100%E5%85%83%E8%BE%9B%E8%8B%A6%E8%B4%B9+%E4%B9%98%E5%AE%A2%E6%8A%A5%E8%AD%A6&sa=fyb_news",
-          "kind": "platform"
-        }
-      ],
-      "itemId": "d5fc9f5ce399f155"
-    }
-  ],
-  "items": [
+      "reversal": false,
+      "translated": false,
+      "score": 88,
+      "ruleScore": 88,
+      "eventId": "ev-9a584f39ed"
+    },
     {
       "id": "22aad8b3c79e9bef",
       "title": "下周有的地方还能到30℃？全国多地气温将迎来大回暖",
@@ -195,55 +197,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 80,
-      "ruleScore": 80,
+      "score": 77,
+      "ruleScore": 77,
       "eventId": "ev-e410bbf216"
     },
     {
-      "id": "b8e9c9115b81f99c",
-      "title": "女人真的会30如狼吗",
+      "id": "6edbba45f751aa90",
+      "title": "We found all the best extended Black Friday Ugg deals, starting at under $80",
       "originalTitle": null,
-      "summary": "我跟老婆都30了，原先一般一周打两三次球，这周不知道怎么了欲望特别强烈，天天晚上找我打球，有点吃不消了。",
-      "url": "https://bbs.hupu.com/644243272.html",
-      "image": "",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "story",
-      "publishedAt": "2026-11-28T13:24:43.072Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 74,
-      "ruleScore": 74,
-      "eventId": "ev-ef261f8b6c"
-    },
-    {
-      "id": "0bca4d4d606918b5",
-      "title": "Charlie Sheen’s longtime friend Alan Ruck shares rare glimpse into actor’s rocky sobriety journey",
-      "originalTitle": null,
-      "summary": "Ruck co-starred with Sheen on two seasons of \"Spin City.\"",
-      "url": "https://pagesix.com/2026/11/28/celebrity-news/charlie-sheens-pal-alan-ruck-shares-glimpse-into-actors-sobriety/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2F2026-funny-thing-happened-way-148817074.jpg",
+      "summary": "From platform styles to classic slippers, deals like this don't come around very often.",
+      "url": "https://pagesix.com/style/black-friday-uggs-deals-sales-2026/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2Fugg-sale.jpg?quality%3D90%26strip%3Dall",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-11-28T12:07:00.000Z",
+      "publishedAt": "2026-11-28T19:51:38.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -265,29 +233,63 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-1d2d44840d"
+      "eventId": "ev-bfd7879062"
     },
     {
-      "id": "1d040b6aaec00aa3",
-      "title": "结婚千万不能找同村的",
+      "id": "7dc03f1ade9d7eac",
+      "title": "业主16个月不交物业费被起诉",
       "originalTitle": null,
       "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%E7%BB%93%E5%A9%9A%E5%8D%83%E4%B8%87%E4%B8%8D%E8%83%BD%E6%89%BE%E5%90%8C%E6%9D%91%E7%9A%84&t=31&band_rank=27&Refer=top",
+      "url": "https://www.toutiao.com/trending/7712321209316196415/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712321209316196415%22%2C%22hot_board_impr_id%22%3A%222026112904283374CDBEF5316F71DF5D97%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%9A%E4%B8%BB16%E4%B8%AA%E6%9C%88%E4%B8%8D%E4%BA%A4%E7%89%A9%E4%B8%9A%E8%B4%B9%E8%A2%AB%E8%B5%B7%E8%AF%89%22%7D&rank=&style_id=40132&topic_id=7712321209316196415",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/7e347239e9cd44a1ac91d453a440aee2~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1798416000&x-signature=I879qZSsFQLnAAVv96qHjZA%2By9M%3D",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-11-28T20:28:33.682Z",
+      "timeBasis": "fetch",
+      "heat": 273426,
+      "sourceId": "toutiao",
+      "sourceName": "今日头条·热榜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.toutiao.com/",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "toutiao"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 59,
+      "ruleScore": 59,
+      "eventId": "ev-890b12af42"
+    },
+    {
+      "id": "72679350618f5928",
+      "title": "婚后最舒服的家庭结构",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644227093.html",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-11-28T13:24:42.965Z",
+      "publishedAt": "2026-11-28T20:28:33.877Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "weibo",
-      "sourceName": "微博热搜",
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "weibo"
+          "hupu"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -299,7 +301,7 @@
       "translated": false,
       "score": 65,
       "ruleScore": 65,
-      "eventId": "ev-66fa46392d"
+      "eventId": "ev-ef54fb6f19"
     },
     {
       "id": "a64a6879ed3e2d2f",
@@ -311,7 +313,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-11-28T13:24:43.072Z",
+      "publishedAt": "2026-11-28T20:28:33.877Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -336,16 +338,16 @@
       "eventId": "ev-8d3d32963c"
     },
     {
-      "id": "6939fd9ff2ee3f56",
-      "title": "Bob Newhart faced $6M lawsuit threat after trying to quit hit sitcom: book",
+      "id": "3ff7402d5f3a6d05",
+      "title": "NBC under fire for airing ‘inappropriate’ ‘Rocky Horror Show’ performance during Macy’s Thanksgiving Day Parade",
       "originalTitle": null,
-      "summary": "\"I don't have $6 million,\" the comedian later admitted. \"And my wife wouldn't lend me any of her money.\"",
-      "url": "https://pagesix.com/2026/11/28/celebrity-news/bob-newhart-faced-6m-lawsuit-threat-from-cbs-after-trying-to-quit-hit-sitcom/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2Fbob-newhart-attends-backstage-creations-150251057.jpg?w%3D683",
+      "summary": "A number of viewers took to X to air their grievances.",
+      "url": "https://pagesix.com/2026/11/28/entertainment/nbc-under-fire-for-airing-racy-rocky-horror-show-performance-during-macys-thanksgiving-day-parade/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2Fnbc-fire-airing-risqu-rocky-150288199.jpg?w%3D1024",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-11-28T09:08:35.000Z",
+      "publishedAt": "2026-11-28T19:32:24.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -367,19 +369,19 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-3cb8fae3ce"
+      "eventId": "ev-1b1d28761c"
     },
     {
-      "id": "9aaba8df8bea0a4b",
-      "title": "November 2026 Hot Shots ... A Little Something To Gobble Up!",
+      "id": "a77e06e3066c705e",
+      "title": "Chrisean Rock Reveals She’s Pregnant With Her Second Child",
       "originalTitle": null,
-      "summary": "FEAST YOUR EYES! November was nothing short of thong bikinis, busty sports bras, and polka dot swimwear ... The girlies were not playin' and they came to slay all month long! The question is: have YOU come to play?!",
-      "url": "https://www.tmz.com/2026/11/28/november-2026-hot-shots/",
+      "summary": "Chrisean Rock has revealed that she is pregnant with her second child after taking two pregnancy tests ... and claims that ex-fiancé Blueface is the father.",
+      "url": "https://www.tmz.com/2026/11/28/chrisean-rock-pregnant/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-11-28T08:45:11.000Z",
+      "publishedAt": "2026-11-28T17:51:37.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -401,42 +403,7 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-4c5ffbf436"
-    },
-    {
-      "id": "d5fc9f5ce399f155",
-      "title": "司机捡手机要100元辛苦费 乘客报警",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7713077666341995034/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713077666341995034%22%2C%22hot_board_impr_id%22%3A%222026112821244282D3FCF05584EC4DD465%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8F%B8%E6%9C%BA%E6%8D%A1%E6%89%8B%E6%9C%BA%E8%A6%81100%E5%85%83%E8%BE%9B%E8%8B%A6%E8%B4%B9+%E4%B9%98%E5%AE%A2%E6%8A%A5%E8%AD%A6%22%7D&rank=&style_id=40132&topic_id=7713077666341995034",
-      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/7b42ea7a25344b7299d86e63c5697c4f~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1798416000&x-signature=oy5aWAh1TFZVjGZ7rMF7bOzFGr4%3D",
-      "category": "oddity",
-      "topicClass": "scene",
-      "contentLevel": "headline",
-      "publishedAt": "2026-11-28T13:24:43.103Z",
-      "timeBasis": "fetch",
-      "heat": 243808,
-      "sourceId": "toutiao",
-      "sourceName": "今日头条·热榜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.toutiao.com/",
-      "fact": {
-        "platformCount": 2,
-        "platformSources": [
-          "toutiao",
-          "baidu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 60,
-      "ruleScore": 60,
-      "eventId": "ev-242529dfc8"
+      "eventId": "ev-1e8962ab07"
     }
   ]
 }
