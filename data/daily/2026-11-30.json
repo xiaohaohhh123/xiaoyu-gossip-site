@@ -1,0 +1,406 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-29T20:48:07.854Z",
+  "timezone": "Asia/Shanghai",
+  "meta": {
+    "totalCollected": 267,
+    "afterFilter": 44,
+    "selected": 7,
+    "domesticSelected": 4,
+    "domesticRatio": 57,
+    "sources": [
+      {
+        "id": "baidu",
+        "name": "百度热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 51,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 2818
+      },
+      {
+        "id": "toutiao",
+        "name": "今日头条·热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 50,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1277
+      },
+      {
+        "id": "weibo",
+        "name": "微博热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1225
+      },
+      {
+        "id": "pagesix",
+        "name": "Page Six",
+        "group": "overseas",
+        "ok": true,
+        "count": 10,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 923
+      },
+      {
+        "id": "tmz",
+        "name": "TMZ",
+        "group": "overseas",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1030
+      },
+      {
+        "id": "zhihu",
+        "name": "知乎热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1309
+      },
+      {
+        "id": "hupu",
+        "name": "虎扑热帖",
+        "group": "cn",
+        "ok": true,
+        "count": 29,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1301
+      },
+      {
+        "id": "douyin",
+        "name": "抖音热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1310
+      },
+      {
+        "id": "chinanews-society",
+        "name": "中国新闻网·社会",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 2223
+      }
+    ],
+    "ai": {
+      "applied": false,
+      "reason": "disabled(no DEEPSEEK_API_KEY)"
+    },
+    "okSources": 9,
+    "totalSources": 9
+  },
+  "mustEat": [
+    "b8e9c9115b81f99c",
+    "20e6d42eb821b2c5"
+  ],
+  "sections": {
+    "life": [],
+    "romance": [
+      "6360673ced6842e3"
+    ],
+    "oddity": [
+      "d500aa7812d5bc86"
+    ],
+    "twist": [],
+    "entertainment": [],
+    "overseas": [
+      "20e6d42eb821b2c5",
+      "a3374bc5263a1461",
+      "5fa45732a62dad7c"
+    ]
+  },
+  "events": [
+    {
+      "id": "ev-57cfea0fdb",
+      "title": "男子醉驾上高速 代驾司机报警",
+      "sources": [
+        "toutiao",
+        "baidu"
+      ],
+      "fact": {
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
+        "mediaCount": 0,
+        "platformCount": 2
+      },
+      "timeline": [
+        {
+          "at": "2026-11-29T20:48:00.751Z",
+          "title": "男子醉驾上高速 代驾司机报警",
+          "source": "今日头条·热榜",
+          "url": "https://www.toutiao.com/trending/7713538232898454026/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713538232898454026%22%2C%22hot_board_impr_id%22%3A%2220261130044800A4CAFDDABF6CDFDE6B5C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%94%B7%E5%AD%90%E9%86%89%E9%A9%BE%E4%B8%8A%E9%AB%98%E9%80%9F+%E4%BB%A3%E9%A9%BE%E5%8F%B8%E6%9C%BA%E6%8A%A5%E8%AD%A6%22%7D&rank=&style_id=40132&topic_id=7713538232898454026",
+          "kind": "platform"
+        },
+        {
+          "at": "2026-11-29T20:48:02.264Z",
+          "title": "男子醉驾上高速 代驾司机报警",
+          "source": "百度热搜",
+          "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E9%86%89%E9%A9%BE%E4%B8%8A%E9%AB%98%E9%80%9F+%E4%BB%A3%E9%A9%BE%E5%8F%B8%E6%9C%BA%E6%8A%A5%E8%AD%A6&sa=fyb_news",
+          "kind": "platform"
+        }
+      ],
+      "itemId": "fc2008d5c4712465"
+    }
+  ],
+  "items": [
+    {
+      "id": "b8e9c9115b81f99c",
+      "title": "女人真的会30如狼吗",
+      "originalTitle": null,
+      "summary": "我跟老婆都30了，原先一般一周打两三次球，这周不知道怎么了欲望特别强烈，天天晚上找我打球，有点吃不消了。",
+      "url": "https://bbs.hupu.com/644243272.html",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "story",
+      "publishedAt": "2026-11-29T20:48:00.780Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 74,
+      "ruleScore": 74,
+      "eventId": "ev-ef261f8b6c"
+    },
+    {
+      "id": "20e6d42eb821b2c5",
+      "title": "Crew of ‘Live 2 Die’ film say they’re still unpaid months after aborted shoot",
+      "originalTitle": null,
+      "summary": "Cast and crew members on the troubled thriller say they’re still fighting to get paid after production ground to a halt in August.",
+      "url": "https://pagesix.com/2026/11/29/celebrity-news/film-crew-says-sarandos-scion-producers-left-them-short-changed-after-live-2-die-shoot/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2Fted-sarandos-tony-sarandos-attend-150209702.jpg?w%3D784",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-11-29T20:29:47.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-df3aeac369"
+    },
+    {
+      "id": "6360673ced6842e3",
+      "title": "翁虹说前夫办婚礼净赚120万美金",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7713478389802615334/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713478389802615334%22%2C%22hot_board_impr_id%22%3A%2220261130044800A4CAFDDABF6CDFDE6B5C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BF%81%E8%99%B9%E8%AF%B4%E5%89%8D%E5%A4%AB%E5%8A%9E%E5%A9%9A%E7%A4%BC%E5%87%80%E8%B5%9A120%E4%B8%87%E7%BE%8E%E9%87%91%22%7D&rank=&style_id=40132&topic_id=7713478389802615334",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/502c5f063e6e4c6992fdc524561083e7~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1798502400&x-signature=zlgomYmxxSDf4XuzbZzj%2B3UPBz0%3D",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-11-29T20:48:00.751Z",
+      "timeBasis": "fetch",
+      "heat": 3396343,
+      "sourceId": "toutiao",
+      "sourceName": "今日头条·热榜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.toutiao.com/",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "toutiao"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-1fb42d211c"
+    },
+    {
+      "id": "d500aa7812d5bc86",
+      "title": "男子醉驾上高速 代驾司机报警",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E9%86%89%E9%A9%BE%E4%B8%8A%E9%AB%98%E9%80%9F+%E4%BB%A3%E9%A9%BE%E5%8F%B8%E6%9C%BA%E6%8A%A5%E8%AD%A6&sa=fyb_news",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "scene",
+      "contentLevel": "headline",
+      "publishedAt": "2026-11-29T20:48:02.264Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 2,
+        "platformSources": [
+          "toutiao",
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 60,
+      "ruleScore": 60,
+      "eventId": "ev-57cfea0fdb"
+    },
+    {
+      "id": "a3374bc5263a1461",
+      "title": "MGK and Dakota Johnson reach major milestone in relationship during LA outing",
+      "originalTitle": null,
+      "summary": "The couple was first romantically linked in September after reportedly meeting at Taylor Swift's wedding months before.",
+      "url": "https://pagesix.com/2026/11/29/celebrity-news/mgk-and-dakota-johnson-reach-major-milestone-in-relationship-during-la-outing/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2Fexclusive-los-angeles-ca-web-148494218.jpg?w%3D731",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-11-29T19:54:28.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-8d9d5d95f4"
+    },
+    {
+      "id": "5fa45732a62dad7c",
+      "title": "Russell Brand's Wife Reveals He's Praying to Birds in Prison in New Update",
+      "originalTitle": null,
+      "summary": "Russell Brand's wife, Laura Brand, has revealed that her husband is reading the Bible out loud to birds while he's in prison. On her \"Sunday Service\" YouTube show ...",
+      "url": "https://www.tmz.com/2026/11/29/russell-brand-wife-says-he-reads-bible-to-birds/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-11-29T19:15:42.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-918b18c0c5"
+    },
+    {
+      "id": "fc2008d5c4712465",
+      "title": "男子醉驾上高速 代驾司机报警",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7713538232898454026/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713538232898454026%22%2C%22hot_board_impr_id%22%3A%2220261130044800A4CAFDDABF6CDFDE6B5C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%94%B7%E5%AD%90%E9%86%89%E9%A9%BE%E4%B8%8A%E9%AB%98%E9%80%9F+%E4%BB%A3%E9%A9%BE%E5%8F%B8%E6%9C%BA%E6%8A%A5%E8%AD%A6%22%7D&rank=&style_id=40132&topic_id=7713538232898454026",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/1ced4122fdfb4716a6e36c6eb56e7010~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1798502400&x-signature=APzC4bkywmU%2Ff4tKu1dNQ0fsiOI%3D",
+      "category": "oddity",
+      "topicClass": "scene",
+      "contentLevel": "headline",
+      "publishedAt": "2026-11-29T20:48:00.751Z",
+      "timeBasis": "fetch",
+      "heat": 206531,
+      "sourceId": "toutiao",
+      "sourceName": "今日头条·热榜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.toutiao.com/",
+      "fact": {
+        "platformCount": 2,
+        "platformSources": [
+          "toutiao",
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 60,
+      "ruleScore": 60,
+      "eventId": "ev-57cfea0fdb"
+    }
+  ]
+}
