@@ -1,13 +1,13 @@
 {
   "date": "2026-11-30",
-  "generatedAt": "2026-11-29T20:48:07.854Z",
+  "generatedAt": "2026-11-30T15:56:27.610Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 267,
-    "afterFilter": 44,
-    "selected": 7,
-    "domesticSelected": 4,
-    "domesticRatio": 57,
+    "totalCollected": 264,
+    "afterFilter": 38,
+    "selected": 8,
+    "domesticSelected": 5,
+    "domesticRatio": 63,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 2818
+        "ms": 3617
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 1277
+        "ms": 1225
       },
       {
         "id": "weibo",
@@ -37,17 +37,17 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1225
+        "ms": 1362
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 10,
+        "count": 6,
         "error": null,
         "httpStatus": 200,
-        "ms": 923
+        "ms": 1090
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 1030
+        "ms": 1244
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 1309
+        "ms": 1426
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 29,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1301
+        "ms": 1471
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1310
+        "ms": 1413
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 2223
+        "ms": 2248
       }
     ],
     "ai": {
@@ -108,71 +108,42 @@
     "totalSources": 9
   },
   "mustEat": [
-    "b8e9c9115b81f99c",
-    "20e6d42eb821b2c5"
+    "fdf63c872710c01e",
+    "4fb4c8a7080b68db",
+    "868d46e0e8394aed",
+    "15ba3861641aa1e2"
   ],
   "sections": {
     "life": [],
     "romance": [
-      "6360673ced6842e3"
+      "235f0a351ae97e40"
     ],
     "oddity": [
-      "d500aa7812d5bc86"
+      "4fb4c8a7080b68db",
+      "868d46e0e8394aed",
+      "f1088564be252c91"
     ],
     "twist": [],
     "entertainment": [],
     "overseas": [
-      "20e6d42eb821b2c5",
-      "a3374bc5263a1461",
-      "5fa45732a62dad7c"
+      "15ba3861641aa1e2",
+      "88d8fe8cdafd15bd",
+      "3ac4199feb6e1bcd"
     ]
   },
-  "events": [
-    {
-      "id": "ev-57cfea0fdb",
-      "title": "男子醉驾上高速 代驾司机报警",
-      "sources": [
-        "toutiao",
-        "baidu"
-      ],
-      "fact": {
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
-        "mediaCount": 0,
-        "platformCount": 2
-      },
-      "timeline": [
-        {
-          "at": "2026-11-29T20:48:00.751Z",
-          "title": "男子醉驾上高速 代驾司机报警",
-          "source": "今日头条·热榜",
-          "url": "https://www.toutiao.com/trending/7713538232898454026/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713538232898454026%22%2C%22hot_board_impr_id%22%3A%2220261130044800A4CAFDDABF6CDFDE6B5C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%94%B7%E5%AD%90%E9%86%89%E9%A9%BE%E4%B8%8A%E9%AB%98%E9%80%9F+%E4%BB%A3%E9%A9%BE%E5%8F%B8%E6%9C%BA%E6%8A%A5%E8%AD%A6%22%7D&rank=&style_id=40132&topic_id=7713538232898454026",
-          "kind": "platform"
-        },
-        {
-          "at": "2026-11-29T20:48:02.264Z",
-          "title": "男子醉驾上高速 代驾司机报警",
-          "source": "百度热搜",
-          "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E9%86%89%E9%A9%BE%E4%B8%8A%E9%AB%98%E9%80%9F+%E4%BB%A3%E9%A9%BE%E5%8F%B8%E6%9C%BA%E6%8A%A5%E8%AD%A6&sa=fyb_news",
-          "kind": "platform"
-        }
-      ],
-      "itemId": "fc2008d5c4712465"
-    }
-  ],
+  "events": [],
   "items": [
     {
-      "id": "b8e9c9115b81f99c",
-      "title": "女人真的会30如狼吗",
+      "id": "fdf63c872710c01e",
+      "title": "婚后生活实况（待离婚实况）",
       "originalTitle": null,
-      "summary": "我跟老婆都30了，原先一般一周打两三次球，这周不知道怎么了欲望特别强烈，天天晚上找我打球，有点吃不消了。",
-      "url": "https://bbs.hupu.com/644243272.html",
+      "summary": "我，98，稳定工作（月入1W）私企，有车有房\n 她，03，薪资浮动、也算稳定（月入1.2W）私企，无车无房\n 自从有了孩子之后，已经把我个人所有坏习惯戒掉（把烟戒掉、游戏在她允许的情况下玩，以前一周一两次喝酒，现在估计两三个月才一次）\n 每天两点一线（公司、家）很自觉的收拾衣服、打扫卫生、烧水做饭、给她涂大白罐、妊娠油、拿快递，几乎把所有我力所能及的事都全做了\n 每个周生活费从最开始的350到300到250到200（不知道后面还继续的话会不会剩下100块甚至不到）\n 我的生活爱好几乎全面缩减（只玩2k和王者，皮肤充钱就别想了，2k游戏一年前买的，篮球也是最近才打了一次，几乎停了近半年吧）\n 她想拼豆就买一堆装备，想打麻将，每周可以去…",
+      "url": "https://bbs.hupu.com/644307255.html",
       "image": "",
-      "category": "family",
-      "topicClass": "family",
+      "category": "romance",
+      "topicClass": "romance",
       "contentLevel": "story",
-      "publishedAt": "2026-11-29T20:48:00.780Z",
+      "publishedAt": "2026-11-30T15:56:19.767Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -192,100 +163,31 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 74,
-      "ruleScore": 74,
-      "eventId": "ev-ef261f8b6c"
+      "score": 93,
+      "ruleScore": 93,
+      "eventId": "ev-2de4d597c8"
     },
     {
-      "id": "20e6d42eb821b2c5",
-      "title": "Crew of ‘Live 2 Die’ film say they’re still unpaid months after aborted shoot",
+      "id": "4fb4c8a7080b68db",
+      "title": "上海迪士尼14万元戒指归还纠纷引热议：失主拒付约定尾款，律师称口头承诺应受诚信约束",
       "originalTitle": null,
-      "summary": "Cast and crew members on the troubled thriller say they’re still fighting to get paid after production ground to a halt in August.",
-      "url": "https://pagesix.com/2026/11/29/celebrity-news/film-crew-says-sarandos-scion-producers-left-them-short-changed-after-live-2-die-shoot/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2Fted-sarandos-tony-sarandos-attend-150209702.jpg?w%3D784",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-11-29T20:29:47.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-df3aeac369"
-    },
-    {
-      "id": "6360673ced6842e3",
-      "title": "翁虹说前夫办婚礼净赚120万美金",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7713478389802615334/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713478389802615334%22%2C%22hot_board_impr_id%22%3A%2220261130044800A4CAFDDABF6CDFDE6B5C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BF%81%E8%99%B9%E8%AF%B4%E5%89%8D%E5%A4%AB%E5%8A%9E%E5%A9%9A%E7%A4%BC%E5%87%80%E8%B5%9A120%E4%B8%87%E7%BE%8E%E9%87%91%22%7D&rank=&style_id=40132&topic_id=7713478389802615334",
-      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/502c5f063e6e4c6992fdc524561083e7~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1798502400&x-signature=zlgomYmxxSDf4XuzbZzj%2B3UPBz0%3D",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-11-29T20:48:00.751Z",
-      "timeBasis": "fetch",
-      "heat": 3396343,
-      "sourceId": "toutiao",
-      "sourceName": "今日头条·热榜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.toutiao.com/",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "toutiao"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 63,
-      "ruleScore": 63,
-      "eventId": "ev-1fb42d211c"
-    },
-    {
-      "id": "d500aa7812d5bc86",
-      "title": "男子醉驾上高速 代驾司机报警",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E9%86%89%E9%A9%BE%E4%B8%8A%E9%AB%98%E9%80%9F+%E4%BB%A3%E9%A9%BE%E5%8F%B8%E6%9C%BA%E6%8A%A5%E8%AD%A6&sa=fyb_news",
+      "summary": "近日，上海迪士尼乐园发生一起遗失物归还纠纷，引发网络讨论。男生A游玩时丢失一枚在国外购买、价值约14万元的戒指，随后发帖寻找并承诺酬谢。女生B捡到戒指后，因同行母亲突发发烧呕吐，匆忙离园时忘记将戒指送交游客中心。次日，B看到寻物帖后主动联系A，并在警方和乐园安保见证下归还戒指。双方现场约定酬金8000元，A当场支付3000元，承诺月底再付5000元。\n 到期后，A拒绝支付剩余款项，质疑B“隔夜归还”的动机，称3000元已足够。B将经过发至社交平台，A亦发帖反驳，网友观点出现分化。多数网友认为失主应兑现承诺；也有观点指出，拾得贵重物品后应及时上交园区或警方。",
+      "url": "https://bbs.hupu.com/644299822.html",
       "image": "",
       "category": "oddity",
       "topicClass": "scene",
-      "contentLevel": "headline",
-      "publishedAt": "2026-11-29T20:48:02.264Z",
+      "contentLevel": "story",
+      "publishedAt": "2026-11-30T15:56:19.767Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
       "fact": {
-        "platformCount": 2,
+        "platformCount": 1,
         "platformSources": [
-          "toutiao",
-          "baidu"
+          "hupu"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -295,21 +197,55 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 60,
-      "ruleScore": 60,
-      "eventId": "ev-57cfea0fdb"
+      "score": 87,
+      "ruleScore": 87,
+      "eventId": "ev-618a587d6d"
     },
     {
-      "id": "a3374bc5263a1461",
-      "title": "MGK and Dakota Johnson reach major milestone in relationship during LA outing",
+      "id": "868d46e0e8394aed",
+      "title": "中国超110个国家气象站刷新11月下旬最高气温历史极值",
       "originalTitle": null,
-      "summary": "The couple was first romantically linked in September after reportedly meeting at Taylor Swift's wedding months before.",
-      "url": "https://pagesix.com/2026/11/29/celebrity-news/mgk-and-dakota-johnson-reach-major-milestone-in-relationship-during-la-outing/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2Fexclusive-los-angeles-ca-web-148494218.jpg?w%3D731",
+      "summary": "中新社北京11月30日电 (记者 陈溯)近日，中国多地“暖得离谱”。记者11月30日从气象部门获悉，截至当天15时，全国超过110个国家气象观测站刷新11月下旬最高气温历史极值，一轮破纪录的暖热来袭。",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740297.shtml",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "story",
+      "publishedAt": "2026-11-30T13:41:38.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 80,
+      "ruleScore": 80,
+      "eventId": "ev-cab585c2d9"
+    },
+    {
+      "id": "15ba3861641aa1e2",
+      "title": "Sean ‘Diddy’ Combs’ prison release date is changed yet again",
+      "originalTitle": null,
+      "summary": "The disgraced rapper was transferred to a new prison last month.",
+      "url": "https://pagesix.com/2026/11/30/celebrity-news/sean-diddy-combs-prison-release-date-is-changed-yet-again/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2Fsean-combs-spent-thousands-dollars-143084866_52b955.jpg?w%3D1024",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-11-29T19:54:28.000Z",
+      "publishedAt": "2026-11-30T15:20:58.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -331,19 +267,121 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-8d9d5d95f4"
+      "eventId": "ev-97b4238d48"
     },
     {
-      "id": "5fa45732a62dad7c",
-      "title": "Russell Brand's Wife Reveals He's Praying to Birds in Prison in New Update",
+      "id": "235f0a351ae97e40",
+      "title": "吴晟钰妈妈把发给小三的话发班级群里了！",
       "originalTitle": null,
-      "summary": "Russell Brand's wife, Laura Brand, has revealed that her husband is reading the Bible out loud to birds while he's in prison. On her \"Sunday Service\" YouTube show ...",
-      "url": "https://www.tmz.com/2026/11/29/russell-brand-wife-says-he-reads-bible-to-birds/",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644300532.html",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-11-30T15:56:19.767Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 46,
+      "ruleScore": 46,
+      "eventId": "ev-7942d1264c"
+    },
+    {
+      "id": "f1088564be252c91",
+      "title": "于东来：我也不是党员，我也不是公务员，我也不是体制内，我也不是国企，我蹦哒蹦哒怎么了？打了一辈子仗还不能享受享受了哈哈哈，不过光膀子拿啤酒浇头是真没想到",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644314671.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-11-30T15:56:19.767Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 59,
+      "ruleScore": 59,
+      "eventId": "ev-c14269c698"
+    },
+    {
+      "id": "88d8fe8cdafd15bd",
+      "title": "Oprah and our VP of Commerce both love this ‘perfect’ Amazon shirt, and it’s on sale for $22",
+      "originalTitle": null,
+      "summary": "Our VP of Commerce compared it to a shirt she bought at a Paris boutique.",
+      "url": "https://pagesix.com/2026/11/30/style/oprah-perfect-amazon-shirt-is-on-sale-for-cyber-monday-and-we-tried-it/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2F150462962.jpg?quality%3D90%26strip%3Dall",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-11-30T15:10:05.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-6f5283d585"
+    },
+    {
+      "id": "3ac4199feb6e1bcd",
+      "title": "Justin Bieber Grabs Wife Hailey's Butt in Loved-Up Vacation Pics",
+      "originalTitle": null,
+      "summary": "Justin Bieber couldn't keep his hands off his wife's \"Peaches\" ... grabbing a handful of her backside in a series of sexy snaps from the couple's recent Caribbean vacation.",
+      "url": "https://www.tmz.com/2026/11/30/hailey-and-justin-bieber-post-pda-pictures/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-11-29T19:15:42.000Z",
+      "publishedAt": "2026-11-30T15:36:24.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -365,42 +403,7 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-918b18c0c5"
-    },
-    {
-      "id": "fc2008d5c4712465",
-      "title": "男子醉驾上高速 代驾司机报警",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7713538232898454026/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713538232898454026%22%2C%22hot_board_impr_id%22%3A%2220261130044800A4CAFDDABF6CDFDE6B5C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%94%B7%E5%AD%90%E9%86%89%E9%A9%BE%E4%B8%8A%E9%AB%98%E9%80%9F+%E4%BB%A3%E9%A9%BE%E5%8F%B8%E6%9C%BA%E6%8A%A5%E8%AD%A6%22%7D&rank=&style_id=40132&topic_id=7713538232898454026",
-      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/1ced4122fdfb4716a6e36c6eb56e7010~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1798502400&x-signature=APzC4bkywmU%2Ff4tKu1dNQ0fsiOI%3D",
-      "category": "oddity",
-      "topicClass": "scene",
-      "contentLevel": "headline",
-      "publishedAt": "2026-11-29T20:48:00.751Z",
-      "timeBasis": "fetch",
-      "heat": 206531,
-      "sourceId": "toutiao",
-      "sourceName": "今日头条·热榜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.toutiao.com/",
-      "fact": {
-        "platformCount": 2,
-        "platformSources": [
-          "toutiao",
-          "baidu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 60,
-      "ruleScore": 60,
-      "eventId": "ev-57cfea0fdb"
+      "eventId": "ev-71f259098a"
     }
   ]
 }
