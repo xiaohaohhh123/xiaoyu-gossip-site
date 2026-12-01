@@ -1,13 +1,13 @@
 {
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T02:55:33.099Z",
+  "generatedAt": "2026-12-01T11:57:38.155Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 269,
-    "afterFilter": 49,
-    "selected": 9,
-    "domesticSelected": 6,
-    "domesticRatio": 67,
+    "totalCollected": 260,
+    "afterFilter": 43,
+    "selected": 7,
+    "domesticSelected": 4,
+    "domesticRatio": 57,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 2458
+        "ms": 1616
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 863
+        "ms": 559
       },
       {
         "id": "weibo",
@@ -37,7 +37,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 722
+        "ms": 628
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 411
+        "ms": 370
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 529
+        "ms": 496
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 817
+        "ms": 766
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 829
+        "ms": 802
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 852
+        "ms": 757
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1386
+        "ms": 3495
       }
     ],
     "ai": {
@@ -108,133 +108,29 @@
     "totalSources": 9
   },
   "mustEat": [
-    "fdf63c872710c01e",
-    "4fb4c8a7080b68db",
     "53d3908df2bc2b97",
-    "868d46e0e8394aed"
+    "2848910250e9d9f4"
   ],
   "sections": {
-    "life": [],
+    "life": [
+      "3f04e0a26df4e646"
+    ],
     "romance": [
-      "53d3908df2bc2b97",
-      "0a878493618614a0"
+      "f495975f201054db"
     ],
     "oddity": [
-      "4fb4c8a7080b68db",
-      "868d46e0e8394aed",
-      "c510fa40e2bd0566"
+      "1739eda08936c257"
     ],
     "twist": [],
     "entertainment": [],
     "overseas": [
-      "552107a18ebc9bd5",
-      "5a4b7e67f64d91a9",
-      "dfe8c85f7f901eeb"
+      "2848910250e9d9f4",
+      "23403b1e50d2333d",
+      "28876bdd5630a7da"
     ]
   },
-  "events": [
-    {
-      "id": "ev-759968d4b1",
-      "title": "曝王耀庆已离婚",
-      "sources": [
-        "weibo",
-        "baidu"
-      ],
-      "fact": {
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
-        "mediaCount": 0,
-        "platformCount": 2
-      },
-      "timeline": [
-        {
-          "at": "2026-12-01T02:55:25.928Z",
-          "title": "曝王耀庆已离婚",
-          "source": "微博热搜",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E7%8E%8B%E8%80%80%E5%BA%86%E5%B7%B2%E7%A6%BB%E5%A9%9A%23&t=31&band_rank=11&Refer=top",
-          "kind": "platform"
-        },
-        {
-          "at": "2026-12-01T02:55:27.634Z",
-          "title": "曝王耀庆已离婚",
-          "source": "百度热搜",
-          "url": "https://m.baidu.com/s?word=%E6%9B%9D%E7%8E%8B%E8%80%80%E5%BA%86%E5%B7%B2%E7%A6%BB%E5%A9%9A&sa=fyb_news",
-          "kind": "platform"
-        }
-      ],
-      "itemId": "0a878493618614a0"
-    }
-  ],
+  "events": [],
   "items": [
-    {
-      "id": "fdf63c872710c01e",
-      "title": "婚后生活实况（待离婚实况）",
-      "originalTitle": null,
-      "summary": "我，98，稳定工作（月入1W）私企，有车有房\n 她，03，薪资浮动、也算稳定（月入1.2W）私企，无车无房\n 自从有了孩子之后，已经把我个人所有坏习惯戒掉（把烟戒掉、游戏在她允许的情况下玩，以前一周一两次喝酒，现在估计两三个月才一次）\n 每天两点一线（公司、家）很自觉的收拾衣服、打扫卫生、烧水做饭、给她涂大白罐、妊娠油、拿快递，几乎把所有我力所能及的事都全做了\n 每个周生活费从最开始的350到300到250到200（不知道后面还继续的话会不会剩下100块甚至不到）\n 我的生活爱好几乎全面缩减（只玩2k和王者，皮肤充钱就别想了，2k游戏一年前买的，篮球也是最近才打了一次，几乎停了近半年吧）\n 她想拼豆就买一堆装备，想打麻将，每周可以去…",
-      "url": "https://bbs.hupu.com/644307255.html",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-01T02:55:26.038Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 93,
-      "ruleScore": 93,
-      "eventId": "ev-2de4d597c8"
-    },
-    {
-      "id": "4fb4c8a7080b68db",
-      "title": "上海迪士尼14万元戒指归还纠纷引热议：失主拒付约定尾款，律师称口头承诺应受诚信约束",
-      "originalTitle": null,
-      "summary": "近日，上海迪士尼乐园发生一起遗失物归还纠纷，引发网络讨论。男生A游玩时丢失一枚在国外购买、价值约14万元的戒指，随后发帖寻找并承诺酬谢。女生B捡到戒指后，因同行母亲突发发烧呕吐，匆忙离园时忘记将戒指送交游客中心。次日，B看到寻物帖后主动联系A，并在警方和乐园安保见证下归还戒指。双方现场约定酬金8000元，A当场支付3000元，承诺月底再付5000元。\n 到期后，A拒绝支付剩余款项，质疑B“隔夜归还”的动机，称3000元已足够。B将经过发至社交平台，A亦发帖反驳，网友观点出现分化。多数网友认为失主应兑现承诺；也有观点指出，拾得贵重物品后应及时上交园区或警方。",
-      "url": "https://bbs.hupu.com/644299822.html",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "scene",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-01T02:55:26.038Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 87,
-      "ruleScore": 87,
-      "eventId": "ev-618a587d6d"
-    },
     {
       "id": "53d3908df2bc2b97",
       "title": "长期没有性生活怎么办，也31岁了，哎",
@@ -245,7 +141,7 @@
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "story",
-      "publishedAt": "2026-12-01T02:55:26.038Z",
+      "publishedAt": "2026-12-01T11:57:30.058Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -270,187 +166,16 @@
       "eventId": "ev-8eb3d674a3"
     },
     {
-      "id": "868d46e0e8394aed",
-      "title": "中国超110个国家气象站刷新11月下旬最高气温历史极值",
+      "id": "2848910250e9d9f4",
+      "title": "Guess Which 'Mad Men' Star This Girl Turned Into!",
       "originalTitle": null,
-      "summary": "中新社北京11月30日电 (记者 陈溯)近日，中国多地“暖得离谱”。记者11月30日从气象部门获悉，截至当天15时，全国超过110个国家气象观测站刷新11月下旬最高气温历史极值，一轮破纪录的暖热来袭。",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740297.shtml",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "story",
-      "publishedAt": "2026-11-30T13:41:38.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 76,
-      "ruleScore": 76,
-      "eventId": "ev-cab585c2d9"
-    },
-    {
-      "id": "0a878493618614a0",
-      "title": "曝王耀庆已离婚",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E7%8E%8B%E8%80%80%E5%BA%86%E5%B7%B2%E7%A6%BB%E5%A9%9A%23&t=31&band_rank=11&Refer=top",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-01T02:55:25.928Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "weibo",
-      "sourceName": "微博热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://s.weibo.com/top/summary",
-      "fact": {
-        "platformCount": 2,
-        "platformSources": [
-          "weibo",
-          "baidu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 68,
-      "ruleScore": 68,
-      "eventId": "ev-759968d4b1"
-    },
-    {
-      "id": "c510fa40e2bd0566",
-      "title": "这轮大回暖究竟有多罕见",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7714006683059506730/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714006683059506730%22%2C%22hot_board_impr_id%22%3A%2220261201105525C3FFF862A6CA97F378CE%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%BF%99%E8%BD%AE%E5%A4%A7%E5%9B%9E%E6%9A%96%E7%A9%B6%E7%AB%9F%E6%9C%89%E5%A4%9A%E7%BD%95%E8%A7%81%22%7D&rank=&style_id=40132&topic_id=7714006683059506730",
-      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/222c02c72b46429b80ab872b8b18fd44~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1798675200&x-signature=ssO8ELYocPfWpkA1a3DBwmPqoFQ%3D",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-01T02:55:26.066Z",
-      "timeBasis": "fetch",
-      "heat": 7434620,
-      "sourceId": "toutiao",
-      "sourceName": "今日头条·热榜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.toutiao.com/",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "toutiao"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 61,
-      "ruleScore": 61,
-      "eventId": "ev-73bad54907"
-    },
-    {
-      "id": "552107a18ebc9bd5",
-      "title": "Frontman for ’80s iconic hit ‘Turning Japanese’ quits group after Parkinson’s disease diagnosis",
-      "originalTitle": null,
-      "summary": "The Vapors singer shared a heartbreaking message with his fans.",
-      "url": "https://pagesix.com/2026/11/30/entertainment/frontman-for-80s-iconic-hit-turning-japanese-quits-group-after-parkinsons-disease-diagnosis/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2Fdavid-fenton-vapors-performs-indigo-150519436.jpg?w%3D1024",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-01T02:51:18.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-6a42694506"
-    },
-    {
-      "id": "5a4b7e67f64d91a9",
-      "title": "Paris Jackson fights to expose ‘grotesque expenses’ of dad Michael’s estate executor in vicious legal battle",
-      "originalTitle": null,
-      "summary": "The singer's attorneys alleged that more than $1 million in estate funds was spent on private jet trips for Branca and his family and friends in 2021.",
-      "url": "https://pagesix.com/2026/11/30/celebrity-news/paris-jackson-fights-to-expose-grotesque-expenses-of-dad-michaels-estate-executor-in-vicious-legal-battle/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2Feditorial-use-non-editorial-use-150511976.jpg?w%3D683",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-01T02:16:22.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-85eb60be49"
-    },
-    {
-      "id": "dfe8c85f7f901eeb",
-      "title": "Rams GM Les Snead Asks For Restraining Order From Daughters Ex-BF",
-      "originalTitle": null,
-      "summary": "5:44 PM PT -- The TRO has been granted. Rams GM Les Snead is asking a court to protect his family from his daughter's ex-boyfriend, alleging threats of violence, unwanted visits, and an arrest after the man showed up at…",
-      "url": "https://www.tmz.com/2026/11/30/rams-les-snead-daughter-restraining-order-against-ex-boyfriend/",
+      "summary": "Before this cutie pie in plaid turned into a superstar, she was just taking ballroom dancing classes at 5 years old ... and jetting off to Los Angeles with her family to kick off her acting career ...",
+      "url": "https://www.tmz.com/2026/12/01/kiernan-shipka-cute-childhood-picture-game/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-11-30T22:12:58.000Z",
+      "publishedAt": "2026-12-01T08:01:12.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -470,9 +195,179 @@
       },
       "reversal": false,
       "translated": false,
+      "score": 2,
+      "ruleScore": 2,
+      "eventId": "ev-f0c11b82c5"
+    },
+    {
+      "id": "3f04e0a26df4e646",
+      "title": "遇到这种恶心人的亲戚该怎么办，自私自利还高举道德旗帜",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644336793.html",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-01T11:57:30.058Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-d22db47bd0"
+    },
+    {
+      "id": "f495975f201054db",
+      "title": "曝田曦薇谈过恋爱",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E7%94%B0%E6%9B%A6%E8%96%87%E8%B0%88%E8%BF%87%E6%81%8B%E7%88%B1%23&t=31&band_rank=15&Refer=top",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-01T11:57:29.880Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "weibo"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 65,
+      "ruleScore": 65,
+      "eventId": "ev-7fd7ca007a"
+    },
+    {
+      "id": "1739eda08936c257",
+      "title": "今年的猪肉价格真离谱啊",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644335216.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-01T11:57:30.058Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-56ada1a333"
+    },
+    {
+      "id": "23403b1e50d2333d",
+      "title": "Rylee Arnold shares her favorite Cyber Monday gifts amid shocking breakup",
+      "originalTitle": null,
+      "summary": "Rylee Arnold danced her way to the Cyber Monday shopping aisle.",
+      "url": "https://pagesix.com/2026/12/01/style/shop-rylee-arnolds-top-cyber-monday-gift-picks-amid-breakup-with-walker-lyons/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2Frylee-copy.jpg?quality%3D90%26strip%3Dall",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-01T05:16:40.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-451096a900"
+      "eventId": "ev-3e13c92152"
+    },
+    {
+      "id": "28876bdd5630a7da",
+      "title": "Mejuri Cyber Week sale has some of the best deals of the year on celeb-worn jewelry",
+      "originalTitle": null,
+      "summary": "Last chance to shop A-list jewelry for less.",
+      "url": "https://pagesix.com/2026/11/30/style/mejuri-jewelrys-extended-cyber-monday-sale-is-up-to-30-off/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2F150526271.jpg?quality%3D90%26strip%3Dall",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-01T04:56:15.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-f841b0305c"
     }
   ]
 }
