@@ -1,13 +1,13 @@
 {
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T15:56:27.610Z",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T02:55:33.099Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 264,
-    "afterFilter": 38,
-    "selected": 8,
-    "domesticSelected": 5,
-    "domesticRatio": 63,
+    "totalCollected": 269,
+    "afterFilter": 49,
+    "selected": 9,
+    "domesticSelected": 6,
+    "domesticRatio": 67,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 3617
+        "ms": 2458
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 1225
+        "ms": 863
       },
       {
         "id": "weibo",
@@ -37,17 +37,17 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1362
+        "ms": 722
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 6,
+        "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 1090
+        "ms": 411
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 1244
+        "ms": 529
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 1426
+        "ms": 817
       },
       {
         "id": "hupu",
@@ -77,7 +77,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1471
+        "ms": 829
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1413
+        "ms": 852
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 2248
+        "ms": 1386
       }
     ],
     "ai": {
@@ -110,28 +110,62 @@
   "mustEat": [
     "fdf63c872710c01e",
     "4fb4c8a7080b68db",
-    "868d46e0e8394aed",
-    "15ba3861641aa1e2"
+    "53d3908df2bc2b97",
+    "868d46e0e8394aed"
   ],
   "sections": {
     "life": [],
     "romance": [
-      "235f0a351ae97e40"
+      "53d3908df2bc2b97",
+      "0a878493618614a0"
     ],
     "oddity": [
       "4fb4c8a7080b68db",
       "868d46e0e8394aed",
-      "f1088564be252c91"
+      "c510fa40e2bd0566"
     ],
     "twist": [],
     "entertainment": [],
     "overseas": [
-      "15ba3861641aa1e2",
-      "88d8fe8cdafd15bd",
-      "3ac4199feb6e1bcd"
+      "552107a18ebc9bd5",
+      "5a4b7e67f64d91a9",
+      "dfe8c85f7f901eeb"
     ]
   },
-  "events": [],
+  "events": [
+    {
+      "id": "ev-759968d4b1",
+      "title": "曝王耀庆已离婚",
+      "sources": [
+        "weibo",
+        "baidu"
+      ],
+      "fact": {
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
+        "mediaCount": 0,
+        "platformCount": 2
+      },
+      "timeline": [
+        {
+          "at": "2026-12-01T02:55:25.928Z",
+          "title": "曝王耀庆已离婚",
+          "source": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E7%8E%8B%E8%80%80%E5%BA%86%E5%B7%B2%E7%A6%BB%E5%A9%9A%23&t=31&band_rank=11&Refer=top",
+          "kind": "platform"
+        },
+        {
+          "at": "2026-12-01T02:55:27.634Z",
+          "title": "曝王耀庆已离婚",
+          "source": "百度热搜",
+          "url": "https://m.baidu.com/s?word=%E6%9B%9D%E7%8E%8B%E8%80%80%E5%BA%86%E5%B7%B2%E7%A6%BB%E5%A9%9A&sa=fyb_news",
+          "kind": "platform"
+        }
+      ],
+      "itemId": "0a878493618614a0"
+    }
+  ],
   "items": [
     {
       "id": "fdf63c872710c01e",
@@ -143,7 +177,7 @@
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "story",
-      "publishedAt": "2026-11-30T15:56:19.767Z",
+      "publishedAt": "2026-12-01T02:55:26.038Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -177,7 +211,7 @@
       "category": "oddity",
       "topicClass": "scene",
       "contentLevel": "story",
-      "publishedAt": "2026-11-30T15:56:19.767Z",
+      "publishedAt": "2026-12-01T02:55:26.038Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -200,6 +234,40 @@
       "score": 87,
       "ruleScore": 87,
       "eventId": "ev-618a587d6d"
+    },
+    {
+      "id": "53d3908df2bc2b97",
+      "title": "长期没有性生活怎么办，也31岁了，哎",
+      "originalTitle": null,
+      "summary": "楼主上次谈恋爱还是20岁，女朋友追的我，谈了八个月分手后，到现在一直单身，楼主180身高也不丑，就是人内向，不太会跟女孩沟通。也没主动追过女生，没那勇气追…11年没有过性生活了，挺压抑的",
+      "url": "https://bbs.hupu.com/644300610.html",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-01T02:55:26.038Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 81,
+      "ruleScore": 81,
+      "eventId": "ev-8eb3d674a3"
     },
     {
       "id": "868d46e0e8394aed",
@@ -231,65 +299,32 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 80,
-      "ruleScore": 80,
+      "score": 76,
+      "ruleScore": 76,
       "eventId": "ev-cab585c2d9"
     },
     {
-      "id": "15ba3861641aa1e2",
-      "title": "Sean ‘Diddy’ Combs’ prison release date is changed yet again",
-      "originalTitle": null,
-      "summary": "The disgraced rapper was transferred to a new prison last month.",
-      "url": "https://pagesix.com/2026/11/30/celebrity-news/sean-diddy-combs-prison-release-date-is-changed-yet-again/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2Fsean-combs-spent-thousands-dollars-143084866_52b955.jpg?w%3D1024",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-11-30T15:20:58.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-97b4238d48"
-    },
-    {
-      "id": "235f0a351ae97e40",
-      "title": "吴晟钰妈妈把发给小三的话发班级群里了！",
+      "id": "0a878493618614a0",
+      "title": "曝王耀庆已离婚",
       "originalTitle": null,
       "summary": "",
-      "url": "https://bbs.hupu.com/644300532.html",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E7%8E%8B%E8%80%80%E5%BA%86%E5%B7%B2%E7%A6%BB%E5%A9%9A%23&t=31&band_rank=11&Refer=top",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-11-30T15:56:19.767Z",
+      "publishedAt": "2026-12-01T02:55:25.928Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
       "fact": {
-        "platformCount": 1,
+        "platformCount": 2,
         "platformSources": [
-          "hupu"
+          "weibo",
+          "baidu"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -299,31 +334,31 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 46,
-      "ruleScore": 46,
-      "eventId": "ev-7942d1264c"
+      "score": 68,
+      "ruleScore": 68,
+      "eventId": "ev-759968d4b1"
     },
     {
-      "id": "f1088564be252c91",
-      "title": "于东来：我也不是党员，我也不是公务员，我也不是体制内，我也不是国企，我蹦哒蹦哒怎么了？打了一辈子仗还不能享受享受了哈哈哈，不过光膀子拿啤酒浇头是真没想到",
+      "id": "c510fa40e2bd0566",
+      "title": "这轮大回暖究竟有多罕见",
       "originalTitle": null,
       "summary": "",
-      "url": "https://bbs.hupu.com/644314671.html",
-      "image": "",
+      "url": "https://www.toutiao.com/trending/7714006683059506730/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714006683059506730%22%2C%22hot_board_impr_id%22%3A%2220261201105525C3FFF862A6CA97F378CE%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%BF%99%E8%BD%AE%E5%A4%A7%E5%9B%9E%E6%9A%96%E7%A9%B6%E7%AB%9F%E6%9C%89%E5%A4%9A%E7%BD%95%E8%A7%81%22%7D&rank=&style_id=40132&topic_id=7714006683059506730",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/222c02c72b46429b80ab872b8b18fd44~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1798675200&x-signature=ssO8ELYocPfWpkA1a3DBwmPqoFQ%3D",
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-11-30T15:56:19.767Z",
+      "publishedAt": "2026-12-01T02:55:26.066Z",
       "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
+      "heat": 7434620,
+      "sourceId": "toutiao",
+      "sourceName": "今日头条·热榜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "sourceHomepage": "https://www.toutiao.com/",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "hupu"
+          "toutiao"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -333,21 +368,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 59,
-      "ruleScore": 59,
-      "eventId": "ev-c14269c698"
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-73bad54907"
     },
     {
-      "id": "88d8fe8cdafd15bd",
-      "title": "Oprah and our VP of Commerce both love this ‘perfect’ Amazon shirt, and it’s on sale for $22",
+      "id": "552107a18ebc9bd5",
+      "title": "Frontman for ’80s iconic hit ‘Turning Japanese’ quits group after Parkinson’s disease diagnosis",
       "originalTitle": null,
-      "summary": "Our VP of Commerce compared it to a shirt she bought at a Paris boutique.",
-      "url": "https://pagesix.com/2026/11/30/style/oprah-perfect-amazon-shirt-is-on-sale-for-cyber-monday-and-we-tried-it/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2F150462962.jpg?quality%3D90%26strip%3Dall",
+      "summary": "The Vapors singer shared a heartbreaking message with his fans.",
+      "url": "https://pagesix.com/2026/11/30/entertainment/frontman-for-80s-iconic-hit-turning-japanese-quits-group-after-parkinsons-disease-diagnosis/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2Fdavid-fenton-vapors-performs-indigo-150519436.jpg?w%3D1024",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-11-30T15:10:05.000Z",
+      "publishedAt": "2026-12-01T02:51:18.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -369,19 +404,53 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-6f5283d585"
+      "eventId": "ev-6a42694506"
     },
     {
-      "id": "3ac4199feb6e1bcd",
-      "title": "Justin Bieber Grabs Wife Hailey's Butt in Loved-Up Vacation Pics",
+      "id": "5a4b7e67f64d91a9",
+      "title": "Paris Jackson fights to expose ‘grotesque expenses’ of dad Michael’s estate executor in vicious legal battle",
       "originalTitle": null,
-      "summary": "Justin Bieber couldn't keep his hands off his wife's \"Peaches\" ... grabbing a handful of her backside in a series of sexy snaps from the couple's recent Caribbean vacation.",
-      "url": "https://www.tmz.com/2026/11/30/hailey-and-justin-bieber-post-pda-pictures/",
+      "summary": "The singer's attorneys alleged that more than $1 million in estate funds was spent on private jet trips for Branca and his family and friends in 2021.",
+      "url": "https://pagesix.com/2026/11/30/celebrity-news/paris-jackson-fights-to-expose-grotesque-expenses-of-dad-michaels-estate-executor-in-vicious-legal-battle/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2Feditorial-use-non-editorial-use-150511976.jpg?w%3D683",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-01T02:16:22.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-85eb60be49"
+    },
+    {
+      "id": "dfe8c85f7f901eeb",
+      "title": "Rams GM Les Snead Asks For Restraining Order From Daughters Ex-BF",
+      "originalTitle": null,
+      "summary": "5:44 PM PT -- The TRO has been granted. Rams GM Les Snead is asking a court to protect his family from his daughter's ex-boyfriend, alleging threats of violence, unwanted visits, and an arrest after the man showed up at…",
+      "url": "https://www.tmz.com/2026/11/30/rams-les-snead-daughter-restraining-order-against-ex-boyfriend/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-11-30T15:36:24.000Z",
+      "publishedAt": "2026-11-30T22:12:58.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -403,7 +472,7 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-71f259098a"
+      "eventId": "ev-451096a900"
     }
   ]
 }
