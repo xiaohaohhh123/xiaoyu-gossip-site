@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-01T22:57:13.769Z",
+  "timezone": "Asia/Shanghai",
+  "meta": {
+    "totalCollected": 268,
+    "afterFilter": 37,
+    "selected": 9,
+    "domesticSelected": 6,
+    "domesticRatio": 67,
+    "sources": [
+      {
+        "id": "baidu",
+        "name": "百度热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 51,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1903
+      },
+      {
+        "id": "toutiao",
+        "name": "今日头条·热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 50,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 642
+      },
+      {
+        "id": "weibo",
+        "name": "微博热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 29,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 574
+      },
+      {
+        "id": "pagesix",
+        "name": "Page Six",
+        "group": "overseas",
+        "ok": true,
+        "count": 10,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 481
+      },
+      {
+        "id": "tmz",
+        "name": "TMZ",
+        "group": "overseas",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 555
+      },
+      {
+        "id": "zhihu",
+        "name": "知乎热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 688
+      },
+      {
+        "id": "hupu",
+        "name": "虎扑热帖",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 663
+      },
+      {
+        "id": "douyin",
+        "name": "抖音热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 689
+      },
+      {
+        "id": "chinanews-society",
+        "name": "中国新闻网·社会",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1056
+      }
+    ],
+    "ai": {
+      "applied": false,
+      "reason": "disabled(no DEEPSEEK_API_KEY)"
+    },
+    "okSources": 9,
+    "totalSources": 9
+  },
+  "mustEat": [
+    "53d3908df2bc2b97",
+    "87b69ed33686aa75",
+    "6e95b6ff05adf6cc"
+  ],
+  "sections": {
+    "life": [
+      "87b69ed33686aa75",
+      "40116bfcd58b5aa9"
+    ],
+    "romance": [
+      "9f0f8fdbdf030200"
+    ],
+    "oddity": [
+      "2c1b2df4e5e8905f"
+    ],
+    "twist": [],
+    "entertainment": [
+      "4aba7cddbda7b0b2"
+    ],
+    "overseas": [
+      "6e95b6ff05adf6cc",
+      "df2f96623addb814",
+      "4a0ccb912b2a00e7"
+    ]
+  },
+  "events": [],
+  "items": [
+    {
+      "id": "53d3908df2bc2b97",
+      "title": "长期没有性生活怎么办，也31岁了，哎",
+      "originalTitle": null,
+      "summary": "楼主上次谈恋爱还是20岁，女朋友追的我，谈了八个月分手后，到现在一直单身，楼主180身高也不丑，就是人内向，不太会跟女孩沟通。也没主动追过女生，没那勇气追…11年没有过性生活了，挺压抑的",
+      "url": "https://bbs.hupu.com/644300610.html",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-01T22:57:07.507Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 81,
+      "ruleScore": 81,
+      "eventId": "ev-8eb3d674a3"
+    },
+    {
+      "id": "87b69ed33686aa75",
+      "title": "河南一门亲戚三人相继捐献造血干细胞救人",
+      "originalTitle": null,
+      "summary": "中新网郑州12月1日电 (记者 韩章云)12月1日，来自河南济源的志愿者张燕在郑州顺利完成造血干细胞捐献，成为其亲戚中第三位捐献“生命种子”救人的成员。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740974.shtml",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-01T14:23:40.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 74,
+      "ruleScore": 74,
+      "eventId": "ev-52fb2b1f5e"
+    },
+    {
+      "id": "6e95b6ff05adf6cc",
+      "title": "‘Hunting Wives’ star Brittany Snow calls out on-screen lover who refused to wear deodorant during sex scene",
+      "originalTitle": null,
+      "summary": "The \"Pitch Perfect\" star revealed the situation got so intense the wardrobe department had to step in.",
+      "url": "https://pagesix.com/2026/12/01/celebrity-news/brittany-snow-calls-out-on-screen-lover-who-refused-to-wear-deodorant-during-sex-scene/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwatch-happens-live-andy-cohen-150624035.jpg",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-01T22:56:15.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-3582f72d8a"
+    },
+    {
+      "id": "40116bfcd58b5aa9",
+      "title": "五毛五的物业费也能管好小区",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E4%BA%94%E6%AF%9B%E4%BA%94%E7%9A%84%E7%89%A9%E4%B8%9A%E8%B4%B9%E4%B9%9F%E8%83%BD%E7%AE%A1%E5%A5%BD%E5%B0%8F%E5%8C%BA&sa=fyb_news",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-01T22:57:08.713Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 59,
+      "ruleScore": 59,
+      "eventId": "ev-f9fd4f66cc"
+    },
+    {
+      "id": "9f0f8fdbdf030200",
+      "title": "男子恋爱被骗还被感染艾滋",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7714267567612150282/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714267567612150282%22%2C%22hot_board_impr_id%22%3A%2220261202065707B96742F0E9AEDB67A1F3%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%94%B7%E5%AD%90%E6%81%8B%E7%88%B1%E8%A2%AB%E9%AA%97%E8%BF%98%E8%A2%AB%E6%84%9F%E6%9F%93%E8%89%BE%E6%BB%8B%22%7D&rank=&style_id=40132&topic_id=7714267567612150282",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/da28e1a29e314e9ab4f5f57c037de1ef~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1798675200&x-signature=9%2FCNaKqYLnfNKB1fbjy5AC6P62M%3D",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-01T22:57:07.482Z",
+      "timeBasis": "fetch",
+      "heat": 3428293,
+      "sourceId": "toutiao",
+      "sourceName": "今日头条·热榜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.toutiao.com/",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "toutiao"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-7a315a0198"
+    },
+    {
+      "id": "2c1b2df4e5e8905f",
+      "title": "这竟然是赵本山家晚饭吃的菜",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%BF%99%E7%AB%9F%E7%84%B6%E6%98%AF%E8%B5%B5%E6%9C%AC%E5%B1%B1%E5%AE%B6%E6%99%9A%E9%A5%AD%E5%90%83%E7%9A%84%E8%8F%9C%23&t=31&band_rank=6&Refer=top",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-01T22:57:07.415Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "weibo"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-186a3ef353"
+    },
+    {
+      "id": "4aba7cddbda7b0b2",
+      "title": "2026世界闽南语金曲颁奖盛典厦门举行",
+      "originalTitle": null,
+      "summary": "中新社厦门12月1日电 (吴冠标)2026世界闽南语金曲颁奖盛典暨海峡两岸闽南语音乐大奖赛(简称“世界闽南语金曲盛典”)金曲奖颁奖盛典12月1日晚在福建厦门举办。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-01/10741031.shtml",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-01T15:47:55.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 25,
+      "ruleScore": 25,
+      "eventId": "ev-cb8053d80c"
+    },
+    {
+      "id": "df2f96623addb814",
+      "title": "‘RHONY’ star Daisy Toye says this buzzy beauty treatment made Martha Stewart look ‘like she had a facelift’",
+      "originalTitle": null,
+      "summary": "The \"Real Housewives of New York City\" star is looking to test it out for herself.",
+      "url": "https://pagesix.com/2026/12/01/style/rhony-star-daisy-toye-says-this-buzzy-beauty-treatment-made-martha-stewart-look-like-she-had-a-facelift/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fdaisy-toye-reveals-latest-cosmetic-150614024.jpg?w%3D1024",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-01T22:02:04.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-47518d8896"
+    },
+    {
+      "id": "4a0ccb912b2a00e7",
+      "title": "Pink Ditches Wedding Ring After Husband Carey Hart's Alleged Dating App Profile Leaks",
+      "originalTitle": null,
+      "summary": "Pink looks like she said \"peace out\" to her wedding band ... ditching the ring in her first public appearance since her husband's alleged dating app profile leaked.",
+      "url": "https://www.tmz.com/2026/12/01/pink-stops-wearing-wedding-ring/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-01T21:57:34.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-40cc856982"
+    }
+  ]
+}
