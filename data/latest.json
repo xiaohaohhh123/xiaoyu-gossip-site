@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T11:06:13.826Z",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T18:20:36.397Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 267,
-    "afterFilter": 49,
+    "totalCollected": 259,
+    "afterFilter": 42,
     "selected": 8,
     "domesticSelected": 5,
     "domesticRatio": 63,
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1368
+        "ms": 1590
       },
       {
         "id": "toutiao",
@@ -27,27 +27,27 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 1410
+        "ms": 1329
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 28,
         "error": null,
         "httpStatus": 200,
-        "ms": 999
+        "ms": 1053
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 10,
+        "count": 9,
         "error": null,
         "httpStatus": 200,
-        "ms": 770
+        "ms": 1277
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 897
+        "ms": 938
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 1157
+        "ms": 1500
       },
       {
         "id": "hupu",
@@ -77,7 +77,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1124
+        "ms": 1147
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1139
+        "ms": 1127
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1170
+        "ms": 1683
       }
     ],
     "ai": {
@@ -108,98 +108,30 @@
     "totalSources": 9
   },
   "mustEat": [
-    "c421fdebbbe056f4",
     "b7d62edf1c31670d",
-    "e1f4351981df58fc"
+    "e298cdcf2c024d92"
   ],
   "sections": {
-    "life": [
-      "7f9bb537338ab1de"
-    ],
+    "life": [],
     "romance": [
-      "b7d62edf1c31670d",
-      "695558718db489f7"
+      "ab61fb977d7b9e3d"
     ],
     "oddity": [
-      "cbcdd40c97cc4762"
+      "c5c8a6fd8786a389"
     ],
     "twist": [],
-    "entertainment": [],
+    "entertainment": [
+      "355b08eb144ed75a",
+      "414b674429cedd92"
+    ],
     "overseas": [
-      "e1f4351981df58fc",
-      "f7dc1249e8b2eff3",
-      "16ddb47a17988e39"
+      "e298cdcf2c024d92",
+      "8b26f4b52195cd89",
+      "e459291b5852ba2c"
     ]
   },
-  "events": [
-    {
-      "id": "ev-5a1a2aeff2",
-      "title": "罕见病女孩智力仅1岁 妈妈回应",
-      "sources": [
-        "baidu",
-        "toutiao"
-      ],
-      "fact": {
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
-        "mediaCount": 0,
-        "platformCount": 2
-      },
-      "timeline": [
-        {
-          "at": "2026-12-02T11:06:08.637Z",
-          "title": "罕见病女孩智力仅1岁 妈妈回应",
-          "source": "百度热搜",
-          "url": "https://m.baidu.com/s?word=%E7%BD%95%E8%A7%81%E7%97%85%E5%A5%B3%E5%AD%A9%E6%99%BA%E5%8A%9B%E4%BB%851%E5%B2%81+%E5%A6%88%E5%A6%88%E5%9B%9E%E5%BA%94&sa=fyb_news",
-          "kind": "platform"
-        },
-        {
-          "at": "2026-12-02T11:06:08.719Z",
-          "title": "罕见病女孩智力仅1岁 妈妈回应",
-          "source": "今日头条·热榜",
-          "url": "https://www.toutiao.com/trending/7714608040234566194/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714608040234566194%22%2C%22hot_board_impr_id%22%3A%22202612021906088BDFC6542125D52777D2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BD%95%E8%A7%81%E7%97%85%E5%A5%B3%E5%AD%A9%E6%99%BA%E5%8A%9B%E4%BB%851%E5%B2%81+%E5%A6%88%E5%A6%88%E5%9B%9E%E5%BA%94%22%7D&rank=&style_id=40132&topic_id=7714608040234566194",
-          "kind": "platform"
-        }
-      ],
-      "itemId": "cbcdd40c97cc4762"
-    }
-  ],
+  "events": [],
   "items": [
-    {
-      "id": "c421fdebbbe056f4",
-      "title": "2023年以来山东各级法院受理道交案件40.8万件",
-      "originalTitle": null,
-      "summary": "中新网济南12月2日电 (记者 梁犇)山东省高级人民法院党组成员、副院长孙英12月2日通报称，2023年以来，该省各级法院受理道路交通事故损害赔偿责任纠纷案件(以下简称“道交案件”)408809件，年均收案10万件以上，一直位居该省法院民事案件收案数量前五位；审结388502件，各项质效指标连续多年优于或处于审判质量管理指标体系参考区间。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741487.shtml",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "scene",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-02T09:26:29.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 81,
-      "ruleScore": 81,
-      "eventId": "ev-877b1ea087"
-    },
     {
       "id": "b7d62edf1c31670d",
       "title": "十多年老jr第一次求建议，老婆出轨，要不要报复第三者。",
@@ -210,7 +142,7 @@
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "story",
-      "publishedAt": "2026-12-02T11:06:08.439Z",
+      "publishedAt": "2026-12-02T18:20:29.964Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -235,16 +167,220 @@
       "eventId": "ev-dcdd875987"
     },
     {
-      "id": "e1f4351981df58fc",
-      "title": "A.J. in 'Empire Records' 'Memba Him?!",
+      "id": "e298cdcf2c024d92",
+      "title": "Disney star Halle Bailey and ex DDG’s extraordinary salaries exposed in pricey custody battle settlement",
       "originalTitle": null,
-      "summary": "American actor Johnny Whitworth was 19 years old when he played A.J. -- the art school hopeful who takes on a gamut of situations while employed by the Delaware record store -- in the 1995 cult masterpiece, \"Empire Recor…",
-      "url": "https://www.tmz.com/2026/12/02/johnny-whitworth-as-aj-in-empire-records-then-and-now/",
+      "summary": "The former couple share 2-year-old son Halo, who was born less than a year before they called it quits in October 2024.",
+      "url": "https://pagesix.com/2026/12/02/celebrity-news/halle-bailey-and-ddgs-monthly-incomes-revealed-in-child-custody-settlement/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fl-r-ddg-halle-bailey-150715021.jpg?w%3D683",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-02T17:53:08.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-410e2fc355"
+    },
+    {
+      "id": "ab61fb977d7b9e3d",
+      "title": "广东推动延长婚假 多地宣布结婚有奖",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E5%B9%BF%E4%B8%9C%E6%8E%A8%E5%8A%A8%E5%BB%B6%E9%95%BF%E5%A9%9A%E5%81%87+%E5%A4%9A%E5%9C%B0%E5%AE%A3%E5%B8%83%E7%BB%93%E5%A9%9A%E6%9C%89%E5%A5%96&sa=fyb_news",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-02T18:20:30.365Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-4601db5638"
+    },
+    {
+      "id": "c5c8a6fd8786a389",
+      "title": "万万没想到ai第一个干掉的是数学",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644343718.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-02T18:20:29.964Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-9542fce5be"
+    },
+    {
+      "id": "355b08eb144ed75a",
+      "title": "山西：以青春视角解码非遗 以镜头直播传承文脉",
+      "originalTitle": null,
+      "summary": "中新网太原12月2日电 (记者 杨静)2026年“青耘三晋”山西青年电商主播大赛非遗推广专项赛现场展演暨颁奖仪式2日在山西师范大学举行，这场以青春为名、以非遗为核的赛事迎来收官，55支团队获奖。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741625.shtml",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-02T12:29:13.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 27,
+      "ruleScore": 27,
+      "eventId": "ev-929ad53dca"
+    },
+    {
+      "id": "414b674429cedd92",
+      "title": "“剧本杀”里探案学法 浙江打造沉浸式青少年普法场景",
+      "originalTitle": null,
+      "summary": "中新网杭州12月2日电(郭其钰)当抽象的法条化作剧本线索，庄严的庭审被搬进影视片场，法治不再只是课本上的文字，变成了一场青少年亲身参与、抽丝剥茧的探案之旅。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741602.shtml",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-02T12:06:07.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 25,
+      "ruleScore": 25,
+      "eventId": "ev-33a4754fcb"
+    },
+    {
+      "id": "8b26f4b52195cd89",
+      "title": "Taylor Swift is pretty in pink Valentino at the Hollywood Reporter’s Women in Entertainment Gala",
+      "originalTitle": null,
+      "summary": "She's receiving the Sherry Lansing Leadership Award during the ceremony.",
+      "url": "https://pagesix.com/2026/12/02/style/taylor-swift-wears-pink-valentino-dress-at-hollywood-reporter-women-in-entertainment-gala/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Ftaylor-swift-hollywood-reporters-annual-150724747.jpg?w%3D683",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-02T17:51:55.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-9890805ee1"
+    },
+    {
+      "id": "e459291b5852ba2c",
+      "title": "Pink and Carey Hart's Divorce Is Essentially a Done Deal, Decided to Split a Year Ago",
+      "originalTitle": null,
+      "summary": "Pink and Carey Hart decided to divorce over a year ago, and they've already ironed out the details of their split and are now just waiting to pull the trigger. Sources familiar with the situation tell TMZ ...",
+      "url": "https://www.tmz.com/2026/12/02/pink-carey-hart-divorce-is-a-done-deal/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-02T08:01:31.000Z",
+      "publishedAt": "2026-12-02T16:50:46.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -264,180 +400,9 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 4,
-      "ruleScore": 4,
-      "eventId": "ev-e8fb7f45fe"
-    },
-    {
-      "id": "7f9bb537338ab1de",
-      "title": "房东房租3千涨2万被拒当街泼粪围车",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%88%BF%E4%B8%9C%E6%88%BF%E7%A7%9F3%E5%8D%83%E6%B6%A82%E4%B8%87%E8%A2%AB%E6%8B%92%E5%BD%93%E8%A1%97%E6%B3%BC%E7%B2%AA%E5%9B%B4%E8%BD%A6%23&t=31&band_rank=14&Refer=top",
-      "image": "",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-02T11:06:08.309Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "weibo",
-      "sourceName": "微博热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://s.weibo.com/top/summary",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "weibo"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 61,
-      "ruleScore": 61,
-      "eventId": "ev-b506d83cf1"
-    },
-    {
-      "id": "695558718db489f7",
-      "title": "云南媒婆爿龙求婚成功",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://www.douyin.com/hot/2776162",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-02T11:06:08.454Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "douyin",
-      "sourceName": "抖音热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.douyin.com/hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "douyin"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 58,
-      "ruleScore": 58,
-      "eventId": "ev-5281985c54"
-    },
-    {
-      "id": "cbcdd40c97cc4762",
-      "title": "罕见病女孩智力仅1岁 妈妈回应",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E7%BD%95%E8%A7%81%E7%97%85%E5%A5%B3%E5%AD%A9%E6%99%BA%E5%8A%9B%E4%BB%851%E5%B2%81+%E5%A6%88%E5%A6%88%E5%9B%9E%E5%BA%94&sa=fyb_news",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-02T11:06:08.637Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
-      "fact": {
-        "platformCount": 2,
-        "platformSources": [
-          "baidu",
-          "toutiao"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 64,
-      "ruleScore": 64,
-      "eventId": "ev-5a1a2aeff2"
-    },
-    {
-      "id": "f7dc1249e8b2eff3",
-      "title": "Kevin Costner’s son Hayes, 17, commits to play volleyball for Penn State after acting debut",
-      "originalTitle": null,
-      "summary": "The 17-year-old will play Division I volleyball for the Nittany Lions after standout performances at Santa Barbara High School.",
-      "url": "https://pagesix.com/2026/12/02/celebrity-news/kevin-costners-son-hayes-17-commits-to-play-volleyball-for-penn-state/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fkevin-costner-s-son-hayes-150667338.jpg?w%3D1024",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-02T06:09:05.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-88804d1fbc"
-    },
-    {
-      "id": "16ddb47a17988e39",
-      "title": "Ireland Baldwin gives birth to baby No. 2 with boyfriend RAC",
-      "originalTitle": null,
-      "summary": "The couple, who started dating in 2021, are also the parents of 3-year-old daughter Holland. Baldwin announced her pregnancy news in May.",
-      "url": "https://pagesix.com/2026/12/01/parents/ireland-baldwin-gives-birth-to-baby-no-2-with-boyfriend-rac/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F08%2Fireland-baldwin-gives-birth-baby-150650378.jpg?w%3D768",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-02T02:59:31.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-70cd695810"
+      "eventId": "ev-96a0cf2fa6"
     }
   ]
 }
