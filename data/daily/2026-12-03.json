@@ -1,10 +1,10 @@
 {
   "date": "2026-12-03",
-  "generatedAt": "2026-12-02T18:20:36.397Z",
+  "generatedAt": "2026-12-03T04:06:06.381Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 259,
-    "afterFilter": 42,
+    "totalCollected": 258,
+    "afterFilter": 43,
     "selected": 8,
     "domesticSelected": 5,
     "domesticRatio": 63,
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1590
+        "ms": 1464
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 1329
+        "ms": 943
       },
       {
         "id": "weibo",
@@ -37,7 +37,7 @@
         "count": 28,
         "error": null,
         "httpStatus": 200,
-        "ms": 1053
+        "ms": 853
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 9,
         "error": null,
         "httpStatus": 200,
-        "ms": 1277
+        "ms": 551
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 938
+        "ms": 652
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 1500
+        "ms": 964
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 1147
+        "ms": 1016
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1127
+        "ms": 933
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1683
+        "ms": 1509
       }
     ],
     "ai": {
@@ -108,41 +108,77 @@
     "totalSources": 9
   },
   "mustEat": [
+    "4e1f2c2f174647d3",
     "b7d62edf1c31670d",
-    "e298cdcf2c024d92"
+    "821b8e2bbfead2f3"
   ],
   "sections": {
-    "life": [],
+    "life": [
+      "31e13f02b67c9883"
+    ],
     "romance": [
-      "ab61fb977d7b9e3d"
+      "b7d62edf1c31670d"
     ],
     "oddity": [
       "c5c8a6fd8786a389"
     ],
     "twist": [],
     "entertainment": [
-      "355b08eb144ed75a",
-      "414b674429cedd92"
+      "e79900e6d9695b90"
     ],
     "overseas": [
-      "e298cdcf2c024d92",
-      "8b26f4b52195cd89",
-      "e459291b5852ba2c"
+      "821b8e2bbfead2f3",
+      "06bc4e965b132b2f",
+      "dc1df4ef332810b7"
     ]
   },
   "events": [],
   "items": [
     {
+      "id": "4e1f2c2f174647d3",
+      "title": "四川成都：守在楼下的物业，跨界做起“上门养老”",
+      "originalTitle": null,
+      "summary": "中新网成都12月3日电(陈选斌)敲开单元房门，物业工作人员进门为老人测量血压、排查家中安全隐患，临走顺手带走生活垃圾。在成都肖家河街道超洋花园小区，原本负责小区安保、保洁、客服的物业队伍，正新增一项上门养老服务。这一“物业+养老”试点已试运行两个多月，兼顾兜底保障与个性化照料的模式，近来受到关注。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741842.shtml",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-03T02:45:39.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 82,
+      "ruleScore": 82,
+      "eventId": "ev-294a229efc"
+    },
+    {
       "id": "b7d62edf1c31670d",
       "title": "十多年老jr第一次求建议，老婆出轨，要不要报复第三者。",
       "originalTitle": null,
-      "summary": "事情已经发生半个月了，前两天已经协商好离婚，下周预约了去领证。现在很纠结要不要把这事告诉对方家庭。求助一下兄弟们的建议。\n \n 11.13那天我人在外省，预约了保洁阿姨上门去家里大扫除，14号那天早上她八点到了发现家里没人，给我打电话，我以为她睡觉没听到门铃声，打电话给她，听声音在开车，跟我说早上有事出去了一下，现在就回家。当时就感觉不对劲了（因为结婚三年来她周末的时候很懒都是雷打不动十一点快中午才起床），我说没事，打完电话我就微信结账给阿姨让她下次再来，然后去物业经理查我家两辆车的出库记录，发现她的车昨晚就没回来过。这时候我就知道出事了。然后这些天都多方求证找证据发现已经出轨半年了。",
+      "summary": "事情已经发生半个月了，前两天已经协商好离婚，下周预约了去领证。现在很纠结要不要把这事告诉对方家庭。求助一下兄弟们的建议。\n 11.13那天我人在外省，预约了保洁阿姨上门去家里大扫除，14号那天早上她八点到了发现家里没人，给我打电话，我以为她睡觉没听到门铃声，打电话给她，听声音在开车，跟我说早上有事出去了一下，现在就回家。当时就感觉不对劲了（因为结婚三年来她周末的时候很懒都是雷打不动十一点快中午才起床），我说没事，打完电话我就微信结账给阿姨让她下次再来，然后去物业经理查我家两辆车的出库记录，发现她的车昨晚就没回来过。这时候我就知道出事了。然后这些天都多方求证找证据发现已经出轨半年了。",
       "url": "https://bbs.hupu.com/644355387.html",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "story",
-      "publishedAt": "2026-12-02T18:20:29.964Z",
+      "publishedAt": "2026-12-03T04:06:00.280Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -167,16 +203,16 @@
       "eventId": "ev-dcdd875987"
     },
     {
-      "id": "e298cdcf2c024d92",
-      "title": "Disney star Halle Bailey and ex DDG’s extraordinary salaries exposed in pricey custody battle settlement",
+      "id": "821b8e2bbfead2f3",
+      "title": "Justin Timberlake sparks new rift with *NSYNC bandmates after scrapping reunion plans: report",
       "originalTitle": null,
-      "summary": "The former couple share 2-year-old son Halo, who was born less than a year before they called it quits in October 2024.",
-      "url": "https://pagesix.com/2026/12/02/celebrity-news/halle-bailey-and-ddgs-monthly-incomes-revealed-in-child-custody-settlement/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fl-r-ddg-halle-bailey-150715021.jpg?w%3D683",
+      "summary": "The \"Cry Me a River\" singer reportedly pulled a bait-and-switch on his former bandmates.",
+      "url": "https://pagesix.com/2026/12/02/entertainment/justin-timberlake-sparks-new-rift-with-nsync-bandmates-after-scrapping-reunion-plans-report/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fl-r-chris-kirkpatrick-jc-150775436.jpg?w%3D1024",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-02T17:53:08.000Z",
+      "publishedAt": "2026-12-03T02:17:22.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -198,19 +234,19 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-410e2fc355"
+      "eventId": "ev-8af1ae75b6"
     },
     {
-      "id": "ab61fb977d7b9e3d",
-      "title": "广东推动延长婚假 多地宣布结婚有奖",
+      "id": "31e13f02b67c9883",
+      "title": "俩儿子拒绝支付母亲赡养费 法院判了",
       "originalTitle": null,
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%B9%BF%E4%B8%9C%E6%8E%A8%E5%8A%A8%E5%BB%B6%E9%95%BF%E5%A9%9A%E5%81%87+%E5%A4%9A%E5%9C%B0%E5%AE%A3%E5%B8%83%E7%BB%93%E5%A9%9A%E6%9C%89%E5%A5%96&sa=fyb_news",
+      "url": "https://m.baidu.com/s?word=%E4%BF%A9%E5%84%BF%E5%AD%90%E6%8B%92%E7%BB%9D%E6%94%AF%E4%BB%98%E6%AF%8D%E4%BA%B2%E8%B5%A1%E5%85%BB%E8%B4%B9+%E6%B3%95%E9%99%A2%E5%88%A4%E4%BA%86&sa=fyb_news",
       "image": "",
-      "category": "romance",
-      "topicClass": "romance",
+      "category": "family",
+      "topicClass": "family",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-02T18:20:30.365Z",
+      "publishedAt": "2026-12-03T04:06:00.684Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "baidu",
@@ -230,9 +266,9 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 63,
-      "ruleScore": 63,
-      "eventId": "ev-4601db5638"
+      "score": 59,
+      "ruleScore": 59,
+      "eventId": "ev-9199646ed1"
     },
     {
       "id": "c5c8a6fd8786a389",
@@ -244,7 +280,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-02T18:20:29.964Z",
+      "publishedAt": "2026-12-03T04:06:00.280Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -269,16 +305,16 @@
       "eventId": "ev-9542fce5be"
     },
     {
-      "id": "355b08eb144ed75a",
-      "title": "山西：以青春视角解码非遗 以镜头直播传承文脉",
+      "id": "e79900e6d9695b90",
+      "title": "侵权“融脸”易 维权“护脸”难",
       "originalTitle": null,
-      "summary": "中新网太原12月2日电 (记者 杨静)2026年“青耘三晋”山西青年电商主播大赛非遗推广专项赛现场展演暨颁奖仪式2日在山西师范大学举行，这场以青春为名、以非遗为核的赛事迎来收官，55支团队获奖。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741625.shtml",
+      "summary": "融”出来的脸“似像非像”，却比AI换脸更难防。继明星之后，一些普通人也开始遭遇“AI融脸”——",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741746.shtml",
       "image": "",
       "category": "entertainment",
       "topicClass": "entertainment",
       "contentLevel": "story",
-      "publishedAt": "2026-12-02T12:29:13.000Z",
+      "publishedAt": "2026-12-02T23:25:53.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "chinanews-society",
@@ -298,55 +334,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 27,
-      "ruleScore": 27,
-      "eventId": "ev-929ad53dca"
+      "score": 24,
+      "ruleScore": 24,
+      "eventId": "ev-d0a8fd62d4"
     },
     {
-      "id": "414b674429cedd92",
-      "title": "“剧本杀”里探案学法 浙江打造沉浸式青少年普法场景",
+      "id": "06bc4e965b132b2f",
+      "title": "Leonardo DiCaprio spotted with mystery injury at Art Basel Miami",
       "originalTitle": null,
-      "summary": "中新网杭州12月2日电(郭其钰)当抽象的法条化作剧本线索，庄严的庭审被搬进影视片场，法治不再只是课本上的文字，变成了一场青少年亲身参与、抽丝剥茧的探案之旅。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741602.shtml",
-      "image": "",
-      "category": "entertainment",
-      "topicClass": "entertainment",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-02T12:06:07.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 25,
-      "ruleScore": 25,
-      "eventId": "ev-33a4754fcb"
-    },
-    {
-      "id": "8b26f4b52195cd89",
-      "title": "Taylor Swift is pretty in pink Valentino at the Hollywood Reporter’s Women in Entertainment Gala",
-      "originalTitle": null,
-      "summary": "She's receiving the Sherry Lansing Leadership Award during the ceremony.",
-      "url": "https://pagesix.com/2026/12/02/style/taylor-swift-wears-pink-valentino-dress-at-hollywood-reporter-women-in-entertainment-gala/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Ftaylor-swift-hollywood-reporters-annual-150724747.jpg?w%3D683",
+      "summary": "He was spotted at the fair at the Convention Center wearing an arm brace.",
+      "url": "https://pagesix.com/2026/12/02/celebrity-news/leonardo-dicaprio-spotted-with-mystery-injury-at-art-basel/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fleonardo-dicaprio-seen-sony-pictures-150477617.jpg?w%3D681",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-02T17:51:55.000Z",
+      "publishedAt": "2026-12-03T01:22:45.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -368,19 +370,19 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-9890805ee1"
+      "eventId": "ev-2b9796662b"
     },
     {
-      "id": "e459291b5852ba2c",
-      "title": "Pink and Carey Hart's Divorce Is Essentially a Done Deal, Decided to Split a Year Ago",
+      "id": "dc1df4ef332810b7",
+      "title": "Jensen Huang: Coldplay Kiss Cam Scandal's Kristin Cabot Wishes He Stepped Down",
       "originalTitle": null,
-      "summary": "Pink and Carey Hart decided to divorce over a year ago, and they've already ironed out the details of their split and are now just waiting to pull the trigger. Sources familiar with the situation tell TMZ ...",
-      "url": "https://www.tmz.com/2026/12/02/pink-carey-hart-divorce-is-a-done-deal/",
+      "summary": "Jensen Huang should have known when to bow out, and stay out, of his role at Nvidia ... this according to the Coldplay Kiss Cam scandal's Kirstin Cabot.",
+      "url": "https://www.tmz.com/2026/12/02/jensen-huang-should-have-stepped-down-according-to-kristin-cabot/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-02T16:50:46.000Z",
+      "publishedAt": "2026-12-03T02:09:34.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -402,7 +404,7 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-96a0cf2fa6"
+      "eventId": "ev-e93afa2844"
     }
   ]
 }
