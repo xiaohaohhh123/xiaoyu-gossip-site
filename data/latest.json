@@ -1,13 +1,13 @@
 {
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T04:06:06.381Z",
+  "generatedAt": "2026-12-03T15:13:58.067Z",
   "timezone": "Asia/Shanghai",
   "meta": {
     "totalCollected": 258,
-    "afterFilter": 43,
-    "selected": 8,
-    "domesticSelected": 5,
-    "domesticRatio": 63,
+    "afterFilter": 31,
+    "selected": 7,
+    "domesticSelected": 4,
+    "domesticRatio": 57,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1464
+        "ms": 1817
       },
       {
         "id": "toutiao",
@@ -27,27 +27,27 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 943
+        "ms": 923
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 28,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 853
+        "ms": 930
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 9,
+        "count": 7,
         "error": null,
         "httpStatus": 200,
-        "ms": 551
+        "ms": 692
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 652
+        "ms": 831
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 964
+        "ms": 1120
       },
       {
         "id": "hupu",
@@ -77,7 +77,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 1016
+        "ms": 1082
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 933
+        "ms": 1102
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1509
+        "ms": 1041
       }
     ],
     "ai": {
@@ -108,43 +108,40 @@
     "totalSources": 9
   },
   "mustEat": [
-    "4e1f2c2f174647d3",
-    "b7d62edf1c31670d",
-    "821b8e2bbfead2f3"
+    "bae5346418875c7a",
+    "b16ca349b1183b2e"
   ],
   "sections": {
     "life": [
-      "31e13f02b67c9883"
+      "2c281cc14f1bba2b"
     ],
     "romance": [
-      "b7d62edf1c31670d"
+      "233c7c4ca36b1106"
     ],
     "oddity": [
-      "c5c8a6fd8786a389"
+      "e8fa1463c85c0cad"
     ],
     "twist": [],
-    "entertainment": [
-      "e79900e6d9695b90"
-    ],
+    "entertainment": [],
     "overseas": [
-      "821b8e2bbfead2f3",
-      "06bc4e965b132b2f",
-      "dc1df4ef332810b7"
+      "b16ca349b1183b2e",
+      "65626f97a12f0f35",
+      "5ab7ef5e9c34fa24"
     ]
   },
   "events": [],
   "items": [
     {
-      "id": "4e1f2c2f174647d3",
-      "title": "四川成都：守在楼下的物业，跨界做起“上门养老”",
+      "id": "bae5346418875c7a",
+      "title": "汕头海滨小镇焕新颜：连片土地改造激活区域经济",
       "originalTitle": null,
-      "summary": "中新网成都12月3日电(陈选斌)敲开单元房门，物业工作人员进门为老人测量血压、排查家中安全隐患，临走顺手带走生活垃圾。在成都肖家河街道超洋花园小区，原本负责小区安保、保洁、客服的物业队伍，正新增一项上门养老服务。这一“物业+养老”试点已试运行两个多月，兼顾兜底保障与个性化照料的模式，近来受到关注。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741842.shtml",
+      "summary": "中新网汕头12月3日电 (孙秋霞 冯建奎)“以前田块碎、路又窄，收割机进不来，年轻人进城打工，留守老人没有力气，导致很多田撂荒。现在连成一片，播种、收割都不用人力。”汕头潮南区种田大户郑康泽近日接受采访时说。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742363.shtml",
       "image": "",
       "category": "family",
       "topicClass": "family",
       "contentLevel": "story",
-      "publishedAt": "2026-12-03T02:45:39.000Z",
+      "publishedAt": "2026-12-03T14:21:19.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "chinanews-society",
@@ -164,21 +161,89 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 82,
-      "ruleScore": 82,
-      "eventId": "ev-294a229efc"
+      "score": 79,
+      "ruleScore": 79,
+      "eventId": "ev-1b7b50305f"
     },
     {
-      "id": "b7d62edf1c31670d",
-      "title": "十多年老jr第一次求建议，老婆出轨，要不要报复第三者。",
+      "id": "b16ca349b1183b2e",
+      "title": "‘Hunting Wives’ star Malin Akerman opens up about being a ‘sex symbol’ at 48: ‘We’re not expired at 30!’",
       "originalTitle": null,
-      "summary": "事情已经发生半个月了，前两天已经协商好离婚，下周预约了去领证。现在很纠结要不要把这事告诉对方家庭。求助一下兄弟们的建议。\n 11.13那天我人在外省，预约了保洁阿姨上门去家里大扫除，14号那天早上她八点到了发现家里没人，给我打电话，我以为她睡觉没听到门铃声，打电话给她，听声音在开车，跟我说早上有事出去了一下，现在就回家。当时就感觉不对劲了（因为结婚三年来她周末的时候很懒都是雷打不动十一点快中午才起床），我说没事，打完电话我就微信结账给阿姨让她下次再来，然后去物业经理查我家两辆车的出库记录，发现她的车昨晚就没回来过。这时候我就知道出事了。然后这些天都多方求证找证据发现已经出轨半年了。",
-      "url": "https://bbs.hupu.com/644355387.html",
+      "summary": "\"Margo uses sexuality as a superpower,\" she says of her on-screen Netflix character.",
+      "url": "https://pagesix.com/2026/12/03/style/hunting-wives-star-malin-akerman-opens-up-about-being-a-sex-symbol-at-48/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fmalin-akerman-alexa-150847762.jpg?w%3D528",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-03T14:52:46.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-b2afa78db7"
+    },
+    {
+      "id": "2c281cc14f1bba2b",
+      "title": "男子称因拒二房东年租从两千暴涨至两万，遭其泼粪围车，这种涨租幅度合理吗？二房东会面临哪些法律处罚？",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://www.zhihu.com/question/2111509353458917391",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-03T15:13:51.844Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "zhihu",
+      "sourceName": "知乎热榜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.zhihu.com/hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "zhihu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 57,
+      "ruleScore": 57,
+      "eventId": "ev-876d03c991"
+    },
+    {
+      "id": "233c7c4ca36b1106",
+      "title": "结婚4年还没磨合成功",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644381870.html",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-03T04:06:00.280Z",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-03T15:13:51.807Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -198,99 +263,31 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 74,
-      "ruleScore": 74,
-      "eventId": "ev-dcdd875987"
+      "score": 65,
+      "ruleScore": 65,
+      "eventId": "ev-cdb6f19c4f"
     },
     {
-      "id": "821b8e2bbfead2f3",
-      "title": "Justin Timberlake sparks new rift with *NSYNC bandmates after scrapping reunion plans: report",
-      "originalTitle": null,
-      "summary": "The \"Cry Me a River\" singer reportedly pulled a bait-and-switch on his former bandmates.",
-      "url": "https://pagesix.com/2026/12/02/entertainment/justin-timberlake-sparks-new-rift-with-nsync-bandmates-after-scrapping-reunion-plans-report/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fl-r-chris-kirkpatrick-jc-150775436.jpg?w%3D1024",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-03T02:17:22.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-8af1ae75b6"
-    },
-    {
-      "id": "31e13f02b67c9883",
-      "title": "俩儿子拒绝支付母亲赡养费 法院判了",
+      "id": "e8fa1463c85c0cad",
+      "title": "俄批评英法领导人有意延长俄乌冲突",
       "originalTitle": null,
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E4%BF%A9%E5%84%BF%E5%AD%90%E6%8B%92%E7%BB%9D%E6%94%AF%E4%BB%98%E6%AF%8D%E4%BA%B2%E8%B5%A1%E5%85%BB%E8%B4%B9+%E6%B3%95%E9%99%A2%E5%88%A4%E4%BA%86&sa=fyb_news",
-      "image": "",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-03T04:06:00.684Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "baidu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 59,
-      "ruleScore": 59,
-      "eventId": "ev-9199646ed1"
-    },
-    {
-      "id": "c5c8a6fd8786a389",
-      "title": "万万没想到ai第一个干掉的是数学",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://bbs.hupu.com/644343718.html",
-      "image": "",
+      "url": "https://www.toutiao.com/trending/7715033113378521610/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715033113378521610%22%2C%22hot_board_impr_id%22%3A%2220261203231351FA919E171BA2E79D9812%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BF%84%E6%89%B9%E8%AF%84%E8%8B%B1%E6%B3%95%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%9C%89%E6%84%8F%E5%BB%B6%E9%95%BF%E4%BF%84%E4%B9%8C%E5%86%B2%E7%AA%81%22%7D&rank=&style_id=40132&topic_id=7715033113378521610",
+      "image": "https://p3-sign.toutiaoimg.com/mosaic-legacy/2b29000036f8405561443~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1798848000&x-signature=3161Yq2WCn5qkivIrs0uqoQpjQ4%3D",
       "category": "oddity",
-      "topicClass": "oddity",
+      "topicClass": "scene",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-03T04:06:00.280Z",
+      "publishedAt": "2026-12-03T15:13:51.643Z",
       "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
+      "heat": 281312,
+      "sourceId": "toutiao",
+      "sourceName": "今日头条·热榜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "sourceHomepage": "https://www.toutiao.com/",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "hupu"
+          "toutiao"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -300,55 +297,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 63,
-      "ruleScore": 63,
-      "eventId": "ev-9542fce5be"
+      "score": 57,
+      "ruleScore": 57,
+      "eventId": "ev-7831e7fc15"
     },
     {
-      "id": "e79900e6d9695b90",
-      "title": "侵权“融脸”易 维权“护脸”难",
+      "id": "65626f97a12f0f35",
+      "title": "Mysterious new Nancy Guthrie letter sent to TMZ — nearly a year after 84-year-old disappeared",
       "originalTitle": null,
-      "summary": "融”出来的脸“似像非像”，却比AI换脸更难防。继明星之后，一些普通人也开始遭遇“AI融脸”——",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741746.shtml",
-      "image": "",
-      "category": "entertainment",
-      "topicClass": "entertainment",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-02T23:25:53.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 24,
-      "ruleScore": 24,
-      "eventId": "ev-d0a8fd62d4"
-    },
-    {
-      "id": "06bc4e965b132b2f",
-      "title": "Leonardo DiCaprio spotted with mystery injury at Art Basel Miami",
-      "originalTitle": null,
-      "summary": "He was spotted at the fair at the Convention Center wearing an arm brace.",
-      "url": "https://pagesix.com/2026/12/02/celebrity-news/leonardo-dicaprio-spotted-with-mystery-injury-at-art-basel/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fleonardo-dicaprio-seen-sony-pictures-150477617.jpg?w%3D681",
+      "summary": "The media outlet received an email from someone claiming to have \"significant information\" about Savannah Guthrie's mom disappearing from her home.",
+      "url": "https://pagesix.com/2026/12/03/celebrity-news/mysterious-new-nancy-guthrie-letter-sent-to-tmz-nearly-a-year-after-84-year-old-disappeared/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-savannahguthrie-120341835.jpg?w%3D1024",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-03T01:22:45.000Z",
+      "publishedAt": "2026-12-03T14:43:33.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -370,19 +333,19 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-2b9796662b"
+      "eventId": "ev-c0be8398e9"
     },
     {
-      "id": "dc1df4ef332810b7",
-      "title": "Jensen Huang: Coldplay Kiss Cam Scandal's Kristin Cabot Wishes He Stepped Down",
+      "id": "5ab7ef5e9c34fa24",
+      "title": "Jensen Huang Testifies in Front of the Senate, Watch Live Stream",
       "originalTitle": null,
-      "summary": "Jensen Huang should have known when to bow out, and stay out, of his role at Nvidia ... this according to the Coldplay Kiss Cam scandal's Kirstin Cabot.",
-      "url": "https://www.tmz.com/2026/12/02/jensen-huang-should-have-stepped-down-according-to-kristin-cabot/",
+      "summary": "Nvidia CEO Jensen Huang is back on the Hill today ... this time he's testifying in front of the Senate ... and TMZ is streaming live.",
+      "url": "https://www.tmz.com/2026/12/03/nvidia-ceo-jensen-huang-testifies-in-front-of-senate/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-03T02:09:34.000Z",
+      "publishedAt": "2026-12-03T14:38:27.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -404,7 +367,7 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-e93afa2844"
+      "eventId": "ev-688fd6a14a"
     }
   ]
 }
