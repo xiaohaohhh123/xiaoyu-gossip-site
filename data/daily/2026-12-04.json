@@ -1,13 +1,13 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-03T22:11:01.821Z",
+  "generatedAt": "2026-12-04T05:26:51.982Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 268,
-    "afterFilter": 37,
-    "selected": 8,
-    "domesticSelected": 5,
-    "domesticRatio": 63,
+    "totalCollected": 266,
+    "afterFilter": 40,
+    "selected": 10,
+    "domesticSelected": 7,
+    "domesticRatio": 70,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1575
+        "ms": 1573
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 1364
+        "ms": 1038
       },
       {
         "id": "weibo",
@@ -37,17 +37,17 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1084
+        "ms": 787
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 10,
+        "count": 9,
         "error": null,
         "httpStatus": 200,
-        "ms": 1364
+        "ms": 590
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 1026
+        "ms": 667
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 1350
+        "ms": 947
       },
       {
         "id": "hupu",
@@ -77,7 +77,7 @@
         "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 1321
+        "ms": 908
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1336
+        "ms": 901
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 2012
+        "ms": 1360
       }
     ],
     "ai": {
@@ -108,31 +108,137 @@
     "totalSources": 9
   },
   "mustEat": [
+    "25e5df2dd9f17ff8",
+    "a9b4b563e3f49f9d",
+    "0b4b653960147a97",
     "7ff3ad6c9eec1d25",
-    "bae5346418875c7a",
-    "4b328fd84e671db3"
+    "af55d5b5d08106a4"
   ],
   "sections": {
     "life": [
-      "bae5346418875c7a",
-      "2c281cc14f1bba2b"
+      "a9b4b563e3f49f9d",
+      "0b4b653960147a97"
     ],
     "romance": [
-      "e81afb04f3893322"
+      "af55d5b5d08106a4",
+      "cd3bdc1cbede35e8"
     ],
     "oddity": [
+      "7ff3ad6c9eec1d25",
       "b3f7e4e6e653017b"
     ],
     "twist": [],
     "entertainment": [],
     "overseas": [
-      "4b328fd84e671db3",
-      "8ecd8bb32cbcd714",
-      "1c1dfe08fe6e9b6a"
+      "9148ce91573448ae",
+      "733701ee112e169f",
+      "1dafc73a5444c7e0"
     ]
   },
   "events": [],
   "items": [
+    {
+      "id": "25e5df2dd9f17ff8",
+      "title": "老婆闺蜜要来家里住9天，我不高兴了正常吗",
+      "originalTitle": null,
+      "summary": "刚生小孩一个多月，现在老婆和我妈照顾，我正常上班，家务做饭都是我，小孩两个人轮班带，我有空也会搭把手。现在老婆从小玩到大的闺蜜近期辞职想过来看看她，打算住9天左右，因路途比较远情谊难得，我也没有拒绝……但家里较小，只有一个小房间能给朋友住，另外怕我妈要多个人照顾吃饭以及生活起居多了外人麻烦，建议时间缩短一些，比如4.5天～然后老婆就很不开心，说那不用来了～\n 可能我们江浙沪较少这种关系，打扰别人刚生娃这么久一般不好意思～\n 她现在就觉得互相价值观不一样了，摆脸色，糟心……",
+      "url": "https://bbs.hupu.com/644383811.html",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-04T05:26:46.422Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 87,
+      "ruleScore": 87,
+      "eventId": "ev-a559c53760"
+    },
+    {
+      "id": "a9b4b563e3f49f9d",
+      "title": "灭火器消防栓失灵、消防车通道被占……耽误救援谁担责？",
+      "originalTitle": null,
+      "summary": "中新网北京12月4日电(记者 高萌)小区业主家中失火，却发现灭火器没有干粉、消防栓无水可用、消防车通道被人占用……接二连三的“掉链子”延误了救援。物业和车主应该如何担责？",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742542.shtml",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-04T02:47:00.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 77,
+      "ruleScore": 77,
+      "eventId": "ev-bac7714e58"
+    },
+    {
+      "id": "0b4b653960147a97",
+      "title": "物业服务人单方面提高物业费有效力吗？法院这样判",
+      "originalTitle": null,
+      "summary": "中新网北京12月4日电(记者 高萌)未经业主共同决定，物业服务人单方面提高物业费标准，对业主有约束力吗？",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742543.shtml",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-04T02:47:58.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 75,
+      "ruleScore": 75,
+      "eventId": "ev-6042d93988"
+    },
     {
       "id": "7ff3ad6c9eec1d25",
       "title": "理财产品被强制赎回损失近7万元，银行该担责吗？法院判了",
@@ -163,89 +269,55 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 77,
-      "ruleScore": 77,
+      "score": 75,
+      "ruleScore": 75,
       "eventId": "ev-30fe31b7bc"
     },
     {
-      "id": "bae5346418875c7a",
-      "title": "汕头海滨小镇焕新颜：连片土地改造激活区域经济",
+      "id": "af55d5b5d08106a4",
+      "title": "有人帮我分析下我老婆是出轨了吗",
       "originalTitle": null,
-      "summary": "中新网汕头12月3日电 (孙秋霞 冯建奎)“以前田块碎、路又窄，收割机进不来，年轻人进城打工，留守老人没有力气，导致很多田撂荒。现在连成一片，播种、收割都不用人力。”汕头潮南区种田大户郑康泽近日接受采访时说。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742363.shtml",
+      "summary": "出差两天回来，刚到家，想和老婆亲热下，老婆以前都让我摸RF，结果现在都不让我摸，不管怎么说都不想让我碰，回想起之前接吻也很不愿意，哪怕我这次生气也没用，我们结婚一年还没有生娃，可能是她出轨了吗还是什么原因，感觉她不愿意和我亲密接触了，非常失望，而且是在我们已经两天都没见的情况下，她还是这样，我觉得很奇怪，接受不了，昨天晚上视频还很想我的样子。她最近因为减肥经常去上瑜伽课，上周还单独约瑜伽老师去吃饭玩了一天，我一般都对她很放心，没往别的地方想过。但是回想起之前在网上看到的，人的身体骗不了人，如果一个女人抗拒和你身体接触，多半心理已经离你很远了。现在坐在车里二三十分钟了，她也没有一个解释或者电话，感觉真的很失望。",
+      "url": "https://bbs.hupu.com/644400615.html",
       "image": "",
-      "category": "family",
-      "topicClass": "family",
+      "category": "romance",
+      "topicClass": "romance",
       "contentLevel": "story",
-      "publishedAt": "2026-12-03T14:21:19.000Z",
-      "timeBasis": "source",
+      "publishedAt": "2026-12-04T05:26:46.422Z",
+      "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
       "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
         ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
       },
       "reversal": false,
       "translated": false,
-      "score": 77,
-      "ruleScore": 77,
-      "eventId": "ev-1b7b50305f"
+      "score": 74,
+      "ruleScore": 74,
+      "eventId": "ev-d5f85264bb"
     },
     {
-      "id": "4b328fd84e671db3",
-      "title": "Broadway performer shades Ariana Madix, calls industry ‘Make-A-Wish foundation for failed reality TV stars’",
-      "originalTitle": null,
-      "summary": "The \"Vanderpump Rules\" alum starred as Roxie Hart in \"Chicago\" after her headline-making 2023 cheating scandal with ex Tom Sandoval.",
-      "url": "https://pagesix.com/2026/12/03/celebrity-news/broadway-performer-shades-ariana-madix-calls-industry-make-a-wish-foundation-for-failed-reality-tv-stars/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fbroadway-performer-shades-ariana-madix-150888073.jpg?w%3D819",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-03T22:00:06.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-7dd5665b56"
-    },
-    {
-      "id": "2c281cc14f1bba2b",
-      "title": "男子称因拒二房东年租从两千暴涨至两万，遭其泼粪围车，这种涨租幅度合理吗？二房东会面临哪些法律处罚？",
+      "id": "cd3bdc1cbede35e8",
+      "title": "婆婆在明知泡面过期的情况下给了我一箱泡面，我表面开心收下但是心里不太舒服，可以被理解吗？",
       "originalTitle": null,
       "summary": "",
-      "url": "https://www.zhihu.com/question/2111509353458917391",
+      "url": "https://www.zhihu.com/question/2109658588734026595",
       "image": "",
-      "category": "family",
-      "topicClass": "family",
+      "category": "romance",
+      "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-03T22:10:55.261Z",
+      "publishedAt": "2026-12-04T05:26:46.460Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "zhihu",
@@ -265,43 +337,9 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 57,
-      "ruleScore": 57,
-      "eventId": "ev-876d03c991"
-    },
-    {
-      "id": "e81afb04f3893322",
-      "title": "女子躲衣柜听到婆婆挑拨离间女儿",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E8%BA%B2%E8%A1%A3%E6%9F%9C%E5%90%AC%E5%88%B0%E5%A9%86%E5%A9%86%E6%8C%91%E6%8B%A8%E7%A6%BB%E9%97%B4%E5%A5%B3%E5%84%BF%23&t=31&band_rank=22&Refer=top",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-03T22:10:54.991Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "weibo",
-      "sourceName": "微博热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://s.weibo.com/top/summary",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "weibo"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 65,
-      "ruleScore": 65,
-      "eventId": "ev-cdd84809f1"
+      "score": 60,
+      "ruleScore": 60,
+      "eventId": "ev-39faf15f44"
     },
     {
       "id": "b3f7e4e6e653017b",
@@ -313,7 +351,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-03T22:10:55.233Z",
+      "publishedAt": "2026-12-04T05:26:46.422Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -338,16 +376,16 @@
       "eventId": "ev-0eefb247c2"
     },
     {
-      "id": "8ecd8bb32cbcd714",
-      "title": "Page Six kicks off Art Basel 2026 with star-studded luncheon at Nikki Beach Miami",
+      "id": "9148ce91573448ae",
+      "title": "Charlie Sheen makes surprising confession about his love life after getting sober",
       "originalTitle": null,
-      "summary": "Page Six jetted down to the Sunshine State to kick off Art Basel 2026 with an intimate luncheon to explore the \"Art of Being Seen.\"",
-      "url": "https://pagesix.com/2026/12/03/society/inside-page-sixs-nikki-beach-luncheon-with-rhom-stars-ana-wolfermann-and-more/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F8s355u9e-dl-0-photography-matthew-150872585.jpg?w%3D1024",
+      "summary": "The \"Young Guns\" star has been sober since 2017.",
+      "url": "https://pagesix.com/2026/12/03/celebrity-news/charlie-sheen-makes-confession-about-love-life-after-getting-sober/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fcharlie-sheen-makes-surprising-confession-150911605.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-03T21:55:22.000Z",
+      "publishedAt": "2026-12-04T02:50:51.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -369,19 +407,53 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-a01922e930"
+      "eventId": "ev-f383e5d29f"
     },
     {
-      "id": "1c1dfe08fe6e9b6a",
-      "title": "Zendaya Calls Tom Holland Her 'Husband' for the First Time Publicly",
+      "id": "733701ee112e169f",
+      "title": "Taylor Swift beams as she and A-list pal Dakota Johnson cheer on Travis Kelce at Chiefs vs. Rams game",
       "originalTitle": null,
-      "summary": "We were starting to think we'd never see the day ... but Zendaya finally called Tom Holland her husband in a public setting.",
-      "url": "https://www.tmz.com/2026/12/03/zendaya-calls-tom-holland-her-husband/",
+      "summary": "The pop star appeared at Thursday's game at Sofi Stadium in Inglewood, California.",
+      "url": "https://pagesix.com/2026/12/03/entertainment/taylor-swift-beams-as-she-and-a-list-pal-dakota-johnson-cheer-on-travis-kelce-at-chiefs-vs-rams-game/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2FAP_APTOPIX_Chiefs_Rams_Football__4566-36f10-0.jpg?w%3D1024",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-04T02:20:39.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-ee2ba0bb8d"
+    },
+    {
+      "id": "1dafc73a5444c7e0",
+      "title": "Cardi B Sued for More Than $10M Over Canceled Jamaica Concert",
+      "originalTitle": null,
+      "summary": "Cardi B might be coughing up some major moolah … because she’s being sued for millions over a cancelled concert … TMZ has learned.",
+      "url": "https://www.tmz.com/2026/12/03/cardi-b-sued-over-concert-in-jamaica/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-03T22:02:59.000Z",
+      "publishedAt": "2026-12-04T02:30:16.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -403,7 +475,7 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-6559ccc43d"
+      "eventId": "ev-01b157aa2a"
     }
   ]
 }
