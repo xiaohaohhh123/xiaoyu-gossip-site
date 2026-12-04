@@ -1,13 +1,13 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T05:26:51.982Z",
+  "generatedAt": "2026-12-04T11:35:25.590Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 266,
-    "afterFilter": 40,
-    "selected": 10,
-    "domesticSelected": 7,
-    "domesticRatio": 70,
+    "totalCollected": 257,
+    "afterFilter": 47,
+    "selected": 6,
+    "domesticSelected": 3,
+    "domesticRatio": 50,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1573
+        "ms": 1627
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 1038
+        "ms": 1009
       },
       {
         "id": "weibo",
@@ -37,7 +37,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 787
+        "ms": 907
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 9,
         "error": null,
         "httpStatus": 200,
-        "ms": 590
+        "ms": 723
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 667
+        "ms": 718
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 947
+        "ms": 949
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 29,
+        "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 908
+        "ms": 964
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 901
+        "ms": 965
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1360
+        "ms": 895
       }
     ],
     "ai": {
@@ -108,171 +108,27 @@
     "totalSources": 9
   },
   "mustEat": [
-    "25e5df2dd9f17ff8",
-    "a9b4b563e3f49f9d",
-    "0b4b653960147a97",
-    "7ff3ad6c9eec1d25",
-    "af55d5b5d08106a4"
+    "af55d5b5d08106a4",
+    "6164bfafac3862ee"
   ],
   "sections": {
-    "life": [
-      "a9b4b563e3f49f9d",
-      "0b4b653960147a97"
-    ],
+    "life": [],
     "romance": [
-      "af55d5b5d08106a4",
       "cd3bdc1cbede35e8"
     ],
     "oddity": [
-      "7ff3ad6c9eec1d25",
       "b3f7e4e6e653017b"
     ],
     "twist": [],
     "entertainment": [],
     "overseas": [
+      "6164bfafac3862ee",
       "9148ce91573448ae",
-      "733701ee112e169f",
-      "1dafc73a5444c7e0"
+      "363be32cfcbc0aa6"
     ]
   },
   "events": [],
   "items": [
-    {
-      "id": "25e5df2dd9f17ff8",
-      "title": "老婆闺蜜要来家里住9天，我不高兴了正常吗",
-      "originalTitle": null,
-      "summary": "刚生小孩一个多月，现在老婆和我妈照顾，我正常上班，家务做饭都是我，小孩两个人轮班带，我有空也会搭把手。现在老婆从小玩到大的闺蜜近期辞职想过来看看她，打算住9天左右，因路途比较远情谊难得，我也没有拒绝……但家里较小，只有一个小房间能给朋友住，另外怕我妈要多个人照顾吃饭以及生活起居多了外人麻烦，建议时间缩短一些，比如4.5天～然后老婆就很不开心，说那不用来了～\n 可能我们江浙沪较少这种关系，打扰别人刚生娃这么久一般不好意思～\n 她现在就觉得互相价值观不一样了，摆脸色，糟心……",
-      "url": "https://bbs.hupu.com/644383811.html",
-      "image": "",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-04T05:26:46.422Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 87,
-      "ruleScore": 87,
-      "eventId": "ev-a559c53760"
-    },
-    {
-      "id": "a9b4b563e3f49f9d",
-      "title": "灭火器消防栓失灵、消防车通道被占……耽误救援谁担责？",
-      "originalTitle": null,
-      "summary": "中新网北京12月4日电(记者 高萌)小区业主家中失火，却发现灭火器没有干粉、消防栓无水可用、消防车通道被人占用……接二连三的“掉链子”延误了救援。物业和车主应该如何担责？",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742542.shtml",
-      "image": "",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-04T02:47:00.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 77,
-      "ruleScore": 77,
-      "eventId": "ev-bac7714e58"
-    },
-    {
-      "id": "0b4b653960147a97",
-      "title": "物业服务人单方面提高物业费有效力吗？法院这样判",
-      "originalTitle": null,
-      "summary": "中新网北京12月4日电(记者 高萌)未经业主共同决定，物业服务人单方面提高物业费标准，对业主有约束力吗？",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742543.shtml",
-      "image": "",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-04T02:47:58.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 75,
-      "ruleScore": 75,
-      "eventId": "ev-6042d93988"
-    },
-    {
-      "id": "7ff3ad6c9eec1d25",
-      "title": "理财产品被强制赎回损失近7万元，银行该担责吗？法院判了",
-      "originalTitle": null,
-      "summary": "12月3日，北京市西城区人民法院发布《涉互联网金融审判白皮书》，披露一起线上理财纠纷案：李先生通过手机银行认购理财产品60万元，之后因为产品设置了止损线，被强制赎回，损失了近7万元。他起诉银行索赔，理由是根本不知道“止损线”是怎么回事。他的损失银行该赔吗？",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742400.shtml",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "scene",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-03T16:32:19.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 75,
-      "ruleScore": 75,
-      "eventId": "ev-30fe31b7bc"
-    },
     {
       "id": "af55d5b5d08106a4",
       "title": "有人帮我分析下我老婆是出轨了吗",
@@ -283,7 +139,7 @@
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "story",
-      "publishedAt": "2026-12-04T05:26:46.422Z",
+      "publishedAt": "2026-12-04T11:35:19.889Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -308,6 +164,40 @@
       "eventId": "ev-d5f85264bb"
     },
     {
+      "id": "6164bfafac3862ee",
+      "title": "Chris Hemsworth rushed at by crazed fan during ‘Avengers: Doomsday’ event in Australia",
+      "originalTitle": null,
+      "summary": "The actor was in the middle of a television interview when a man ran at him.",
+      "url": "https://pagesix.com/2026/12/04/celebrity-news/chris-hemsworth-rushed-at-by-crazed-fan-during-avengers-doomsday-event-in-australia/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fchris-hemsworth-rushed-avengers-event-150963698.jpg?w%3D1024",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-04T10:41:04.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-ad0dcee0c2"
+    },
+    {
       "id": "cd3bdc1cbede35e8",
       "title": "婆婆在明知泡面过期的情况下给了我一箱泡面，我表面开心收下但是心里不太舒服，可以被理解吗？",
       "originalTitle": null,
@@ -317,7 +207,7 @@
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-04T05:26:46.460Z",
+      "publishedAt": "2026-12-04T11:35:19.872Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "zhihu",
@@ -351,7 +241,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-04T05:26:46.422Z",
+      "publishedAt": "2026-12-04T11:35:19.889Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -410,50 +300,16 @@
       "eventId": "ev-f383e5d29f"
     },
     {
-      "id": "733701ee112e169f",
-      "title": "Taylor Swift beams as she and A-list pal Dakota Johnson cheer on Travis Kelce at Chiefs vs. Rams game",
+      "id": "363be32cfcbc0aa6",
+      "title": "Slash's Ex-Wife Perla Wants Him to Open Guns N' Roses' Books to Determine If He Shortchanged Her",
       "originalTitle": null,
-      "summary": "The pop star appeared at Thursday's game at Sofi Stadium in Inglewood, California.",
-      "url": "https://pagesix.com/2026/12/03/entertainment/taylor-swift-beams-as-she-and-a-list-pal-dakota-johnson-cheer-on-travis-kelce-at-chiefs-vs-rams-game/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2FAP_APTOPIX_Chiefs_Rams_Football__4566-36f10-0.jpg?w%3D1024",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-04T02:20:39.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-ee2ba0bb8d"
-    },
-    {
-      "id": "1dafc73a5444c7e0",
-      "title": "Cardi B Sued for More Than $10M Over Canceled Jamaica Concert",
-      "originalTitle": null,
-      "summary": "Cardi B might be coughing up some major moolah … because she’s being sued for millions over a cancelled concert … TMZ has learned.",
-      "url": "https://www.tmz.com/2026/12/03/cardi-b-sued-over-concert-in-jamaica/",
+      "summary": "Slash's ex-wife Perla Ferrar wants a judge to force him to turn over financial records for Guns N' Roses ... to find out whether the rockstar is shortchanging her spousal support payments ... TMZ has learned.",
+      "url": "https://www.tmz.com/2026/12/04/slash-ex-wife-perla-ferrar-wants-to-see-guns-n-roses-money/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-04T02:30:16.000Z",
+      "publishedAt": "2026-12-04T08:00:36.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -475,7 +331,7 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-01b157aa2a"
+      "eventId": "ev-75c1bccf06"
     }
   ]
 }
