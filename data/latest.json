@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T11:35:25.590Z",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-04T21:05:58.988Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 257,
-    "afterFilter": 47,
-    "selected": 6,
-    "domesticSelected": 3,
-    "domesticRatio": 50,
+    "totalCollected": 268,
+    "afterFilter": 41,
+    "selected": 7,
+    "domesticSelected": 4,
+    "domesticRatio": 57,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1627
+        "ms": 1541
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 1009
+        "ms": 1242
       },
       {
         "id": "weibo",
@@ -37,17 +37,17 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 907
+        "ms": 1146
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 9,
+        "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 723
+        "ms": 906
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 718
+        "ms": 959
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 949
+        "ms": 1181
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 20,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 964
+        "ms": 1164
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 965
+        "ms": 1226
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 895
+        "ms": 1885
       }
     ],
     "ai": {
@@ -109,22 +109,24 @@
   },
   "mustEat": [
     "af55d5b5d08106a4",
-    "6164bfafac3862ee"
+    "dde835a63d2467f8"
   ],
   "sections": {
-    "life": [],
-    "romance": [
-      "cd3bdc1cbede35e8"
+    "life": [
+      "4861638e356cf2f3"
     ],
+    "romance": [],
     "oddity": [
       "b3f7e4e6e653017b"
     ],
     "twist": [],
-    "entertainment": [],
+    "entertainment": [
+      "30eba52b2c172144"
+    ],
     "overseas": [
-      "6164bfafac3862ee",
-      "9148ce91573448ae",
-      "363be32cfcbc0aa6"
+      "dde835a63d2467f8",
+      "406d8032ae62f449",
+      "6f3c9ade52d8c4cb"
     ]
   },
   "events": [],
@@ -139,7 +141,7 @@
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "story",
-      "publishedAt": "2026-12-04T11:35:19.889Z",
+      "publishedAt": "2026-12-04T21:05:52.481Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -164,16 +166,16 @@
       "eventId": "ev-d5f85264bb"
     },
     {
-      "id": "6164bfafac3862ee",
-      "title": "Chris Hemsworth rushed at by crazed fan during ‘Avengers: Doomsday’ event in Australia",
+      "id": "dde835a63d2467f8",
+      "title": "Robert F. Kennedy Jr.’s daughter Kyra engaged to Italian financier Giovanni Fanfani after family tragedy",
       "originalTitle": null,
-      "summary": "The actor was in the middle of a television interview when a man ran at him.",
-      "url": "https://pagesix.com/2026/12/04/celebrity-news/chris-hemsworth-rushed-at-by-crazed-fan-during-avengers-doomsday-event-in-australia/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fchris-hemsworth-rushed-avengers-event-150963698.jpg?w%3D1024",
+      "summary": "RFK Jr. gushed that he was \"so proud\" of his 29-year-old daughter on her happy news.",
+      "url": "https://pagesix.com/2026/12/04/celebrity-news/robert-f-kennedy-jr-s-daughter-kyra-engaged-to-italian-financier-giovanni-fanfani/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Frobert-f-kennedy-jr-s-151012309.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-04T10:41:04.000Z",
+      "publishedAt": "2026-12-04T21:04:48.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -195,29 +197,29 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-ad0dcee0c2"
+      "eventId": "ev-f2e438479b"
     },
     {
-      "id": "cd3bdc1cbede35e8",
-      "title": "婆婆在明知泡面过期的情况下给了我一箱泡面，我表面开心收下但是心里不太舒服，可以被理解吗？",
+      "id": "4861638e356cf2f3",
+      "title": "蔡天凤丈夫和继父听到裁决失声痛哭",
       "originalTitle": null,
       "summary": "",
-      "url": "https://www.zhihu.com/question/2109658588734026595",
+      "url": "https://m.baidu.com/s?word=%E8%94%A1%E5%A4%A9%E5%87%A4%E4%B8%88%E5%A4%AB%E5%92%8C%E7%BB%A7%E7%88%B6%E5%90%AC%E5%88%B0%E8%A3%81%E5%86%B3%E5%A4%B1%E5%A3%B0%E7%97%9B%E5%93%AD&sa=fyb_news",
       "image": "",
-      "category": "romance",
-      "topicClass": "romance",
+      "category": "family",
+      "topicClass": "family",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-04T11:35:19.872Z",
+      "publishedAt": "2026-12-04T21:05:52.818Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "zhihu",
-      "sourceName": "知乎热榜",
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://www.zhihu.com/hot",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "zhihu"
+          "baidu"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -227,9 +229,9 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 60,
-      "ruleScore": 60,
-      "eventId": "ev-39faf15f44"
+      "score": 59,
+      "ruleScore": 59,
+      "eventId": "ev-9fb70fac4e"
     },
     {
       "id": "b3f7e4e6e653017b",
@@ -241,7 +243,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-04T11:35:19.889Z",
+      "publishedAt": "2026-12-04T21:05:52.481Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -266,16 +268,50 @@
       "eventId": "ev-0eefb247c2"
     },
     {
-      "id": "9148ce91573448ae",
-      "title": "Charlie Sheen makes surprising confession about his love life after getting sober",
+      "id": "30eba52b2c172144",
+      "title": "3年前，那个砸神像、睡坟场“八字命硬”的网红，如今咋样了？",
       "originalTitle": null,
-      "summary": "The \"Young Guns\" star has been sober since 2017.",
-      "url": "https://pagesix.com/2026/12/03/celebrity-news/charlie-sheen-makes-confession-about-love-life-after-getting-sober/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fcharlie-sheen-makes-surprising-confession-150911605.jpg",
+      "summary": "3年前，张树林砸神像、睡坟场、给纸人点血拜堂，差点把“八字命硬”焊在脑门上。\n 他以身试险单挑全网灵异传说，粉丝一路冲到三百多万，可就在风头正盛时突然销声匿迹。 \n \n 等他再露面时，人瘦了一圈，眼窝陷下去，整张脸坑坑洼洼，脖上还多了块玉牌。\n 当年喊着让封建迷信去见鬼的人，怎么变成了这样？ \n \n 一把椅子，把他从几百粉踹进了几百万 \n 2023年6月之前，张树林的底子放在短视频里，属于最不起眼的那一类。\n 拍段子、讲奇闻、整蛊路人，什么都试过。\n 播放量长期卡在三位数，粉丝停在几千，收入勉强够过日子。 \n \n 评论区有人起哄，说河南焦作有个封门村，村里有把太师椅，坐过的人都没好下场，敢不敢去试试。",
+      "url": "https://bbs.hupu.com/644404625.html",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-04T21:05:52.481Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 39,
+      "ruleScore": 39,
+      "eventId": "ev-74f021274a"
+    },
+    {
+      "id": "406d8032ae62f449",
+      "title": "‘Southern Charm’ recap: Whitner kicks out Salley after explosive argument — Olivia Flowers unpacks with VRT",
+      "originalTitle": null,
+      "summary": "VRT co-hosts Danny Murphy and Evan Real unpack season 12, episode 4 of “Southern Charm” with alum Olivia Flowers.",
+      "url": "https://pagesix.com/video/southern-charm-recap-whitner-kicks-out-salley-after-explosive-argument-olivia-flowers-unpacks-with-vrt/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2FSOUTHERN-CHARM-WP-VRT-THUMBS.png",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-04T02:50:51.000Z",
+      "publishedAt": "2026-12-04T20:33:57.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -297,19 +333,19 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-f383e5d29f"
+      "eventId": "ev-097f2affd5"
     },
     {
-      "id": "363be32cfcbc0aa6",
-      "title": "Slash's Ex-Wife Perla Wants Him to Open Guns N' Roses' Books to Determine If He Shortchanged Her",
+      "id": "6f3c9ade52d8c4cb",
+      "title": "Taylor Swift Pregnancy Rumors Swirl After She Drinks Water, Wears Baggy Clothes at NFL Game",
       "originalTitle": null,
-      "summary": "Slash's ex-wife Perla Ferrar wants a judge to force him to turn over financial records for Guns N' Roses ... to find out whether the rockstar is shortchanging her spousal support payments ... TMZ has learned.",
-      "url": "https://www.tmz.com/2026/12/04/slash-ex-wife-perla-ferrar-wants-to-see-guns-n-roses-money/",
+      "summary": "Fans have been pointing out that Taylor Swift has had a bit of a glow lately ... so is it possible a baby Swiftie is on the way?!?",
+      "url": "https://www.tmz.com/2026/12/04/taylor-swift-pregnancy-speculation/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-04T08:00:36.000Z",
+      "publishedAt": "2026-12-04T16:44:35.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -331,7 +367,7 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-75c1bccf06"
+      "eventId": "ev-5d3a0e7985"
     }
   ]
 }
