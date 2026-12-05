@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T13:36:50.711Z",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-05T20:48:33.902Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 270,
-    "afterFilter": 58,
-    "selected": 10,
-    "domesticSelected": 7,
-    "domesticRatio": 70,
+    "totalCollected": 269,
+    "afterFilter": 52,
+    "selected": 9,
+    "domesticSelected": 6,
+    "domesticRatio": 67,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1717
+        "ms": 1322
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 784
+        "ms": 944
       },
       {
         "id": "weibo",
@@ -37,7 +37,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 777
+        "ms": 434
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 554
+        "ms": 280
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 663
+        "ms": 368
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 955
+        "ms": 691
       },
       {
         "id": "hupu",
@@ -77,7 +77,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 926
+        "ms": 683
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 925
+        "ms": 684
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 3160
+        "ms": 748
       }
     ],
     "ai": {
@@ -111,7 +111,7 @@
     "13d05b498e279e02",
     "ab1110de304099d1",
     "cb962dbee382ad6b",
-    "af55d5b5d08106a4"
+    "265dd43c30c8f017"
   ],
   "sections": {
     "life": [
@@ -119,19 +119,18 @@
       "d5a6f1fdb863d371"
     ],
     "romance": [
-      "af55d5b5d08106a4",
-      "c89d9fef257f813a"
+      "7c4f322ff9bbf6ef"
     ],
     "oddity": [
       "cb962dbee382ad6b",
-      "b3f7e4e6e653017b"
+      "7d1b02ade5e57c2b"
     ],
     "twist": [],
     "entertainment": [],
     "overseas": [
-      "0cb445bf2714394c",
-      "2fab48fc0d934d79",
-      "95dcf674b2a7b2f4"
+      "265dd43c30c8f017",
+      "3da0dfb034f75526",
+      "0cb445bf2714394c"
     ]
   },
   "events": [],
@@ -166,8 +165,8 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 80,
-      "ruleScore": 80,
+      "score": 78,
+      "ruleScore": 78,
       "eventId": "ev-a0f6377289"
     },
     {
@@ -200,8 +199,8 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 80,
-      "ruleScore": 80,
+      "score": 78,
+      "ruleScore": 78,
       "eventId": "ev-046e714253"
     },
     {
@@ -234,55 +233,55 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 77,
-      "ruleScore": 77,
+      "score": 74,
+      "ruleScore": 74,
       "eventId": "ev-df51743c08"
     },
     {
-      "id": "af55d5b5d08106a4",
-      "title": "有人帮我分析下我老婆是出轨了吗",
+      "id": "265dd43c30c8f017",
+      "title": "Olivia Rodrigo, Hilary Duff, Raye and more ring in the holiday season at LA Jingle Ball 2026",
       "originalTitle": null,
-      "summary": "出差两天回来，刚到家，想和老婆亲热下，老婆以前都让我摸RF，结果现在都不让我摸，不管怎么说都不想让我碰，回想起之前接吻也很不愿意，哪怕我这次生气也没用，我们结婚一年还没有生娃，可能是她出轨了吗还是什么原因，感觉她不愿意和我亲密接触了，非常失望，而且是在我们已经两天都没见的情况下，她还是这样，我觉得很奇怪，接受不了，昨天晚上视频还很想我的样子。她最近因为减肥经常去上瑜伽课，上周还单独约瑜伽老师去吃饭玩了一天，我一般都对她很放心，没往别的地方想过。但是回想起之前在网上看到的，人的身体骗不了人，如果一个女人抗拒和你身体接触，多半心理已经离你很远了。现在坐在车里二三十分钟了，她也没有一个解释或者电话，感觉真的很失望。",
-      "url": "https://bbs.hupu.com/644400615.html",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
+      "summary": "The trio brought the holiday spirit to the 102.7 KISS-FM hosted event at Intuit Dome in Inglewood, California, on Friday night.",
+      "url": "https://pagesix.com/2026/12/05/entertainment/olivia-rodrigo-hilary-duff-raye-and-more-ring-in-the-holiday-season-at-la-jingle-ball-2026/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Feditorial-use-olivia-rodrigo-performs-151064796.jpg?w%3D704",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-05T13:36:42.289Z",
-      "timeBasis": "fetch",
+      "publishedAt": "2026-12-05T20:25:05.000Z",
+      "timeBasis": "source",
       "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
       "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
         ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
       "translated": false,
-      "score": 74,
-      "ruleScore": 74,
-      "eventId": "ev-d5f85264bb"
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-da84865624"
     },
     {
       "id": "d5a6f1fdb863d371",
       "title": "亲戚连送四五箱甜饮料给孩子",
       "originalTitle": null,
       "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%E4%BA%B2%E6%88%9A%E8%BF%9E%E9%80%81%E5%9B%9B%E4%BA%94%E7%AE%B1%E7%94%9C%E9%A5%AE%E6%96%99%E7%BB%99%E5%AD%A9%E5%AD%90&t=31&band_rank=24&Refer=top",
+      "url": "https://s.weibo.com/weibo?q=%E4%BA%B2%E6%88%9A%E8%BF%9E%E9%80%81%E5%9B%9B%E4%BA%94%E7%AE%B1%E7%94%9C%E9%A5%AE%E6%96%99%E7%BB%99%E5%AD%A9%E5%AD%90&t=31&band_rank=22&Refer=top",
       "image": "",
       "category": "family",
       "topicClass": "family",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-05T13:36:42.136Z",
+      "publishedAt": "2026-12-05T20:48:28.201Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "weibo",
@@ -307,16 +306,16 @@
       "eventId": "ev-ff90e9dc06"
     },
     {
-      "id": "c89d9fef257f813a",
-      "title": "加班一周陪老婆旅游他提离婚",
+      "id": "7c4f322ff9bbf6ef",
+      "title": "曝江疏影结婚了",
       "originalTitle": null,
       "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%E5%8A%A0%E7%8F%AD%E4%B8%80%E5%91%A8%E9%99%AA%E8%80%81%E5%A9%86%E6%97%85%E6%B8%B8%E4%BB%96%E6%8F%90%E7%A6%BB%E5%A9%9A&t=31&band_rank=14&Refer=top",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E6%B1%9F%E7%96%8F%E5%BD%B1%E7%BB%93%E5%A9%9A%E4%BA%86%23&t=31&band_rank=11&Refer=top",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-05T13:36:42.136Z",
+      "publishedAt": "2026-12-05T20:48:28.201Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "weibo",
@@ -338,19 +337,19 @@
       "translated": false,
       "score": 65,
       "ruleScore": 65,
-      "eventId": "ev-20de5f442d"
+      "eventId": "ev-528efd55b0"
     },
     {
-      "id": "b3f7e4e6e653017b",
-      "title": "这么离谱？",
+      "id": "7d1b02ade5e57c2b",
+      "title": "死的都是一辆客车上的人，这大巴司机要是真的也太÷了吧，开门也就是按个按钮的事情，居然自己跑了",
       "originalTitle": null,
       "summary": "",
-      "url": "https://bbs.hupu.com/644393220.html",
+      "url": "https://bbs.hupu.com/644440479.html",
       "image": "",
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-05T13:36:42.289Z",
+      "publishedAt": "2026-12-05T20:48:28.454Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -372,7 +371,41 @@
       "translated": false,
       "score": 63,
       "ruleScore": 63,
-      "eventId": "ev-0eefb247c2"
+      "eventId": "ev-2fcefdafdd"
+    },
+    {
+      "id": "3da0dfb034f75526",
+      "title": "‘Home Alone’ director Chris Columbus called son ‘almost crying’ after backlash over fired actor",
+      "originalTitle": null,
+      "summary": "Columbus directed the original 1990 classic and the franchise's second installment.",
+      "url": "https://pagesix.com/2026/12/05/celebrity-news/chris-columbus-called-son-almost-crying-over-home-alone-firing-backlash/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Ffilmmaker-chris-columbus-poses-wife-150893371.jpg",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-05T19:51:58.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": true,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-bb60119a71"
     },
     {
       "id": "0cb445bf2714394c",
@@ -404,77 +437,9 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 2,
-      "ruleScore": 2,
+      "score": 1,
+      "ruleScore": 1,
       "eventId": "ev-bde0ecb542"
-    },
-    {
-      "id": "2fab48fc0d934d79",
-      "title": "Bruce Willis’ ‘barely able to communicate’ as family rallies around him for Christmas",
-      "originalTitle": null,
-      "summary": "Bruce Willis’s ability to communicate has deteriorated as the beloved Hollywood star continues his battle with a rare form of dementia.",
-      "url": "https://pagesix.com/2026/12/05/celebrity-news/bruce-willis-barely-able-to-communicate-as-family-rally-around-him-for-christmas/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Frumer-willis-shares-rare-photo-150206243.jpg?w%3D768",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-05T13:00:00.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-7efb12bca4"
-    },
-    {
-      "id": "95dcf674b2a7b2f4",
-      "title": "What Prince Harry’s secret meeting with King Charles really means for his future as a royal",
-      "originalTitle": null,
-      "summary": "Prince Harry had a private face-to-face meeting with his father, King Charles, in Scotland in October.",
-      "url": "https://pagesix.com/2026/12/05/royal-family/what-prince-harrys-secret-meeting-with-king-charles-really-means-for-his-future-as-a-royal/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fprince-charles-prince-wales-prince-150320032_36f515.jpg",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-05T12:58:26.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-1331982e2e"
     }
   ]
 }

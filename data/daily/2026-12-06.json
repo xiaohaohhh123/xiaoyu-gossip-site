@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-05T20:48:33.902Z",
+  "timezone": "Asia/Shanghai",
+  "meta": {
+    "totalCollected": 269,
+    "afterFilter": 52,
+    "selected": 9,
+    "domesticSelected": 6,
+    "domesticRatio": 67,
+    "sources": [
+      {
+        "id": "baidu",
+        "name": "百度热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 51,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1322
+      },
+      {
+        "id": "toutiao",
+        "name": "今日头条·热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 50,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 944
+      },
+      {
+        "id": "weibo",
+        "name": "微博热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 434
+      },
+      {
+        "id": "pagesix",
+        "name": "Page Six",
+        "group": "overseas",
+        "ok": true,
+        "count": 10,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 280
+      },
+      {
+        "id": "tmz",
+        "name": "TMZ",
+        "group": "overseas",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 368
+      },
+      {
+        "id": "zhihu",
+        "name": "知乎热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 691
+      },
+      {
+        "id": "hupu",
+        "name": "虎扑热帖",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 683
+      },
+      {
+        "id": "douyin",
+        "name": "抖音热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 684
+      },
+      {
+        "id": "chinanews-society",
+        "name": "中国新闻网·社会",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 748
+      }
+    ],
+    "ai": {
+      "applied": false,
+      "reason": "disabled(no DEEPSEEK_API_KEY)"
+    },
+    "okSources": 9,
+    "totalSources": 9
+  },
+  "mustEat": [
+    "13d05b498e279e02",
+    "ab1110de304099d1",
+    "cb962dbee382ad6b",
+    "265dd43c30c8f017"
+  ],
+  "sections": {
+    "life": [
+      "ab1110de304099d1",
+      "d5a6f1fdb863d371"
+    ],
+    "romance": [
+      "7c4f322ff9bbf6ef"
+    ],
+    "oddity": [
+      "cb962dbee382ad6b",
+      "7d1b02ade5e57c2b"
+    ],
+    "twist": [],
+    "entertainment": [],
+    "overseas": [
+      "265dd43c30c8f017",
+      "3da0dfb034f75526",
+      "0cb445bf2714394c"
+    ]
+  },
+  "events": [],
+  "items": [
+    {
+      "id": "13d05b498e279e02",
+      "title": "考了证书就能抵扣个税？继续教育专项附加扣除如何合规填报？",
+      "originalTitle": null,
+      "summary": "年底一项和每个人钱包息息相关的业务，请务必上心：2027年度个税专项附加扣除信息确认正在进行，不管是孩子上学、赡养老人，还是读书考证、还房贷租房，都记得打开个税App核对更新你的扣除信息。个税专项附加扣除是实打实的税收优惠，别因为忘了确认，白白错失减税福利。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743423.shtml",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-05T11:17:42.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 78,
+      "ruleScore": 78,
+      "eventId": "ev-a0f6377289"
+    },
+    {
+      "id": "ab1110de304099d1",
+      "title": "爱心员工的“热血约定”：以“一臂之力”暖一城",
+      "originalTitle": null,
+      "summary": "中新网杭州12月5日电(张煜欢 胡莘菻)午后，在杭州一处企业园区的楼下，浙江省血液中心的爱心献血车准时停靠在老位置。体检征询、血液初筛、采血等各个区域很快布置妥当，挂着工牌的年轻人从各个楼宇陆续赶来。献血队伍中，有人刚结束一场会议，耳朵上还挂着耳机；有人拎着保温杯，和同事边走边约着一起献血。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743326.shtml",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-05T08:16:24.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 78,
+      "ruleScore": 78,
+      "eventId": "ev-046e714253"
+    },
+    {
+      "id": "cb962dbee382ad6b",
+      "title": "“雨林歌王”居然五点多就睡？跟着监测人员，走进海南长臂猿的一天",
+      "originalTitle": null,
+      "summary": "中新网海南昌江12月5日电 题：“雨林歌王”居然五点多就睡？跟着监测人员，走进海南长臂猿的一天",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743496.shtml",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-05T12:49:13.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 74,
+      "ruleScore": 74,
+      "eventId": "ev-df51743c08"
+    },
+    {
+      "id": "265dd43c30c8f017",
+      "title": "Olivia Rodrigo, Hilary Duff, Raye and more ring in the holiday season at LA Jingle Ball 2026",
+      "originalTitle": null,
+      "summary": "The trio brought the holiday spirit to the 102.7 KISS-FM hosted event at Intuit Dome in Inglewood, California, on Friday night.",
+      "url": "https://pagesix.com/2026/12/05/entertainment/olivia-rodrigo-hilary-duff-raye-and-more-ring-in-the-holiday-season-at-la-jingle-ball-2026/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Feditorial-use-olivia-rodrigo-performs-151064796.jpg?w%3D704",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-05T20:25:05.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-da84865624"
+    },
+    {
+      "id": "d5a6f1fdb863d371",
+      "title": "亲戚连送四五箱甜饮料给孩子",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%E4%BA%B2%E6%88%9A%E8%BF%9E%E9%80%81%E5%9B%9B%E4%BA%94%E7%AE%B1%E7%94%9C%E9%A5%AE%E6%96%99%E7%BB%99%E5%AD%A9%E5%AD%90&t=31&band_rank=22&Refer=top",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-05T20:48:28.201Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "weibo"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-ff90e9dc06"
+    },
+    {
+      "id": "7c4f322ff9bbf6ef",
+      "title": "曝江疏影结婚了",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E6%B1%9F%E7%96%8F%E5%BD%B1%E7%BB%93%E5%A9%9A%E4%BA%86%23&t=31&band_rank=11&Refer=top",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-05T20:48:28.201Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "weibo"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 65,
+      "ruleScore": 65,
+      "eventId": "ev-528efd55b0"
+    },
+    {
+      "id": "7d1b02ade5e57c2b",
+      "title": "死的都是一辆客车上的人，这大巴司机要是真的也太÷了吧，开门也就是按个按钮的事情，居然自己跑了",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644440479.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-05T20:48:28.454Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-2fcefdafdd"
+    },
+    {
+      "id": "3da0dfb034f75526",
+      "title": "‘Home Alone’ director Chris Columbus called son ‘almost crying’ after backlash over fired actor",
+      "originalTitle": null,
+      "summary": "Columbus directed the original 1990 classic and the franchise's second installment.",
+      "url": "https://pagesix.com/2026/12/05/celebrity-news/chris-columbus-called-son-almost-crying-over-home-alone-firing-backlash/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Ffilmmaker-chris-columbus-poses-wife-150893371.jpg",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-05T19:51:58.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": true,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-bb60119a71"
+    },
+    {
+      "id": "0cb445bf2714394c",
+      "title": "Stars and Scars -- You Be the Judge",
+      "originalTitle": null,
+      "summary": "Jensen Huang gets grilled like a Capitol Hill cheeseburger, Taylor Swift's Chiefs sweater has Swiftees on babywatch ... plus Pink and Carey Hart hammer out their divorce and Tiger Woods is baaaaack! Or is he?",
+      "url": "https://www.tmz.com/2026/12/05/polls-you-be-the-judge/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-05T08:25:25.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-bde0ecb542"
+    }
+  ]
+}
