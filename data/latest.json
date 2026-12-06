@@ -1,10 +1,10 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-05T20:48:33.902Z",
+  "generatedAt": "2026-12-06T04:06:09.136Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 269,
-    "afterFilter": 52,
+    "totalCollected": 268,
+    "afterFilter": 50,
     "selected": 9,
     "domesticSelected": 6,
     "domesticRatio": 67,
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1322
+        "ms": 1424
       },
       {
         "id": "toutiao",
@@ -27,27 +27,27 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 944
+        "ms": 681
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 434
+        "ms": 666
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 10,
+        "count": 9,
         "error": null,
         "httpStatus": 200,
-        "ms": 280
+        "ms": 405
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 368
+        "ms": 528
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 691
+        "ms": 819
       },
       {
         "id": "hupu",
@@ -77,7 +77,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 683
+        "ms": 817
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 684
+        "ms": 807
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 748
+        "ms": 1559
       }
     ],
     "ai": {
@@ -108,15 +108,15 @@
     "totalSources": 9
   },
   "mustEat": [
+    "df38b2dfd6ecdedc",
     "13d05b498e279e02",
-    "ab1110de304099d1",
     "cb962dbee382ad6b",
-    "265dd43c30c8f017"
+    "2cd4ae3741a1cc00"
   ],
   "sections": {
     "life": [
-      "ab1110de304099d1",
-      "d5a6f1fdb863d371"
+      "13d05b498e279e02",
+      "6ab42db7032dca37"
     ],
     "romance": [
       "7c4f322ff9bbf6ef"
@@ -128,13 +128,47 @@
     "twist": [],
     "entertainment": [],
     "overseas": [
-      "265dd43c30c8f017",
-      "3da0dfb034f75526",
-      "0cb445bf2714394c"
+      "2cd4ae3741a1cc00",
+      "197fd84ac6395d66",
+      "895e14dc6d0f42a6"
     ]
   },
   "events": [],
   "items": [
+    {
+      "id": "df38b2dfd6ecdedc",
+      "title": "从落地到落细 雪假“上新” 体验升级",
+      "originalTitle": null,
+      "summary": "近日，收到雪假通知后，吉林长春家长陶女士第一时间订好去安徽的机票，“女儿读小学二年级，语文课上学了《黄山奇石》，打算带她去实地看看。亲身感受印象才更深，老师也很支持”。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743588.shtml",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-06T01:20:30.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 77,
+      "ruleScore": 77,
+      "eventId": "ev-f275df84bc"
+    },
     {
       "id": "13d05b498e279e02",
       "title": "考了证书就能抵扣个税？继续教育专项附加扣除如何合规填报？",
@@ -165,43 +199,9 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 78,
-      "ruleScore": 78,
+      "score": 75,
+      "ruleScore": 75,
       "eventId": "ev-a0f6377289"
-    },
-    {
-      "id": "ab1110de304099d1",
-      "title": "爱心员工的“热血约定”：以“一臂之力”暖一城",
-      "originalTitle": null,
-      "summary": "中新网杭州12月5日电(张煜欢 胡莘菻)午后，在杭州一处企业园区的楼下，浙江省血液中心的爱心献血车准时停靠在老位置。体检征询、血液初筛、采血等各个区域很快布置妥当，挂着工牌的年轻人从各个楼宇陆续赶来。献血队伍中，有人刚结束一场会议，耳朵上还挂着耳机；有人拎着保温杯，和同事边走边约着一起献血。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743326.shtml",
-      "image": "",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-05T08:16:24.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 78,
-      "ruleScore": 78,
-      "eventId": "ev-046e714253"
     },
     {
       "id": "cb962dbee382ad6b",
@@ -233,21 +233,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 74,
-      "ruleScore": 74,
+      "score": 72,
+      "ruleScore": 72,
       "eventId": "ev-df51743c08"
     },
     {
-      "id": "265dd43c30c8f017",
-      "title": "Olivia Rodrigo, Hilary Duff, Raye and more ring in the holiday season at LA Jingle Ball 2026",
+      "id": "2cd4ae3741a1cc00",
+      "title": "‘Frosty the Snowman’ fans slam NBC for allegedly censoring holiday classic: ‘Disgraceful’",
       "originalTitle": null,
-      "summary": "The trio brought the holiday spirit to the 102.7 KISS-FM hosted event at Intuit Dome in Inglewood, California, on Friday night.",
-      "url": "https://pagesix.com/2026/12/05/entertainment/olivia-rodrigo-hilary-duff-raye-and-more-ring-in-the-holiday-season-at-la-jingle-ball-2026/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Feditorial-use-olivia-rodrigo-performs-151064796.jpg?w%3D704",
+      "summary": "The beloved classic originally aired in 1969.",
+      "url": "https://pagesix.com/2026/12/05/entertainment/frosty-the-snowman-fans-slam-nbc-for-allegedly-censoring-holiday-classic/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F151153076.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-05T20:25:05.000Z",
+      "publishedAt": "2026-12-06T02:33:04.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -269,29 +269,29 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-da84865624"
+      "eventId": "ev-51d818db35"
     },
     {
-      "id": "d5a6f1fdb863d371",
-      "title": "亲戚连送四五箱甜饮料给孩子",
+      "id": "6ab42db7032dca37",
+      "title": "物业是不是业主请来的“保姆”",
       "originalTitle": null,
       "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%E4%BA%B2%E6%88%9A%E8%BF%9E%E9%80%81%E5%9B%9B%E4%BA%94%E7%AE%B1%E7%94%9C%E9%A5%AE%E6%96%99%E7%BB%99%E5%AD%A9%E5%AD%90&t=31&band_rank=22&Refer=top",
+      "url": "https://m.baidu.com/s?word=%E7%89%A9%E4%B8%9A%E6%98%AF%E4%B8%8D%E6%98%AF%E4%B8%9A%E4%B8%BB%E8%AF%B7%E6%9D%A5%E7%9A%84%E2%80%9C%E4%BF%9D%E5%A7%86%E2%80%9D&sa=fyb_news",
       "image": "",
       "category": "family",
       "topicClass": "family",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-05T20:48:28.201Z",
+      "publishedAt": "2026-12-06T04:06:03.496Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "weibo",
-      "sourceName": "微博热搜",
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "weibo"
+          "baidu"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -301,21 +301,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 61,
-      "ruleScore": 61,
-      "eventId": "ev-ff90e9dc06"
+      "score": 59,
+      "ruleScore": 59,
+      "eventId": "ev-6331e98716"
     },
     {
       "id": "7c4f322ff9bbf6ef",
       "title": "曝江疏影结婚了",
       "originalTitle": null,
       "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E6%B1%9F%E7%96%8F%E5%BD%B1%E7%BB%93%E5%A9%9A%E4%BA%86%23&t=31&band_rank=11&Refer=top",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E6%B1%9F%E7%96%8F%E5%BD%B1%E7%BB%93%E5%A9%9A%E4%BA%86%23&t=31&band_rank=12&Refer=top",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-05T20:48:28.201Z",
+      "publishedAt": "2026-12-06T04:06:02.776Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "weibo",
@@ -349,7 +349,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-05T20:48:28.454Z",
+      "publishedAt": "2026-12-06T04:06:02.931Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -374,16 +374,16 @@
       "eventId": "ev-2fcefdafdd"
     },
     {
-      "id": "3da0dfb034f75526",
-      "title": "‘Home Alone’ director Chris Columbus called son ‘almost crying’ after backlash over fired actor",
+      "id": "197fd84ac6395d66",
+      "title": "Rylee Arnold gleefully reunites with ‘DWTS’ partner Connor Wood after shock split from boyfriend Walker Lyons",
       "originalTitle": null,
-      "summary": "Columbus directed the original 1990 classic and the franchise's second installment.",
-      "url": "https://pagesix.com/2026/12/05/celebrity-news/chris-columbus-called-son-almost-crying-over-home-alone-firing-backlash/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Ffilmmaker-chris-columbus-poses-wife-150893371.jpg",
+      "summary": "The pair finished third on \"Dancing With the Stars\" Season 35 last month.",
+      "url": "https://pagesix.com/2026/12/05/celebrity-news/rylee-arnold-gleefully-reunites-with-dwts-partner-connor-wood-after-shock-split-from-boyfriend-walker-lyons/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Frylee-arnold-gleefully-reunites-dwts-151157141.jpg?w%3D814",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-05T19:51:58.000Z",
+      "publishedAt": "2026-12-06T02:20:12.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -401,23 +401,23 @@
         "label": "单源爆料",
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
-      "reversal": true,
+      "reversal": false,
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-bb60119a71"
+      "eventId": "ev-1c1a8b57e0"
     },
     {
-      "id": "0cb445bf2714394c",
-      "title": "Stars and Scars -- You Be the Judge",
+      "id": "895e14dc6d0f42a6",
+      "title": "Timothy Busfield Breaks Silence After Child Sex Abuse Charges Dismissed",
       "originalTitle": null,
-      "summary": "Jensen Huang gets grilled like a Capitol Hill cheeseburger, Taylor Swift's Chiefs sweater has Swiftees on babywatch ... plus Pink and Carey Hart hammer out their divorce and Tiger Woods is baaaaack! Or is he?",
-      "url": "https://www.tmz.com/2026/12/05/polls-you-be-the-judge/",
+      "summary": "Timothy Busfield is speaking out for the first time after child sex abuse charges were dismissed ... and TMZ has the video.",
+      "url": "https://www.tmz.com/2026/12/05/timothy-busfield-speaks-out-on-dismissed-charges/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-05T08:25:25.000Z",
+      "publishedAt": "2026-12-05T22:00:26.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -439,7 +439,7 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-bde0ecb542"
+      "eventId": "ev-a856365666"
     }
   ]
 }
