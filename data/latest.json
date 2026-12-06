@@ -1,13 +1,13 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T04:06:09.136Z",
+  "generatedAt": "2026-12-06T13:48:30.745Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 268,
-    "afterFilter": 50,
-    "selected": 9,
-    "domesticSelected": 6,
-    "domesticRatio": 67,
+    "totalCollected": 266,
+    "afterFilter": 42,
+    "selected": 7,
+    "domesticSelected": 4,
+    "domesticRatio": 57,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1424
+        "ms": 1538
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 681
+        "ms": 1346
       },
       {
         "id": "weibo",
@@ -37,7 +37,7 @@
         "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 666
+        "ms": 1061
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 9,
         "error": null,
         "httpStatus": 200,
-        "ms": 405
+        "ms": 715
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 528
+        "ms": 867
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 819
+        "ms": 1172
       },
       {
         "id": "hupu",
@@ -77,7 +77,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 817
+        "ms": 1166
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 807
+        "ms": 1154
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1559
+        "ms": 1757
       }
     ],
     "ai": {
@@ -108,190 +108,50 @@
     "totalSources": 9
   },
   "mustEat": [
-    "df38b2dfd6ecdedc",
-    "13d05b498e279e02",
-    "cb962dbee382ad6b",
-    "2cd4ae3741a1cc00"
+    "47eeb05018310d20",
+    "b63b3b5d57d61d33",
+    "482d2068d71a81df"
   ],
   "sections": {
-    "life": [
-      "13d05b498e279e02",
-      "6ab42db7032dca37"
-    ],
+    "life": [],
     "romance": [
-      "7c4f322ff9bbf6ef"
+      "ac3efdbfeb4c8da9"
     ],
     "oddity": [
-      "cb962dbee382ad6b",
+      "b63b3b5d57d61d33",
       "7d1b02ade5e57c2b"
     ],
     "twist": [],
     "entertainment": [],
     "overseas": [
-      "2cd4ae3741a1cc00",
-      "197fd84ac6395d66",
-      "895e14dc6d0f42a6"
+      "482d2068d71a81df",
+      "7df4618f375e1aaa",
+      "bf256149412901a1"
     ]
   },
   "events": [],
   "items": [
     {
-      "id": "df38b2dfd6ecdedc",
-      "title": "从落地到落细 雪假“上新” 体验升级",
+      "id": "47eeb05018310d20",
+      "title": "遇到喜欢的女生会有多主动",
       "originalTitle": null,
-      "summary": "近日，收到雪假通知后，吉林长春家长陶女士第一时间订好去安徽的机票，“女儿读小学二年级，语文课上学了《黄山奇石》，打算带她去实地看看。亲身感受印象才更深，老师也很支持”。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743588.shtml",
+      "summary": "以前问老婆之前的相亲经历，然后她说大部分相亲完不合适她都直接删微信了，不过有一个很高很帅的她一直留着，给我看了照片，比较高1米8多 长得挺帅的，家境和工作都ok，她留着会经常看他朋友圈。\n 然后有天我就无聊拿了她手机看他们的聊天记录，看到她给这个相亲对象发了这张自拍",
+      "url": "https://bbs.hupu.com/644426779.html",
       "image": "",
-      "category": "family",
-      "topicClass": "family",
+      "category": "romance",
+      "topicClass": "romance",
       "contentLevel": "story",
-      "publishedAt": "2026-12-06T01:20:30.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 77,
-      "ruleScore": 77,
-      "eventId": "ev-f275df84bc"
-    },
-    {
-      "id": "13d05b498e279e02",
-      "title": "考了证书就能抵扣个税？继续教育专项附加扣除如何合规填报？",
-      "originalTitle": null,
-      "summary": "年底一项和每个人钱包息息相关的业务，请务必上心：2027年度个税专项附加扣除信息确认正在进行，不管是孩子上学、赡养老人，还是读书考证、还房贷租房，都记得打开个税App核对更新你的扣除信息。个税专项附加扣除是实打实的税收优惠，别因为忘了确认，白白错失减税福利。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743423.shtml",
-      "image": "",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-05T11:17:42.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 75,
-      "ruleScore": 75,
-      "eventId": "ev-a0f6377289"
-    },
-    {
-      "id": "cb962dbee382ad6b",
-      "title": "“雨林歌王”居然五点多就睡？跟着监测人员，走进海南长臂猿的一天",
-      "originalTitle": null,
-      "summary": "中新网海南昌江12月5日电 题：“雨林歌王”居然五点多就睡？跟着监测人员，走进海南长臂猿的一天",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743496.shtml",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-05T12:49:13.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 72,
-      "ruleScore": 72,
-      "eventId": "ev-df51743c08"
-    },
-    {
-      "id": "2cd4ae3741a1cc00",
-      "title": "‘Frosty the Snowman’ fans slam NBC for allegedly censoring holiday classic: ‘Disgraceful’",
-      "originalTitle": null,
-      "summary": "The beloved classic originally aired in 1969.",
-      "url": "https://pagesix.com/2026/12/05/entertainment/frosty-the-snowman-fans-slam-nbc-for-allegedly-censoring-holiday-classic/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F151153076.jpg",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-06T02:33:04.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-51d818db35"
-    },
-    {
-      "id": "6ab42db7032dca37",
-      "title": "物业是不是业主请来的“保姆”",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E7%89%A9%E4%B8%9A%E6%98%AF%E4%B8%8D%E6%98%AF%E4%B8%9A%E4%B8%BB%E8%AF%B7%E6%9D%A5%E7%9A%84%E2%80%9C%E4%BF%9D%E5%A7%86%E2%80%9D&sa=fyb_news",
-      "image": "",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-06T04:06:03.496Z",
+      "publishedAt": "2026-12-06T13:48:23.686Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "baidu"
+          "hupu"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -301,31 +161,99 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 59,
-      "ruleScore": 59,
-      "eventId": "ev-6331e98716"
+      "score": 84,
+      "ruleScore": 84,
+      "eventId": "ev-cf8639f217"
     },
     {
-      "id": "7c4f322ff9bbf6ef",
-      "title": "曝江疏影结婚了",
+      "id": "b63b3b5d57d61d33",
+      "title": "50名留学生逛沈阳农民画大集 学剪纸扭秧歌体验中国传统文化魅力",
+      "originalTitle": null,
+      "summary": "中新网沈阳12月6日电 (记者 赵桂华)冬日的大集热气腾腾，画案前，留学生们拿起画笔学习绘制农民画；剪纸桌前，大家动手制作生肖剪纸；秧歌锣鼓响起，不同肤色的青年跟着音乐跳起传统秧歌。12月5日，沈阳城市学院国际教育学院50名留学生走进沈阳市苏家屯区农民画大集，沉浸式体验非物质文化遗产、品尝特色美食、打卡特色点位，在热闹鲜活的市井烟火中感受中国乡土文化魅力，架起中外文化交流桥梁。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743743.shtml",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "scene",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-06T09:04:59.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 81,
+      "ruleScore": 81,
+      "eventId": "ev-5fc6c3f81f"
+    },
+    {
+      "id": "482d2068d71a81df",
+      "title": "'Deck The Halls' -- Guess The Holiday Star!",
+      "originalTitle": null,
+      "summary": "Deck the halls with boughs of holly and see if you can name the photo-edited star who sure is jolly! He got into a Christmas showdown with his neighbor, played by Matthew Broderick, even hijacking his electricity to powe…",
+      "url": "https://www.tmz.com/2026/12/06/guess-the-holiday-movie-star/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-06T08:01:40.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 3,
+      "ruleScore": 3,
+      "eventId": "ev-c7dcaac010"
+    },
+    {
+      "id": "ac3efdbfeb4c8da9",
+      "title": "年过30，可能真的要离婚了",
       "originalTitle": null,
       "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E6%B1%9F%E7%96%8F%E5%BD%B1%E7%BB%93%E5%A9%9A%E4%BA%86%23&t=31&band_rank=12&Refer=top",
+      "url": "https://bbs.hupu.com/644445473.html",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-06T04:06:02.776Z",
+      "publishedAt": "2026-12-06T13:48:23.686Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "weibo",
-      "sourceName": "微博热搜",
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "weibo"
+          "hupu"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -337,7 +265,7 @@
       "translated": false,
       "score": 65,
       "ruleScore": 65,
-      "eventId": "ev-528efd55b0"
+      "eventId": "ev-a1430e442b"
     },
     {
       "id": "7d1b02ade5e57c2b",
@@ -349,7 +277,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-06T04:06:02.931Z",
+      "publishedAt": "2026-12-06T13:48:23.686Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -374,16 +302,16 @@
       "eventId": "ev-2fcefdafdd"
     },
     {
-      "id": "197fd84ac6395d66",
-      "title": "Rylee Arnold gleefully reunites with ‘DWTS’ partner Connor Wood after shock split from boyfriend Walker Lyons",
+      "id": "7df4618f375e1aaa",
+      "title": "Stephen Baldwin says Sean Penn called his sobriety a sign of weakness — and got him fired",
       "originalTitle": null,
-      "summary": "The pair finished third on \"Dancing With the Stars\" Season 35 last month.",
-      "url": "https://pagesix.com/2026/12/05/celebrity-news/rylee-arnold-gleefully-reunites-with-dwts-partner-connor-wood-after-shock-split-from-boyfriend-walker-lyons/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Frylee-arnold-gleefully-reunites-dwts-151157141.jpg?w%3D814",
+      "summary": "Stephen Baldwin is getting real about why he's not a fan of Sean Penn in a recent podcast appearance.",
+      "url": "https://pagesix.com/2026/12/06/celebrity-news/stephen-baldwin-says-sean-penn-called-his-sobriety-sign-of-weakness-and-got-him-fired-from-movie/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fstephen-baldwin-attends-los-angeles-151181407.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-06T02:20:12.000Z",
+      "publishedAt": "2026-12-06T09:40:08.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -405,31 +333,31 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-1c1a8b57e0"
+      "eventId": "ev-767f2e1826"
     },
     {
-      "id": "895e14dc6d0f42a6",
-      "title": "Timothy Busfield Breaks Silence After Child Sex Abuse Charges Dismissed",
+      "id": "bf256149412901a1",
+      "title": "Jesse Eisenberg blasts working with ‘blowhard’ co-star: ‘Famous for all the wrong reasons’",
       "originalTitle": null,
-      "summary": "Timothy Busfield is speaking out for the first time after child sex abuse charges were dismissed ... and TMZ has the video.",
-      "url": "https://www.tmz.com/2026/12/05/timothy-busfield-speaks-out-on-dismissed-charges/",
-      "image": "",
+      "summary": "\"They’re a complete and utter blowhard,” Eisenberg said.",
+      "url": "https://pagesix.com/2026/12/06/celebrity-news/jesse-eisenberg-blasts-working-with-blowhard-co-star-famous-for-all-the-wrong-reasons/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fjesse-eisenberg-speaks-onstage-debut-150850963.jpg?w%3D683",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-05T22:00:26.000Z",
+      "publishedAt": "2026-12-06T06:06:26.000Z",
       "timeBasis": "source",
       "heat": 0,
-      "sourceId": "tmz",
-      "sourceName": "TMZ",
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
       "sourceGroup": "overseas",
-      "sourceHomepage": "https://www.tmz.com/",
+      "sourceHomepage": "https://pagesix.com/",
       "fact": {
         "platformCount": 0,
         "platformSources": [],
         "mediaCount": 1,
         "mediaDomains": [
-          "tmz.com"
+          "pagesix.com"
         ],
         "key": "tabloid",
         "label": "单源爆料",
@@ -439,7 +367,7 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-a856365666"
+      "eventId": "ev-c4f1c0231b"
     }
   ]
 }
