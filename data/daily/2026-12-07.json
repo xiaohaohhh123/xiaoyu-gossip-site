@@ -1,0 +1,373 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-06T20:49:48.654Z",
+  "timezone": "Asia/Shanghai",
+  "meta": {
+    "totalCollected": 268,
+    "afterFilter": 48,
+    "selected": 7,
+    "domesticSelected": 4,
+    "domesticRatio": 57,
+    "sources": [
+      {
+        "id": "baidu",
+        "name": "百度热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 50,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 2998
+      },
+      {
+        "id": "toutiao",
+        "name": "今日头条·热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 50,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 825
+      },
+      {
+        "id": "weibo",
+        "name": "微博热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 29,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 835
+      },
+      {
+        "id": "pagesix",
+        "name": "Page Six",
+        "group": "overseas",
+        "ok": true,
+        "count": 10,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 611
+      },
+      {
+        "id": "tmz",
+        "name": "TMZ",
+        "group": "overseas",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 703
+      },
+      {
+        "id": "zhihu",
+        "name": "知乎热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1142
+      },
+      {
+        "id": "hupu",
+        "name": "虎扑热帖",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 950
+      },
+      {
+        "id": "douyin",
+        "name": "抖音热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 942
+      },
+      {
+        "id": "chinanews-society",
+        "name": "中国新闻网·社会",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1390
+      }
+    ],
+    "ai": {
+      "applied": false,
+      "reason": "disabled(no DEEPSEEK_API_KEY)"
+    },
+    "okSources": 9,
+    "totalSources": 9
+  },
+  "mustEat": [
+    "1c3d02c4f44c5ada",
+    "b63b3b5d57d61d33",
+    "34f2a5a4b2bd8819"
+  ],
+  "sections": {
+    "life": [],
+    "romance": [
+      "ac3efdbfeb4c8da9"
+    ],
+    "oddity": [
+      "b63b3b5d57d61d33",
+      "7d1b02ade5e57c2b"
+    ],
+    "twist": [],
+    "entertainment": [],
+    "overseas": [
+      "34f2a5a4b2bd8819",
+      "8da4c66647affc20",
+      "83b0008eb2cafea5"
+    ]
+  },
+  "events": [],
+  "items": [
+    {
+      "id": "1c3d02c4f44c5ada",
+      "title": "零彩礼，我接受不了，我自己都不想面对这个社会残酷苦难的生存环境，我自己的孩子无论男女，我要是生出来就要尽量给他们好的生活，结果你让她去跟一个拿不出彩礼的人一起从零开始？",
+      "originalTitle": null,
+      "summary": "一切都不谈人品，只谈彩礼，我也声明天价彩礼肯定不对，但是十万八万都拿不出来，证明你这个家庭他就不是很正常，这样就不要谈情说爱，先去提升自己，解决自己家庭的困难\n 我发现很多人根本不看我发的什么，就开始反驳我，我要没记错，这应该是一个辩论帖，辩论的主题是能否接受零彩礼，我的观点是不能接受，并且发表了我的看法，你们发表看法应该是不能接受或能接受， 你们能接受的请说出你们的观点，而不是在这攻击我，这样显得你们很蠢。",
+      "url": "https://bbs.hupu.com/644457599.html",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-06T20:49:40.913Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 85,
+      "ruleScore": 85,
+      "eventId": "ev-4ad72850c2"
+    },
+    {
+      "id": "b63b3b5d57d61d33",
+      "title": "50名留学生逛沈阳农民画大集 学剪纸扭秧歌体验中国传统文化魅力",
+      "originalTitle": null,
+      "summary": "中新网沈阳12月6日电 (记者 赵桂华)冬日的大集热气腾腾，画案前，留学生们拿起画笔学习绘制农民画；剪纸桌前，大家动手制作生肖剪纸；秧歌锣鼓响起，不同肤色的青年跟着音乐跳起传统秧歌。12月5日，沈阳城市学院国际教育学院50名留学生走进沈阳市苏家屯区农民画大集，沉浸式体验非物质文化遗产、品尝特色美食、打卡特色点位，在热闹鲜活的市井烟火中感受中国乡土文化魅力，架起中外文化交流桥梁。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743743.shtml",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "scene",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-06T09:04:59.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 79,
+      "ruleScore": 79,
+      "eventId": "ev-5fc6c3f81f"
+    },
+    {
+      "id": "34f2a5a4b2bd8819",
+      "title": "Striking Celebs Who Love to Bowl",
+      "originalTitle": null,
+      "summary": "Oh, the weather outside is frightful ... literally, it's been raining in LA like crazyyyy -- so we're heading inside the bowling alley for some fun!Stars like Adelaine Morin and Chloe Borrows sure look striking posing wi…",
+      "url": "https://www.tmz.com/2026/12/06/celebrity-bowlers/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-06T20:00:46.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 4,
+      "ruleScore": 4,
+      "eventId": "ev-d53247539b"
+    },
+    {
+      "id": "ac3efdbfeb4c8da9",
+      "title": "年过30，可能真的要离婚了",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644445473.html",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-06T20:49:40.913Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 65,
+      "ruleScore": 65,
+      "eventId": "ev-a1430e442b"
+    },
+    {
+      "id": "7d1b02ade5e57c2b",
+      "title": "死的都是一辆客车上的人，这大巴司机要是真的也太÷了吧，开门也就是按个按钮的事情，居然自己跑了",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644440479.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-06T20:49:40.913Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-2fcefdafdd"
+    },
+    {
+      "id": "8da4c66647affc20",
+      "title": "Teyana Taylor, Willow Smith and Coco Gauff step into Marcel Dzama’s moonlit world",
+      "originalTitle": null,
+      "summary": "Celebs and art world stars have been taking a trip to the moon with Marcel Dzama during Art Basel.",
+      "url": "https://pagesix.com/2026/12/06/celebrity-news/teyana-taylor-willow-smith-and-coco-gauff-step-into-marcel-dzamas-moonlit-world/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fteyana-taylor-capital-one-cultivist-150998730.jpg",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-06T19:56:57.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-afc7faa2c1"
+    },
+    {
+      "id": "83b0008eb2cafea5",
+      "title": "Jesse Eisenberg’s comments about ‘blowhard’ actor spark furious speculation about A-lister’s identity",
+      "originalTitle": null,
+      "summary": "The \"Social Network\" star detailed working with an unnamed actor who is “famous for all the wrong reasons.\"",
+      "url": "https://pagesix.com/2026/12/06/celebrity-news/jesse-eisenberg-comments-about-blowhard-actor-spark-furious-speculation-about-a-listers-identity/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fjesse-eisenberg-speaks-onstage-debut-150850707.jpg?w%3D682",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-06T19:24:47.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-27b47734a5"
+    }
+  ]
+}
