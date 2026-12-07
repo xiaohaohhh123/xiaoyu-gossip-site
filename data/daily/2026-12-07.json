@@ -1,9 +1,9 @@
 {
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T04:22:46.813Z",
+  "generatedAt": "2026-12-07T15:56:14.013Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 254,
+    "totalCollected": 251,
     "afterFilter": 40,
     "selected": 5,
     "domesticSelected": 2,
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 3551
+        "ms": 2617
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 714
+        "ms": 967
       },
       {
         "id": "weibo",
@@ -37,17 +37,17 @@
         "count": 27,
         "error": null,
         "httpStatus": 200,
-        "ms": 734
+        "ms": 920
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 9,
+        "count": 8,
         "error": null,
         "httpStatus": 200,
-        "ms": 500
+        "ms": 606
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 623
+        "ms": 721
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 882
+        "ms": 986
       },
       {
         "id": "hupu",
@@ -77,7 +77,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 891
+        "ms": 982
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 879
+        "ms": 1002
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1266
+        "ms": 1138
       }
     ],
     "ai": {
@@ -108,70 +108,172 @@
     "totalSources": 9
   },
   "mustEat": [
-    "0707e62da6e26433",
-    "34f2a5a4b2bd8819"
+    "6ecd87be4ad5eae1",
+    "ea9ea2cc39e113bd"
   ],
   "sections": {
-    "life": [],
-    "romance": [
-      "82f65395c74c8981"
+    "life": [
+      "1f2ef78d3d0e6785"
     ],
+    "romance": [],
     "oddity": [],
     "twist": [],
     "entertainment": [],
     "overseas": [
-      "34f2a5a4b2bd8819",
-      "cfbac906fa9a7611",
-      "22406823d40e8014"
+      "ea9ea2cc39e113bd",
+      "6ad386f923a3304e",
+      "8f6e8551b23ea819"
     ]
   },
   "events": [],
   "items": [
     {
-      "id": "0707e62da6e26433",
-      "title": "暖气“循环泵”影响邻居供暖 明令禁止私装的循环泵为何屡禁不止？",
+      "id": "6ecd87be4ad5eae1",
+      "title": "“何不食肉糜” 风波再升级？赵本山一家人吃饭，被网友质疑摆拍",
       "originalTitle": null,
-      "summary": "白天暖气很热，晚上却突然不热了！问题可能不在热力公司，而是因为隔壁邻居家加装了暖气循环泵。这样的设备在网上就能轻易买到。供暖季，多地热力稽查都查到了私装“暖气循环泵”的情况。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744087.shtml",
+      "summary": "最近网上传出一组 赵本山 一家人吃饭的画面，本来是再普通不过的家庭聚餐，没想到反而引来不少争议。\n 有人说画面里的饭菜太过朴素，和赵本山的身份不匹配，摆明了是演出来的；也有人说这就是典型的 “何不食肉糜” 式挑剔，人家过自己的日子，还要被外人拿着放大镜挑错。\n \n \n 这事说起来也有意思，明明是别人家里的一顿饭，偏偏能扯出摆拍、人设、阶层差距一堆话题。\n 有人翻出赵本山早年的采访，说他本来就是苦日子过来的，吃家常菜太正常了；也有人说现在的明星都爱立接地气人设，真真假假谁也说不清。 \n \n \n 其实类似的争议早就不是第一次了，但凡有明星晒出普通生活的画面，总会有人跳出来质疑摆拍。\n 只是这次落在赵本山身上，大家的反应格外强烈。",
+      "url": "https://bbs.hupu.com/644473800.html",
       "image": "",
-      "category": "family",
-      "topicClass": "family",
+      "category": "oddity",
+      "topicClass": "oddity",
       "contentLevel": "story",
-      "publishedAt": "2026-12-07T03:12:06.000Z",
+      "publishedAt": "2026-12-07T15:56:06.686Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 91,
+      "ruleScore": 91,
+      "eventId": "ev-635e30f0fc"
+    },
+    {
+      "id": "ea9ea2cc39e113bd",
+      "title": "Prince Harry makes unexpected NYC visit as Meghan Markle traipses around Rome",
+      "originalTitle": null,
+      "summary": "Harry made the impromptu stop in the Big Apple ahead of his scheduled speaking engagement at Georgetown University in Washington, D.C. on Monday.",
+      "url": "https://pagesix.com/2026/12/07/royal-family/prince-harry-makes-unexpected-nyc-visit-as-meghan-markle-traipses-around-rome/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fprince-harry-makes-unexpected-nyc-151314548.jpg?w%3D768",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-07T15:54:18.000Z",
       "timeBasis": "source",
       "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
       "fact": {
         "platformCount": 0,
         "platformSources": [],
         "mediaCount": 1,
         "mediaDomains": [
-          "chinanews.com.cn"
+          "pagesix.com"
         ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
       "translated": false,
-      "score": 77,
-      "ruleScore": 77,
-      "eventId": "ev-7cc39600ab"
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-f90bd6bc0f"
     },
     {
-      "id": "34f2a5a4b2bd8819",
-      "title": "Striking Celebs Who Love to Bowl",
+      "id": "1f2ef78d3d0e6785",
+      "title": "178厘米儿子不满14岁还得挂儿科",
       "originalTitle": null,
-      "summary": "Oh, the weather outside is frightful ... literally, it's been raining in LA like crazyyyy -- so we're heading inside the bowling alley for some fun!Stars like Adelaine Morin and Chloe Borrows sure look striking posing wi…",
-      "url": "https://www.tmz.com/2026/12/06/celebrity-bowlers/",
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%23178%E5%8E%98%E7%B1%B3%E5%84%BF%E5%AD%90%E4%B8%8D%E6%BB%A114%E5%B2%81%E8%BF%98%E5%BE%97%E6%8C%82%E5%84%BF%E7%A7%91%23&t=31&band_rank=1&Refer=top",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-07T15:56:06.620Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "weibo"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-ca19977b0f"
+    },
+    {
+      "id": "6ad386f923a3304e",
+      "title": "Tom Cruise lands first Golden Globes nomination since sensationally returning all his trophies",
+      "originalTitle": null,
+      "summary": "Cruise was nominated for the commercial and critical flop \"Digger\" on Monday.",
+      "url": "https://pagesix.com/2026/12/07/entertainment/tom-cruise-lands-golden-globes-nomination-for-digger-after-returning-all-his-trophies/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fdigger-tom-cruise-2026-151312566.jpg",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-07T15:14:28.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-eee2cccf48"
+    },
+    {
+      "id": "8f6e8551b23ea819",
+      "title": "Blueface's Mom Says Chrisean Rock Is 'Selfish' to Have Another Pregnancy",
+      "originalTitle": null,
+      "summary": "Chrisean Rock is being \"selfish\" by having another one of Blueface's kids ... so says Blueface's mom. We caught up with Karlissa Saffold in Los Angeles for a deep dive into all the baby mama drama in her son's life.",
+      "url": "https://www.tmz.com/2026/12/07/karlissa-saffold-reacts-chrisean-rock-pregnancy/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-06T20:00:46.000Z",
+      "publishedAt": "2026-12-07T09:00:27.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -191,111 +293,9 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 2,
-      "ruleScore": 2,
-      "eventId": "ev-d53247539b"
-    },
-    {
-      "id": "82f65395c74c8981",
-      "title": "女婿嫌丈母娘不看娃提离婚",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%A9%BF%E5%AB%8C%E4%B8%88%E6%AF%8D%E5%A8%98%E4%B8%8D%E7%9C%8B%E5%A8%83%E6%8F%90%E7%A6%BB%E5%A9%9A&sa=fyb_news",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-07T04:22:40.644Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "baidu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 63,
-      "ruleScore": 63,
-      "eventId": "ev-fb18477499"
-    },
-    {
-      "id": "cfbac906fa9a7611",
-      "title": "‘Mormon Wives’ star Jen Affleck gives birth to 4th baby after filing for divorce from husband Zac",
-      "originalTitle": null,
-      "summary": "Jen filed for divorce from Zac on Nov. 3 after more than seven years of marriage.",
-      "url": "https://pagesix.com/2026/12/06/parents/mormon-wives-star-jen-affleck-gives-birth-to-4th-baby-amid-divorce-from-husband-zac/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-p-dgor8h6meml-151277426.jpg?w%3D768",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-07T02:14:35.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-dc7a917303"
-    },
-    {
-      "id": "22406823d40e8014",
-      "title": "Kim Kardashian’s kids match in all-white for Lewis Hamilton’s Abu Dhabi Grand Prix Race",
-      "originalTitle": null,
-      "summary": "The racing driver adorably interacted with his girlfriend's three youngest children.",
-      "url": "https://pagesix.com/2026/12/06/style/kim-kardashians-kids-match-in-all-white-for-lewis-hamiltons-abu-dhabi-grand-prix-race/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fdecember-06-kim-kardashian-arrives-151192262.jpg?w%3D683",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-06T21:31:27.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-076453a089"
+      "eventId": "ev-fcc523a982"
     }
   ]
 }
