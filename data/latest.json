@@ -1,10 +1,10 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T02:27:44.460Z",
+  "generatedAt": "2026-12-08T08:21:46.027Z",
   "timezone": "Asia/Shanghai",
   "meta": {
     "totalCollected": 264,
-    "afterFilter": 33,
+    "afterFilter": 40,
     "selected": 7,
     "domesticSelected": 4,
     "domesticRatio": 57,
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1521
+        "ms": 3018
       },
       {
         "id": "toutiao",
@@ -27,17 +27,17 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 832
+        "ms": 642
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 799
+        "ms": 573
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 513
+        "ms": 371
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 617
+        "ms": 477
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 917
+        "ms": 762
       },
       {
         "id": "hupu",
@@ -77,7 +77,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 968
+        "ms": 741
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 920
+        "ms": 708
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1345
+        "ms": 981
       }
     ],
     "ai": {
@@ -108,40 +108,108 @@
     "totalSources": 9
   },
   "mustEat": [
-    "6ecd87be4ad5eae1",
-    "5b9d04332a021104"
+    "42a37747578b26ee",
+    "e01671e5e7cdfc0d"
   ],
   "sections": {
-    "life": [
-      "7c7af3f6a7bcfc91"
-    ],
+    "life": [],
     "romance": [
-      "0328d618de3267d2"
+      "1bd4d8dca13ba832"
     ],
     "oddity": [
-      "52eff5c1d680dfd3"
+      "3a83adc6f8f11e66"
     ],
     "twist": [],
-    "entertainment": [],
+    "entertainment": [
+      "3f9bdf1dc0fe15b3"
+    ],
     "overseas": [
+      "e01671e5e7cdfc0d",
       "5b9d04332a021104",
-      "bfa26600e2830c2b",
-      "abac2419370da7ca"
+      "bfa26600e2830c2b"
     ]
   },
   "events": [],
   "items": [
     {
-      "id": "6ecd87be4ad5eae1",
-      "title": "“何不食肉糜” 风波再升级？赵本山一家人吃饭，被网友质疑摆拍",
+      "id": "42a37747578b26ee",
+      "title": "湖南韶山：红色IP成为青年婚俗新选择",
       "originalTitle": null,
-      "summary": "最近网上传出一组 赵本山 一家人吃饭的画面，本来是再普通不过的家庭聚餐，没想到反而引来不少争议。\n 有人说画面里的饭菜太过朴素，和赵本山的身份不匹配，摆明了是演出来的；也有人说这就是典型的 “何不食肉糜” 式挑剔，人家过自己的日子，还要被外人拿着放大镜挑错。\n \n \n 这事说起来也有意思，明明是别人家里的一顿饭，偏偏能扯出摆拍、人设、阶层差距一堆话题。\n 有人翻出赵本山早年的采访，说他本来就是苦日子过来的，吃家常菜太正常了；也有人说现在的明星都爱立接地气人设，真真假假谁也说不清。 \n \n \n 其实类似的争议早就不是第一次了，但凡有明星晒出普通生活的画面，总会有人跳出来质疑摆拍。\n 只是这次落在赵本山身上，大家的反应格外强烈。",
-      "url": "https://bbs.hupu.com/644473800.html",
+      "summary": "中新网韶山12月8日电 (张雪盈 刘勇)当不少年轻人还在因酒席排场、备婚琐事而烦恼时，一场场简约庄重的集体婚礼正在湖南韶山持续上演，吸引着全国多地的新人奔赴而来。日前，30多对来自广东广州、浙江绍兴、江西南昌、湖北恩施等地的新人齐聚韶山，举行简约庄重的集体婚礼，引发网友热议。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744690.shtml",
       "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
+      "category": "romance",
+      "topicClass": "romance",
       "contentLevel": "story",
-      "publishedAt": "2026-12-08T02:27:37.931Z",
+      "publishedAt": "2026-12-08T02:44:59.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 83,
+      "ruleScore": 83,
+      "eventId": "ev-649c1a22a5"
+    },
+    {
+      "id": "e01671e5e7cdfc0d",
+      "title": "玛丽亚·凯莉将在第 61 届超级碗上表演",
+      "originalTitle": "Mariah Carey Set to Perform at Super Bowl LXI",
+      "summary": "玛丽亚·凯莉 (Mariah Carey) 将与 Jay-Z 一起，成为第 61 届超级碗 (Super Bowl LXI) 的表演者之一 NFL 周一晚上宣布，凯莉 (Carey)、莱尼·威尔逊 (Lainey Wilson) 和约翰·传奇 (John Legend) 将正式登上第 61 届超级碗赛前的舞台……",
+      "url": "https://www.tmz.com/2026/12/07/mariah-carey-singing-national-anthem-at-super-bowl/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-08T04:16:02.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
+      "score": 3,
+      "ruleScore": 3,
+      "eventId": "ev-7a2a483197"
+    },
+    {
+      "id": "1bd4d8dca13ba832",
+      "title": "问i7跟前任的事，把自己问破防了",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644488888.html",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-08T08:21:35.829Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -161,15 +229,83 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 91,
-      "ruleScore": 91,
-      "eventId": "ev-635e30f0fc"
+      "score": 65,
+      "ruleScore": 65,
+      "eventId": "ev-d8dcad7905"
+    },
+    {
+      "id": "3a83adc6f8f11e66",
+      "title": "TheShy没有拉扯iG",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%23TheShy%E6%B2%A1%E6%9C%89%E6%8B%89%E6%89%AFiG%23&t=31&band_rank=7&Refer=top",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "scene",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-08T08:21:35.658Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "weibo"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 59,
+      "ruleScore": 59,
+      "eventId": "ev-e930d0530c"
+    },
+    {
+      "id": "3f9bdf1dc0fe15b3",
+      "title": "中国篮球水平下滑这么严重，和科比詹姆斯关系很大",
+      "originalTitle": null,
+      "summary": "科比巅峰时候，我国篮球水平也在巅峰，那时候以科比为偶像的居多，注重技术，现在的中国男篮以詹姆斯为偶像居多，注重数据忽略技术。",
+      "url": "https://bbs.hupu.com/644477353.html",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-08T08:21:35.829Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 25,
+      "ruleScore": 25,
+      "eventId": "ev-35a0b54e29"
     },
     {
       "id": "5b9d04332a021104",
-      "title": "Kim Kardashian gushes about ‘love’ as she and her kids soak up Emirates vacation after supporting Lewis Hamilton",
-      "originalTitle": null,
-      "summary": "The reality star turned heads at the Abu Dhabi Grand Prix when she brought her three youngest children to support her boyfriend.",
+      "title": "金·卡戴珊在支持刘易斯·汉密尔顿后，与孩子们在阿联酋航空度假时滔滔不绝地谈论“爱”",
+      "originalTitle": "Kim Kardashian gushes about ‘love’ as she and her kids soak up Emirates vacation after supporting Lewis Hamilton",
+      "summary": "这位真人秀明星在阿布扎比大奖赛上带着她最小的三个孩子来支持她的男朋友，这引起了人们的注意。",
       "url": "https://pagesix.com/2026/12/07/celebrity-news/kim-kardashian-and-her-kids-enjoy-emirates-vacation-after-supporting-lewis-hamilton/",
       "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fkim-kardashian-gushes-love-kids-151362388.jpg?w%3D768",
       "category": "overseas-ent",
@@ -194,123 +330,21 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": false,
+      "translated": true,
       "score": 1,
       "ruleScore": 1,
       "eventId": "ev-c5c70e1c48"
     },
     {
-      "id": "7c7af3f6a7bcfc91",
-      "title": "独生女转走母亲57万遗产遭外婆起诉",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E7%8B%AC%E7%94%9F%E5%A5%B3%E8%BD%AC%E8%B5%B0%E6%AF%8D%E4%BA%B257%E4%B8%87%E9%81%97%E4%BA%A7%E9%81%AD%E5%A4%96%E5%A9%86%E8%B5%B7%E8%AF%89%23&t=31&band_rank=10&Refer=top",
-      "image": "",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-08T02:27:37.759Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "weibo",
-      "sourceName": "微博热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://s.weibo.com/top/summary",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "weibo"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 61,
-      "ruleScore": 61,
-      "eventId": "ev-082e4cba33"
-    },
-    {
-      "id": "0328d618de3267d2",
-      "title": "曝黄旭熙要结婚",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E9%BB%84%E6%97%AD%E7%86%99%E8%A6%81%E7%BB%93%E5%A9%9A%23&t=31&band_rank=16&Refer=top",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-08T02:27:37.759Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "weibo",
-      "sourceName": "微博热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://s.weibo.com/top/summary",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "weibo"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 65,
-      "ruleScore": 65,
-      "eventId": "ev-60f07cd392"
-    },
-    {
-      "id": "52eff5c1d680dfd3",
-      "title": "外国军人集体围观歼-35A",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7716723776733498906/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716723776733498906%22%2C%22hot_board_impr_id%22%3A%2220261208102737C4D500A6609EACFEC82B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%96%E5%9B%BD%E5%86%9B%E4%BA%BA%E9%9B%86%E4%BD%93%E5%9B%B4%E8%A7%82%E6%AD%BC-35A%22%7D&rank=&style_id=40132&topic_id=7716723776733498906",
-      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/b820ef90d52b4f3daaecc90b376e4e1d~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1799280000&x-signature=n0jSD6KiSDJFQvB6uPZxuYxQHqk%3D",
-      "category": "oddity",
-      "topicClass": "scene",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-08T02:27:37.791Z",
-      "timeBasis": "fetch",
-      "heat": 19337112,
-      "sourceId": "toutiao",
-      "sourceName": "今日头条·热榜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.toutiao.com/",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "toutiao"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 57,
-      "ruleScore": 57,
-      "eventId": "ev-64458295fa"
-    },
-    {
       "id": "bfa26600e2830c2b",
-      "title": "Jen Affleck’s surprising words for estranged husband Zac following birth of 4th child",
-      "originalTitle": null,
-      "summary": "Jen gave birth after filing to divorce her estranged husband.",
+      "title": "珍·阿弗莱克在第四个孩子出生后对分居的丈夫扎克说了令人惊讶的话",
+      "originalTitle": "Jen Affleck’s surprising words for estranged husband Zac following birth of 4th child",
+      "summary": "珍在与分居的丈夫提出离婚后生下了孩子。",
       "url": "https://pagesix.com/2026/12/07/celebrity-news/jen-afflecks-surprising-words-for-estranged-husband-zac-following-birth-of-4th-child/",
       "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-p-dgor8h6meml-151277426_d7e52e.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
-      "contentLevel": "story",
+      "contentLevel": "headline",
       "publishedAt": "2026-12-08T01:14:20.000Z",
       "timeBasis": "source",
       "heat": 0,
@@ -330,44 +364,10 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": false,
+      "translated": true,
       "score": 1,
       "ruleScore": 1,
       "eventId": "ev-e5acefd46f"
-    },
-    {
-      "id": "abac2419370da7ca",
-      "title": "Jennifer Aniston, Kathy Hilton's L.A. Neighborhood Rocked by Police Standoff",
-      "originalTitle": null,
-      "summary": "Jennifer Aniston and Kathy Hilton's ritzy Bel Air neighborhood was crawling with cops Monday ... after an $88 million mega-mansion was the scene of a suspected burglary. LAPD tells TMZ ...",
-      "url": "https://www.tmz.com/2026/12/07/jennifer-aniston-kathy-hilton-bel-air-neighborhood-has-police-standoff/",
-      "image": "",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-08T01:12:33.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "tmz",
-      "sourceName": "TMZ",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://www.tmz.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "tmz.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-b279e609ab"
     }
   ]
 }
