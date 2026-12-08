@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T15:56:14.013Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T02:27:44.460Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 251,
-    "afterFilter": 40,
-    "selected": 5,
-    "domesticSelected": 2,
-    "domesticRatio": 40,
+    "totalCollected": 264,
+    "afterFilter": 33,
+    "selected": 7,
+    "domesticSelected": 4,
+    "domesticRatio": 57,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 2617
+        "ms": 1521
       },
       {
         "id": "toutiao",
@@ -27,27 +27,27 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 967
+        "ms": 832
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 27,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 920
+        "ms": 799
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 8,
+        "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 606
+        "ms": 513
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 721
+        "ms": 617
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 986
+        "ms": 917
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 20,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 982
+        "ms": 968
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1002
+        "ms": 920
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1138
+        "ms": 1345
       }
     ],
     "ai": {
@@ -109,20 +109,24 @@
   },
   "mustEat": [
     "6ecd87be4ad5eae1",
-    "ea9ea2cc39e113bd"
+    "5b9d04332a021104"
   ],
   "sections": {
     "life": [
-      "1f2ef78d3d0e6785"
+      "7c7af3f6a7bcfc91"
     ],
-    "romance": [],
-    "oddity": [],
+    "romance": [
+      "0328d618de3267d2"
+    ],
+    "oddity": [
+      "52eff5c1d680dfd3"
+    ],
     "twist": [],
     "entertainment": [],
     "overseas": [
-      "ea9ea2cc39e113bd",
-      "6ad386f923a3304e",
-      "8f6e8551b23ea819"
+      "5b9d04332a021104",
+      "bfa26600e2830c2b",
+      "abac2419370da7ca"
     ]
   },
   "events": [],
@@ -137,7 +141,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "story",
-      "publishedAt": "2026-12-07T15:56:06.686Z",
+      "publishedAt": "2026-12-08T02:27:37.931Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -162,16 +166,16 @@
       "eventId": "ev-635e30f0fc"
     },
     {
-      "id": "ea9ea2cc39e113bd",
-      "title": "Prince Harry makes unexpected NYC visit as Meghan Markle traipses around Rome",
+      "id": "5b9d04332a021104",
+      "title": "Kim Kardashian gushes about ‘love’ as she and her kids soak up Emirates vacation after supporting Lewis Hamilton",
       "originalTitle": null,
-      "summary": "Harry made the impromptu stop in the Big Apple ahead of his scheduled speaking engagement at Georgetown University in Washington, D.C. on Monday.",
-      "url": "https://pagesix.com/2026/12/07/royal-family/prince-harry-makes-unexpected-nyc-visit-as-meghan-markle-traipses-around-rome/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fprince-harry-makes-unexpected-nyc-151314548.jpg?w%3D768",
+      "summary": "The reality star turned heads at the Abu Dhabi Grand Prix when she brought her three youngest children to support her boyfriend.",
+      "url": "https://pagesix.com/2026/12/07/celebrity-news/kim-kardashian-and-her-kids-enjoy-emirates-vacation-after-supporting-lewis-hamilton/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fkim-kardashian-gushes-love-kids-151362388.jpg?w%3D768",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-07T15:54:18.000Z",
+      "publishedAt": "2026-12-08T01:54:52.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -193,19 +197,19 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-f90bd6bc0f"
+      "eventId": "ev-c5c70e1c48"
     },
     {
-      "id": "1f2ef78d3d0e6785",
-      "title": "178厘米儿子不满14岁还得挂儿科",
+      "id": "7c7af3f6a7bcfc91",
+      "title": "独生女转走母亲57万遗产遭外婆起诉",
       "originalTitle": null,
       "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23178%E5%8E%98%E7%B1%B3%E5%84%BF%E5%AD%90%E4%B8%8D%E6%BB%A114%E5%B2%81%E8%BF%98%E5%BE%97%E6%8C%82%E5%84%BF%E7%A7%91%23&t=31&band_rank=1&Refer=top",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8B%AC%E7%94%9F%E5%A5%B3%E8%BD%AC%E8%B5%B0%E6%AF%8D%E4%BA%B257%E4%B8%87%E9%81%97%E4%BA%A7%E9%81%AD%E5%A4%96%E5%A9%86%E8%B5%B7%E8%AF%89%23&t=31&band_rank=10&Refer=top",
       "image": "",
       "category": "family",
       "topicClass": "family",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-07T15:56:06.620Z",
+      "publishedAt": "2026-12-08T02:27:37.759Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "weibo",
@@ -227,19 +231,87 @@
       "translated": false,
       "score": 61,
       "ruleScore": 61,
-      "eventId": "ev-ca19977b0f"
+      "eventId": "ev-082e4cba33"
     },
     {
-      "id": "6ad386f923a3304e",
-      "title": "Tom Cruise lands first Golden Globes nomination since sensationally returning all his trophies",
+      "id": "0328d618de3267d2",
+      "title": "曝黄旭熙要结婚",
       "originalTitle": null,
-      "summary": "Cruise was nominated for the commercial and critical flop \"Digger\" on Monday.",
-      "url": "https://pagesix.com/2026/12/07/entertainment/tom-cruise-lands-golden-globes-nomination-for-digger-after-returning-all-his-trophies/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fdigger-tom-cruise-2026-151312566.jpg",
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E9%BB%84%E6%97%AD%E7%86%99%E8%A6%81%E7%BB%93%E5%A9%9A%23&t=31&band_rank=16&Refer=top",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-08T02:27:37.759Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "weibo"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 65,
+      "ruleScore": 65,
+      "eventId": "ev-60f07cd392"
+    },
+    {
+      "id": "52eff5c1d680dfd3",
+      "title": "外国军人集体围观歼-35A",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7716723776733498906/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716723776733498906%22%2C%22hot_board_impr_id%22%3A%2220261208102737C4D500A6609EACFEC82B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%96%E5%9B%BD%E5%86%9B%E4%BA%BA%E9%9B%86%E4%BD%93%E5%9B%B4%E8%A7%82%E6%AD%BC-35A%22%7D&rank=&style_id=40132&topic_id=7716723776733498906",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/b820ef90d52b4f3daaecc90b376e4e1d~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1799280000&x-signature=n0jSD6KiSDJFQvB6uPZxuYxQHqk%3D",
+      "category": "oddity",
+      "topicClass": "scene",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-08T02:27:37.791Z",
+      "timeBasis": "fetch",
+      "heat": 19337112,
+      "sourceId": "toutiao",
+      "sourceName": "今日头条·热榜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.toutiao.com/",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "toutiao"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 57,
+      "ruleScore": 57,
+      "eventId": "ev-64458295fa"
+    },
+    {
+      "id": "bfa26600e2830c2b",
+      "title": "Jen Affleck’s surprising words for estranged husband Zac following birth of 4th child",
+      "originalTitle": null,
+      "summary": "Jen gave birth after filing to divorce her estranged husband.",
+      "url": "https://pagesix.com/2026/12/07/celebrity-news/jen-afflecks-surprising-words-for-estranged-husband-zac-following-birth-of-4th-child/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-p-dgor8h6meml-151277426_d7e52e.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-07T15:14:28.000Z",
+      "publishedAt": "2026-12-08T01:14:20.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -261,19 +333,19 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-eee2cccf48"
+      "eventId": "ev-e5acefd46f"
     },
     {
-      "id": "8f6e8551b23ea819",
-      "title": "Blueface's Mom Says Chrisean Rock Is 'Selfish' to Have Another Pregnancy",
+      "id": "abac2419370da7ca",
+      "title": "Jennifer Aniston, Kathy Hilton's L.A. Neighborhood Rocked by Police Standoff",
       "originalTitle": null,
-      "summary": "Chrisean Rock is being \"selfish\" by having another one of Blueface's kids ... so says Blueface's mom. We caught up with Karlissa Saffold in Los Angeles for a deep dive into all the baby mama drama in her son's life.",
-      "url": "https://www.tmz.com/2026/12/07/karlissa-saffold-reacts-chrisean-rock-pregnancy/",
+      "summary": "Jennifer Aniston and Kathy Hilton's ritzy Bel Air neighborhood was crawling with cops Monday ... after an $88 million mega-mansion was the scene of a suspected burglary. LAPD tells TMZ ...",
+      "url": "https://www.tmz.com/2026/12/07/jennifer-aniston-kathy-hilton-bel-air-neighborhood-has-police-standoff/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-07T09:00:27.000Z",
+      "publishedAt": "2026-12-08T01:12:33.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -295,7 +367,7 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-fcc523a982"
+      "eventId": "ev-b279e609ab"
     }
   ]
 }
