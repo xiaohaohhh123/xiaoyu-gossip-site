@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T08:21:46.027Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T07:46:27.114Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 264,
-    "afterFilter": 40,
-    "selected": 7,
-    "domesticSelected": 4,
-    "domesticRatio": 57,
+    "totalCollected": 258,
+    "afterFilter": 38,
+    "selected": 8,
+    "domesticSelected": 5,
+    "domesticRatio": 63,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 3018
+        "ms": 1623
       },
       {
         "id": "toutiao",
@@ -27,17 +27,17 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 642
+        "ms": 845
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 29,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 573
+        "ms": 836
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 371
+        "ms": 668
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 477
+        "ms": 773
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 762
+        "ms": 965
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 741
+        "ms": 947
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 708
+        "ms": 942
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 981
+        "ms": 1573
       }
     ],
     "ai": {
@@ -108,40 +108,212 @@
     "totalSources": 9
   },
   "mustEat": [
-    "42a37747578b26ee",
-    "e01671e5e7cdfc0d"
+    "6a29703d30a4d68f",
+    "caba36eb75c76e3a"
   ],
   "sections": {
-    "life": [],
+    "life": [
+      "537b21b286bcd6c7"
+    ],
     "romance": [
-      "1bd4d8dca13ba832"
+      "ca1e369e6e093714"
     ],
     "oddity": [
-      "3a83adc6f8f11e66"
+      "db36f3cda2b9cb08"
     ],
     "twist": [],
     "entertainment": [
-      "3f9bdf1dc0fe15b3"
+      "eb3eb5a73deaaf19"
     ],
     "overseas": [
-      "e01671e5e7cdfc0d",
-      "5b9d04332a021104",
-      "bfa26600e2830c2b"
+      "caba36eb75c76e3a",
+      "9e1dd7d9d836f0c1",
+      "e317f6c830af8d4f"
     ]
   },
   "events": [],
   "items": [
     {
-      "id": "42a37747578b26ee",
-      "title": "湖南韶山：红色IP成为青年婚俗新选择",
+      "id": "6a29703d30a4d68f",
+      "title": "学生仔走路不看路，开车的社会人想教训一下学生仔，没想到踢到了铁板！",
       "originalTitle": null,
-      "summary": "中新网韶山12月8日电 (张雪盈 刘勇)当不少年轻人还在因酒席排场、备婚琐事而烦恼时，一场场简约庄重的集体婚礼正在湖南韶山持续上演，吸引着全国多地的新人奔赴而来。日前，30多对来自广东广州、浙江绍兴、江西南昌、湖北恩施等地的新人齐聚韶山，举行简约庄重的集体婚礼，引发网友热议。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744690.shtml",
+      "summary": "本想教训别人，没想到学生仔练过，社会人自己先挨了顿教训！ 这下社会人变成了社会性尴尬！",
+      "url": "https://bbs.hupu.com/644512898.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-09T07:46:20.502Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 76,
+      "ruleScore": 76,
+      "eventId": "ev-d376729c98"
+    },
+    {
+      "id": "caba36eb75c76e3a",
+      "title": "Teri Hatcher says she ‘can’t support’ conservative ‘Lois & Clark’ co-star Dean Cain over his ‘cruel’ politics",
+      "originalTitle": null,
+      "summary": "The actress starred as Lois Lane opposite Cain’s Superman in the 1990s series.",
+      "url": "https://pagesix.com/2026/12/09/celebrity-news/teri-hatcher-says-she-cant-support-conservative-lois-clark-co-star-dean-cain-over-his-cruel-politics/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fteri-hatcher-attends-gala-performance-151323626_ef38b0.jpg?w%3D752",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-09T06:17:47.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-ccf1083dd2"
+    },
+    {
+      "id": "537b21b286bcd6c7",
+      "title": "“178厘米儿子不满14岁还得挂儿科”",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E2%80%9C178%E5%8E%98%E7%B1%B3%E5%84%BF%E5%AD%90%E4%B8%8D%E6%BB%A114%E5%B2%81%E8%BF%98%E5%BE%97%E6%8C%82%E5%84%BF%E7%A7%91%E2%80%9D&sa=fyb_news",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-09T07:46:21.136Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 59,
+      "ruleScore": 59,
+      "eventId": "ev-b58fc861a4"
+    },
+    {
+      "id": "ca1e369e6e093714",
+      "title": "没想到精神出轨这件事会发生在我身上",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644493125.html",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-09T07:46:20.502Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 46,
+      "ruleScore": 46,
+      "eventId": "ev-62918ef684"
+    },
+    {
+      "id": "db36f3cda2b9cb08",
+      "title": "Jrs们，太憋屈了，娶了个小仙女回来，在马桶撒泡尿要我坐着尿（我是男的），抖音看多了，说尿液洒的到处都是，我每次尿完都用花洒冲过，还有就是你在房间里放个屁她又得叭叭叭叭个没完",
+      "originalTitle": null,
+      "summary": "自己放屁用被子捂着，晚上就寝不小心搞了点动静出来，又得叭叭叭老半天，而他自己呢，有时你睡着了，娃在床上蹦跶，她只要说到第二遍，娃不听的话，又得歇斯底里，大吼大叫，大半夜的，典型的双标。昨晚我爸在外面搞了点麻辣烫回来，里面有猪心肺，我挺喜欢吃，回来了又说嘴巴好臭，我也刷牙了，我也用漱口水了，另外有一次我在房间玩手机，她洗完澡洗完内裤要我去晾。我说你自己晾啊，你也没事，没看见我在玩手机吗，他就疯了，用力推房门，结果把玻璃推破了，把手划了。还有就是自从生完二胎后，性生活就几乎消失，二宝七个月了，最近2年性生活一个手都能数过来，每次找她亲热，她就说累，不知道是为啥。",
+      "url": "https://bbs.hupu.com/644477287.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
       "contentLevel": "story",
-      "publishedAt": "2026-12-08T02:44:59.000Z",
+      "publishedAt": "2026-12-09T07:46:20.502Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 71,
+      "ruleScore": 71,
+      "eventId": "ev-0022025822"
+    },
+    {
+      "id": "eb3eb5a73deaaf19",
+      "title": "九旬母亲起诉女儿要求撤销房屋赠与 法院：支持，受赠人未充分履行赡养义务",
+      "originalTitle": null,
+      "summary": "年近九旬的张老太将房产赠与两个子女，盼得晚年照料，但房屋过户之后却因家庭矛盾，女儿长期疏于看望、照料老人。张老太起诉要求撤销对女儿的房屋赠与，四川天府新区法院审理后认定，受赠人未尽赡养义务，判决撤销房屋赠与。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745291.shtml",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-09T01:33:32.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "chinanews-society",
@@ -161,21 +333,55 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 83,
-      "ruleScore": 83,
-      "eventId": "ev-649c1a22a5"
+      "score": 27,
+      "ruleScore": 27,
+      "eventId": "ev-d2b2b2fe52"
     },
     {
-      "id": "e01671e5e7cdfc0d",
-      "title": "玛丽亚·凯莉将在第 61 届超级碗上表演",
-      "originalTitle": "Mariah Carey Set to Perform at Super Bowl LXI",
-      "summary": "玛丽亚·凯莉 (Mariah Carey) 将与 Jay-Z 一起，成为第 61 届超级碗 (Super Bowl LXI) 的表演者之一 NFL 周一晚上宣布，凯莉 (Carey)、莱尼·威尔逊 (Lainey Wilson) 和约翰·传奇 (John Legend) 将正式登上第 61 届超级碗赛前的舞台……",
-      "url": "https://www.tmz.com/2026/12/07/mariah-carey-singing-national-anthem-at-super-bowl/",
+      "id": "9e1dd7d9d836f0c1",
+      "title": "Page Six editors share the books they’re gifting this holiday season",
+      "originalTitle": null,
+      "summary": "It's the most wonderful time of year ... to gift your friends and family a great book.",
+      "url": "https://pagesix.com/lifestyle/best-book-gifts-per-editors/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2025%2F12%2F151443934.jpg?quality%3D90%26strip%3Dall",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-09T03:42:32.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-cdd9a4dac6"
+    },
+    {
+      "id": "e317f6c830af8d4f",
+      "title": "Viral Mountain Lion Video: Family Speaks Out on Terrifying Encounter",
+      "originalTitle": null,
+      "summary": "The young girl who walked within feet of a mountain lion on her way to school was unfazed by the encounter ... and the 11-year-old tells TMZ she thought it was actually pretty cool.",
+      "url": "https://www.tmz.com/2026/12/08/calabasas-mountain-lion-girl-speaks-out/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-08T04:16:02.000Z",
+      "publishedAt": "2026-12-09T03:09:20.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -194,180 +400,10 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": true,
-      "score": 3,
-      "ruleScore": 3,
-      "eventId": "ev-7a2a483197"
-    },
-    {
-      "id": "1bd4d8dca13ba832",
-      "title": "问i7跟前任的事，把自己问破防了",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://bbs.hupu.com/644488888.html",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-08T08:21:35.829Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
       "translated": false,
-      "score": 65,
-      "ruleScore": 65,
-      "eventId": "ev-d8dcad7905"
-    },
-    {
-      "id": "3a83adc6f8f11e66",
-      "title": "TheShy没有拉扯iG",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23TheShy%E6%B2%A1%E6%9C%89%E6%8B%89%E6%89%AFiG%23&t=31&band_rank=7&Refer=top",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "scene",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-08T08:21:35.658Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "weibo",
-      "sourceName": "微博热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://s.weibo.com/top/summary",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "weibo"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 59,
-      "ruleScore": 59,
-      "eventId": "ev-e930d0530c"
-    },
-    {
-      "id": "3f9bdf1dc0fe15b3",
-      "title": "中国篮球水平下滑这么严重，和科比詹姆斯关系很大",
-      "originalTitle": null,
-      "summary": "科比巅峰时候，我国篮球水平也在巅峰，那时候以科比为偶像的居多，注重技术，现在的中国男篮以詹姆斯为偶像居多，注重数据忽略技术。",
-      "url": "https://bbs.hupu.com/644477353.html",
-      "image": "",
-      "category": "entertainment",
-      "topicClass": "entertainment",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-08T08:21:35.829Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 25,
-      "ruleScore": 25,
-      "eventId": "ev-35a0b54e29"
-    },
-    {
-      "id": "5b9d04332a021104",
-      "title": "金·卡戴珊在支持刘易斯·汉密尔顿后，与孩子们在阿联酋航空度假时滔滔不绝地谈论“爱”",
-      "originalTitle": "Kim Kardashian gushes about ‘love’ as she and her kids soak up Emirates vacation after supporting Lewis Hamilton",
-      "summary": "这位真人秀明星在阿布扎比大奖赛上带着她最小的三个孩子来支持她的男朋友，这引起了人们的注意。",
-      "url": "https://pagesix.com/2026/12/07/celebrity-news/kim-kardashian-and-her-kids-enjoy-emirates-vacation-after-supporting-lewis-hamilton/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fkim-kardashian-gushes-love-kids-151362388.jpg?w%3D768",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-08T01:54:52.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": true,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-c5c70e1c48"
-    },
-    {
-      "id": "bfa26600e2830c2b",
-      "title": "珍·阿弗莱克在第四个孩子出生后对分居的丈夫扎克说了令人惊讶的话",
-      "originalTitle": "Jen Affleck’s surprising words for estranged husband Zac following birth of 4th child",
-      "summary": "珍在与分居的丈夫提出离婚后生下了孩子。",
-      "url": "https://pagesix.com/2026/12/07/celebrity-news/jen-afflecks-surprising-words-for-estranged-husband-zac-following-birth-of-4th-child/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-p-dgor8h6meml-151277426_d7e52e.jpg",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-08T01:14:20.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": true,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-e5acefd46f"
+      "eventId": "ev-87886b21c6"
     }
   ]
 }

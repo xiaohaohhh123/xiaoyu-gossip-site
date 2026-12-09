@@ -1,0 +1,409 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T07:46:27.114Z",
+  "timezone": "Asia/Shanghai",
+  "meta": {
+    "totalCollected": 258,
+    "afterFilter": 38,
+    "selected": 8,
+    "domesticSelected": 5,
+    "domesticRatio": 63,
+    "sources": [
+      {
+        "id": "baidu",
+        "name": "百度热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 51,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1623
+      },
+      {
+        "id": "toutiao",
+        "name": "今日头条·热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 50,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 845
+      },
+      {
+        "id": "weibo",
+        "name": "微博热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 836
+      },
+      {
+        "id": "pagesix",
+        "name": "Page Six",
+        "group": "overseas",
+        "ok": true,
+        "count": 10,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 668
+      },
+      {
+        "id": "tmz",
+        "name": "TMZ",
+        "group": "overseas",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 773
+      },
+      {
+        "id": "zhihu",
+        "name": "知乎热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 965
+      },
+      {
+        "id": "hupu",
+        "name": "虎扑热帖",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 947
+      },
+      {
+        "id": "douyin",
+        "name": "抖音热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 942
+      },
+      {
+        "id": "chinanews-society",
+        "name": "中国新闻网·社会",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1573
+      }
+    ],
+    "ai": {
+      "applied": false,
+      "reason": "disabled(no DEEPSEEK_API_KEY)"
+    },
+    "okSources": 9,
+    "totalSources": 9
+  },
+  "mustEat": [
+    "6a29703d30a4d68f",
+    "caba36eb75c76e3a"
+  ],
+  "sections": {
+    "life": [
+      "537b21b286bcd6c7"
+    ],
+    "romance": [
+      "ca1e369e6e093714"
+    ],
+    "oddity": [
+      "db36f3cda2b9cb08"
+    ],
+    "twist": [],
+    "entertainment": [
+      "eb3eb5a73deaaf19"
+    ],
+    "overseas": [
+      "caba36eb75c76e3a",
+      "9e1dd7d9d836f0c1",
+      "e317f6c830af8d4f"
+    ]
+  },
+  "events": [],
+  "items": [
+    {
+      "id": "6a29703d30a4d68f",
+      "title": "学生仔走路不看路，开车的社会人想教训一下学生仔，没想到踢到了铁板！",
+      "originalTitle": null,
+      "summary": "本想教训别人，没想到学生仔练过，社会人自己先挨了顿教训！ 这下社会人变成了社会性尴尬！",
+      "url": "https://bbs.hupu.com/644512898.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-09T07:46:20.502Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 76,
+      "ruleScore": 76,
+      "eventId": "ev-d376729c98"
+    },
+    {
+      "id": "caba36eb75c76e3a",
+      "title": "Teri Hatcher says she ‘can’t support’ conservative ‘Lois & Clark’ co-star Dean Cain over his ‘cruel’ politics",
+      "originalTitle": null,
+      "summary": "The actress starred as Lois Lane opposite Cain’s Superman in the 1990s series.",
+      "url": "https://pagesix.com/2026/12/09/celebrity-news/teri-hatcher-says-she-cant-support-conservative-lois-clark-co-star-dean-cain-over-his-cruel-politics/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fteri-hatcher-attends-gala-performance-151323626_ef38b0.jpg?w%3D752",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-09T06:17:47.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-ccf1083dd2"
+    },
+    {
+      "id": "537b21b286bcd6c7",
+      "title": "“178厘米儿子不满14岁还得挂儿科”",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E2%80%9C178%E5%8E%98%E7%B1%B3%E5%84%BF%E5%AD%90%E4%B8%8D%E6%BB%A114%E5%B2%81%E8%BF%98%E5%BE%97%E6%8C%82%E5%84%BF%E7%A7%91%E2%80%9D&sa=fyb_news",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-09T07:46:21.136Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 59,
+      "ruleScore": 59,
+      "eventId": "ev-b58fc861a4"
+    },
+    {
+      "id": "ca1e369e6e093714",
+      "title": "没想到精神出轨这件事会发生在我身上",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644493125.html",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-09T07:46:20.502Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 46,
+      "ruleScore": 46,
+      "eventId": "ev-62918ef684"
+    },
+    {
+      "id": "db36f3cda2b9cb08",
+      "title": "Jrs们，太憋屈了，娶了个小仙女回来，在马桶撒泡尿要我坐着尿（我是男的），抖音看多了，说尿液洒的到处都是，我每次尿完都用花洒冲过，还有就是你在房间里放个屁她又得叭叭叭叭个没完",
+      "originalTitle": null,
+      "summary": "自己放屁用被子捂着，晚上就寝不小心搞了点动静出来，又得叭叭叭老半天，而他自己呢，有时你睡着了，娃在床上蹦跶，她只要说到第二遍，娃不听的话，又得歇斯底里，大吼大叫，大半夜的，典型的双标。昨晚我爸在外面搞了点麻辣烫回来，里面有猪心肺，我挺喜欢吃，回来了又说嘴巴好臭，我也刷牙了，我也用漱口水了，另外有一次我在房间玩手机，她洗完澡洗完内裤要我去晾。我说你自己晾啊，你也没事，没看见我在玩手机吗，他就疯了，用力推房门，结果把玻璃推破了，把手划了。还有就是自从生完二胎后，性生活就几乎消失，二宝七个月了，最近2年性生活一个手都能数过来，每次找她亲热，她就说累，不知道是为啥。",
+      "url": "https://bbs.hupu.com/644477287.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-09T07:46:20.502Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 71,
+      "ruleScore": 71,
+      "eventId": "ev-0022025822"
+    },
+    {
+      "id": "eb3eb5a73deaaf19",
+      "title": "九旬母亲起诉女儿要求撤销房屋赠与 法院：支持，受赠人未充分履行赡养义务",
+      "originalTitle": null,
+      "summary": "年近九旬的张老太将房产赠与两个子女，盼得晚年照料，但房屋过户之后却因家庭矛盾，女儿长期疏于看望、照料老人。张老太起诉要求撤销对女儿的房屋赠与，四川天府新区法院审理后认定，受赠人未尽赡养义务，判决撤销房屋赠与。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745291.shtml",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-09T01:33:32.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 27,
+      "ruleScore": 27,
+      "eventId": "ev-d2b2b2fe52"
+    },
+    {
+      "id": "9e1dd7d9d836f0c1",
+      "title": "Page Six editors share the books they’re gifting this holiday season",
+      "originalTitle": null,
+      "summary": "It's the most wonderful time of year ... to gift your friends and family a great book.",
+      "url": "https://pagesix.com/lifestyle/best-book-gifts-per-editors/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2025%2F12%2F151443934.jpg?quality%3D90%26strip%3Dall",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-09T03:42:32.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-cdd9a4dac6"
+    },
+    {
+      "id": "e317f6c830af8d4f",
+      "title": "Viral Mountain Lion Video: Family Speaks Out on Terrifying Encounter",
+      "originalTitle": null,
+      "summary": "The young girl who walked within feet of a mountain lion on her way to school was unfazed by the encounter ... and the 11-year-old tells TMZ she thought it was actually pretty cool.",
+      "url": "https://www.tmz.com/2026/12/08/calabasas-mountain-lion-girl-speaks-out/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-09T03:09:20.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-87886b21c6"
+    }
+  ]
+}
