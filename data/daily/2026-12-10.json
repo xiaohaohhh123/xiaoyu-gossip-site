@@ -1,0 +1,444 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-09T18:12:40.748Z",
+  "timezone": "Asia/Shanghai",
+  "meta": {
+    "totalCollected": 263,
+    "afterFilter": 38,
+    "selected": 9,
+    "domesticSelected": 6,
+    "domesticRatio": 67,
+    "sources": [
+      {
+        "id": "baidu",
+        "name": "百度热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 51,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1340
+      },
+      {
+        "id": "toutiao",
+        "name": "今日头条·热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 50,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 720
+      },
+      {
+        "id": "weibo",
+        "name": "微博热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 568
+      },
+      {
+        "id": "pagesix",
+        "name": "Page Six",
+        "group": "overseas",
+        "ok": true,
+        "count": 9,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 308
+      },
+      {
+        "id": "tmz",
+        "name": "TMZ",
+        "group": "overseas",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 433
+      },
+      {
+        "id": "zhihu",
+        "name": "知乎热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 721
+      },
+      {
+        "id": "hupu",
+        "name": "虎扑热帖",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 678
+      },
+      {
+        "id": "douyin",
+        "name": "抖音热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 627
+      },
+      {
+        "id": "chinanews-society",
+        "name": "中国新闻网·社会",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 649
+      }
+    ],
+    "ai": {
+      "applied": false,
+      "reason": "disabled(no DEEPSEEK_API_KEY)"
+    },
+    "okSources": 9,
+    "totalSources": 9
+  },
+  "mustEat": [
+    "6a29703d30a4d68f",
+    "0571b4b427e1ef22"
+  ],
+  "sections": {
+    "life": [
+      "1bcd099495a2dc6b"
+    ],
+    "romance": [
+      "3e9facbd6c433810"
+    ],
+    "oddity": [
+      "db36f3cda2b9cb08",
+      "08f3dfd7cb2d80d9"
+    ],
+    "twist": [],
+    "entertainment": [
+      "707a2642fc0462c6"
+    ],
+    "overseas": [
+      "0571b4b427e1ef22",
+      "5979763d30c10073",
+      "fb7ff595e765c2e9"
+    ]
+  },
+  "events": [],
+  "items": [
+    {
+      "id": "6a29703d30a4d68f",
+      "title": "学生仔走路不看路，开车的社会人想教训一下学生仔，没想到踢到了铁板！",
+      "originalTitle": null,
+      "summary": "本想教训别人，没想到学生仔练过，社会人自己先挨了顿教训！ 这下社会人变成了社会性尴尬！",
+      "url": "https://bbs.hupu.com/644512898.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-09T18:12:34.446Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 76,
+      "ruleScore": 76,
+      "eventId": "ev-d376729c98"
+    },
+    {
+      "id": "0571b4b427e1ef22",
+      "title": "Timothee Chalamet reveals Kylie Jenner’s opinion on his ‘Dune: Part 3’ buzz cut",
+      "originalTitle": null,
+      "summary": "While the actor enjoyed the ease of shorter hair, it wasn't necessarily preferred for everyone in his life.",
+      "url": "https://pagesix.com/2026/12/09/style/timothee-chalamet-reveals-kylie-jenners-opinion-on-his-dune-part-3-buzz-cut/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fpart-three-timothee-chalamet-2026-151531922.jpg?w%3D1024",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-09T17:42:18.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-ec4e490504"
+    },
+    {
+      "id": "1bcd099495a2dc6b",
+      "title": "楼下养了约80只猫被楼上起诉",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E6%A5%BC%E4%B8%8B%E5%85%BB%E4%BA%86%E7%BA%A680%E5%8F%AA%E7%8C%AB%E8%A2%AB%E6%A5%BC%E4%B8%8A%E8%B5%B7%E8%AF%89&sa=fyb_news",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-09T18:12:35.076Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 59,
+      "ruleScore": 59,
+      "eventId": "ev-ff8aa2f1b5"
+    },
+    {
+      "id": "3e9facbd6c433810",
+      "title": "这个离婚协议，有多离谱？",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644508589.html",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-09T18:12:34.446Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 65,
+      "ruleScore": 65,
+      "eventId": "ev-1b9c104817"
+    },
+    {
+      "id": "db36f3cda2b9cb08",
+      "title": "Jrs们，太憋屈了，娶了个小仙女回来，在马桶撒泡尿要我坐着尿（我是男的），抖音看多了，说尿液洒的到处都是，我每次尿完都用花洒冲过，还有就是你在房间里放个屁她又得叭叭叭叭个没完",
+      "originalTitle": null,
+      "summary": "自己放屁用被子捂着，晚上就寝不小心搞了点动静出来，又得叭叭叭老半天，而他自己呢，有时你睡着了，娃在床上蹦跶，她只要说到第二遍，娃不听的话，又得歇斯底里，大吼大叫，大半夜的，典型的双标。昨晚我爸在外面搞了点麻辣烫回来，里面有猪心肺，我挺喜欢吃，回来了又说嘴巴好臭，我也刷牙了，我也用漱口水了，另外有一次我在房间玩手机，她洗完澡洗完内裤要我去晾。我说你自己晾啊，你也没事，没看见我在玩手机吗，他就疯了，用力推房门，结果把玻璃推破了，把手划了。还有就是自从生完二胎后，性生活就几乎消失，二宝七个月了，最近2年性生活一个手都能数过来，每次找她亲热，她就说累，不知道是为啥。",
+      "url": "https://bbs.hupu.com/644477287.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-09T18:12:34.446Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 71,
+      "ruleScore": 71,
+      "eventId": "ev-0022025822"
+    },
+    {
+      "id": "08f3dfd7cb2d80d9",
+      "title": "中俄蒙罕见公开表态 日本心虚了",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E4%BF%84%E8%92%99%E7%BD%95%E8%A7%81%E5%85%AC%E5%BC%80%E8%A1%A8%E6%80%81+%E6%97%A5%E6%9C%AC%E5%BF%83%E8%99%9A%E4%BA%86&sa=fyb_news",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-09T18:12:35.076Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-21abef492a"
+    },
+    {
+      "id": "707a2642fc0462c6",
+      "title": "中蒙边境牧场的“戍边古丽”",
+      "originalTitle": null,
+      "summary": "中新网乌鲁木齐12月9日电 (齐琳洁 赵赟赟 杨帆)在中蒙边境的新疆生产建设兵团第六师北塔山牧场，“戍边古丽”调解工作室(下称“调解室”)的巾帼们踏遍草原毡房，让矛盾就地化解、法条入脑入心。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745719.shtml",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-09T11:35:54.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 26,
+      "ruleScore": 26,
+      "eventId": "ev-68039be05e"
+    },
+    {
+      "id": "5979763d30c10073",
+      "title": "Ariana Grande and boyfriend Ricky Alvarez celebrate major relationship milestone with heartwarming family photos",
+      "originalTitle": null,
+      "summary": "The pop star was all smiles as she cuddled up to Alvarez and her family members for holiday snaps.",
+      "url": "https://pagesix.com/2026/12/09/celebrity-news/ariana-grande-and-boyfriend-ricky-alvarez-celebrate-major-relationship-milestone-with-heartwarming-family-photos/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-p-dgs1rv-151540728.jpg?w%3D1024",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-09T17:11:34.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-d311470dac"
+    },
+    {
+      "id": "fb7ff595e765c2e9",
+      "title": "Jennifer Lopez Says Her Child Told Her at 8 Years Old They Didn't Want to Marry",
+      "originalTitle": null,
+      "summary": "Jennifer Lopez says her child might get on the floor, but won't walk down the aisle ... revealing they told her years ago they'd never get hitched. J Lo told the story on an episode of Michelle Obama's podcast 'IMO' ...",
+      "url": "https://www.tmz.com/2026/12/09/jennifer-lopez-kid-says-they-would-never-get-married/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-09T18:00:58.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-e81c1fbf83"
+    }
+  ]
+}

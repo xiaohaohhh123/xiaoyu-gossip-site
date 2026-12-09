@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T07:46:27.114Z",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-09T18:12:40.748Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 258,
+    "totalCollected": 263,
     "afterFilter": 38,
-    "selected": 8,
-    "domesticSelected": 5,
-    "domesticRatio": 63,
+    "selected": 9,
+    "domesticSelected": 6,
+    "domesticRatio": 67,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1623
+        "ms": 1340
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 845
+        "ms": 720
       },
       {
         "id": "weibo",
@@ -37,17 +37,17 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 836
+        "ms": 568
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 10,
+        "count": 9,
         "error": null,
         "httpStatus": 200,
-        "ms": 668
+        "ms": 308
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 773
+        "ms": 433
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 965
+        "ms": 721
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 20,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 947
+        "ms": 678
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 942
+        "ms": 627
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1573
+        "ms": 649
       }
     ],
     "ai": {
@@ -109,26 +109,27 @@
   },
   "mustEat": [
     "6a29703d30a4d68f",
-    "caba36eb75c76e3a"
+    "0571b4b427e1ef22"
   ],
   "sections": {
     "life": [
-      "537b21b286bcd6c7"
+      "1bcd099495a2dc6b"
     ],
     "romance": [
-      "ca1e369e6e093714"
+      "3e9facbd6c433810"
     ],
     "oddity": [
-      "db36f3cda2b9cb08"
+      "db36f3cda2b9cb08",
+      "08f3dfd7cb2d80d9"
     ],
     "twist": [],
     "entertainment": [
-      "eb3eb5a73deaaf19"
+      "707a2642fc0462c6"
     ],
     "overseas": [
-      "caba36eb75c76e3a",
-      "9e1dd7d9d836f0c1",
-      "e317f6c830af8d4f"
+      "0571b4b427e1ef22",
+      "5979763d30c10073",
+      "fb7ff595e765c2e9"
     ]
   },
   "events": [],
@@ -143,7 +144,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "story",
-      "publishedAt": "2026-12-09T07:46:20.502Z",
+      "publishedAt": "2026-12-09T18:12:34.446Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -168,16 +169,16 @@
       "eventId": "ev-d376729c98"
     },
     {
-      "id": "caba36eb75c76e3a",
-      "title": "Teri Hatcher says she ‘can’t support’ conservative ‘Lois & Clark’ co-star Dean Cain over his ‘cruel’ politics",
+      "id": "0571b4b427e1ef22",
+      "title": "Timothee Chalamet reveals Kylie Jenner’s opinion on his ‘Dune: Part 3’ buzz cut",
       "originalTitle": null,
-      "summary": "The actress starred as Lois Lane opposite Cain’s Superman in the 1990s series.",
-      "url": "https://pagesix.com/2026/12/09/celebrity-news/teri-hatcher-says-she-cant-support-conservative-lois-clark-co-star-dean-cain-over-his-cruel-politics/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fteri-hatcher-attends-gala-performance-151323626_ef38b0.jpg?w%3D752",
+      "summary": "While the actor enjoyed the ease of shorter hair, it wasn't necessarily preferred for everyone in his life.",
+      "url": "https://pagesix.com/2026/12/09/style/timothee-chalamet-reveals-kylie-jenners-opinion-on-his-dune-part-3-buzz-cut/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fpart-three-timothee-chalamet-2026-151531922.jpg?w%3D1024",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-09T06:17:47.000Z",
+      "publishedAt": "2026-12-09T17:42:18.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -199,19 +200,19 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-ccf1083dd2"
+      "eventId": "ev-ec4e490504"
     },
     {
-      "id": "537b21b286bcd6c7",
-      "title": "“178厘米儿子不满14岁还得挂儿科”",
+      "id": "1bcd099495a2dc6b",
+      "title": "楼下养了约80只猫被楼上起诉",
       "originalTitle": null,
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E2%80%9C178%E5%8E%98%E7%B1%B3%E5%84%BF%E5%AD%90%E4%B8%8D%E6%BB%A114%E5%B2%81%E8%BF%98%E5%BE%97%E6%8C%82%E5%84%BF%E7%A7%91%E2%80%9D&sa=fyb_news",
+      "url": "https://m.baidu.com/s?word=%E6%A5%BC%E4%B8%8B%E5%85%BB%E4%BA%86%E7%BA%A680%E5%8F%AA%E7%8C%AB%E8%A2%AB%E6%A5%BC%E4%B8%8A%E8%B5%B7%E8%AF%89&sa=fyb_news",
       "image": "",
       "category": "family",
       "topicClass": "family",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-09T07:46:21.136Z",
+      "publishedAt": "2026-12-09T18:12:35.076Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "baidu",
@@ -233,19 +234,19 @@
       "translated": false,
       "score": 59,
       "ruleScore": 59,
-      "eventId": "ev-b58fc861a4"
+      "eventId": "ev-ff8aa2f1b5"
     },
     {
-      "id": "ca1e369e6e093714",
-      "title": "没想到精神出轨这件事会发生在我身上",
+      "id": "3e9facbd6c433810",
+      "title": "这个离婚协议，有多离谱？",
       "originalTitle": null,
       "summary": "",
-      "url": "https://bbs.hupu.com/644493125.html",
+      "url": "https://bbs.hupu.com/644508589.html",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-09T07:46:20.502Z",
+      "publishedAt": "2026-12-09T18:12:34.446Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -265,9 +266,9 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 46,
-      "ruleScore": 46,
-      "eventId": "ev-62918ef684"
+      "score": 65,
+      "ruleScore": 65,
+      "eventId": "ev-1b9c104817"
     },
     {
       "id": "db36f3cda2b9cb08",
@@ -279,7 +280,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "story",
-      "publishedAt": "2026-12-09T07:46:20.502Z",
+      "publishedAt": "2026-12-09T18:12:34.446Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -304,16 +305,50 @@
       "eventId": "ev-0022025822"
     },
     {
-      "id": "eb3eb5a73deaaf19",
-      "title": "九旬母亲起诉女儿要求撤销房屋赠与 法院：支持，受赠人未充分履行赡养义务",
+      "id": "08f3dfd7cb2d80d9",
+      "title": "中俄蒙罕见公开表态 日本心虚了",
       "originalTitle": null,
-      "summary": "年近九旬的张老太将房产赠与两个子女，盼得晚年照料，但房屋过户之后却因家庭矛盾，女儿长期疏于看望、照料老人。张老太起诉要求撤销对女儿的房屋赠与，四川天府新区法院审理后认定，受赠人未尽赡养义务，判决撤销房屋赠与。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745291.shtml",
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E4%BF%84%E8%92%99%E7%BD%95%E8%A7%81%E5%85%AC%E5%BC%80%E8%A1%A8%E6%80%81+%E6%97%A5%E6%9C%AC%E5%BF%83%E8%99%9A%E4%BA%86&sa=fyb_news",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-09T18:12:35.076Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-21abef492a"
+    },
+    {
+      "id": "707a2642fc0462c6",
+      "title": "中蒙边境牧场的“戍边古丽”",
+      "originalTitle": null,
+      "summary": "中新网乌鲁木齐12月9日电 (齐琳洁 赵赟赟 杨帆)在中蒙边境的新疆生产建设兵团第六师北塔山牧场，“戍边古丽”调解工作室(下称“调解室”)的巾帼们踏遍草原毡房，让矛盾就地化解、法条入脑入心。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745719.shtml",
       "image": "",
       "category": "entertainment",
       "topicClass": "entertainment",
       "contentLevel": "story",
-      "publishedAt": "2026-12-09T01:33:32.000Z",
+      "publishedAt": "2026-12-09T11:35:54.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "chinanews-society",
@@ -333,21 +368,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 27,
-      "ruleScore": 27,
-      "eventId": "ev-d2b2b2fe52"
+      "score": 26,
+      "ruleScore": 26,
+      "eventId": "ev-68039be05e"
     },
     {
-      "id": "9e1dd7d9d836f0c1",
-      "title": "Page Six editors share the books they’re gifting this holiday season",
+      "id": "5979763d30c10073",
+      "title": "Ariana Grande and boyfriend Ricky Alvarez celebrate major relationship milestone with heartwarming family photos",
       "originalTitle": null,
-      "summary": "It's the most wonderful time of year ... to gift your friends and family a great book.",
-      "url": "https://pagesix.com/lifestyle/best-book-gifts-per-editors/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2025%2F12%2F151443934.jpg?quality%3D90%26strip%3Dall",
+      "summary": "The pop star was all smiles as she cuddled up to Alvarez and her family members for holiday snaps.",
+      "url": "https://pagesix.com/2026/12/09/celebrity-news/ariana-grande-and-boyfriend-ricky-alvarez-celebrate-major-relationship-milestone-with-heartwarming-family-photos/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-p-dgs1rv-151540728.jpg?w%3D1024",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-09T03:42:32.000Z",
+      "publishedAt": "2026-12-09T17:11:34.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -369,19 +404,19 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-cdd9a4dac6"
+      "eventId": "ev-d311470dac"
     },
     {
-      "id": "e317f6c830af8d4f",
-      "title": "Viral Mountain Lion Video: Family Speaks Out on Terrifying Encounter",
+      "id": "fb7ff595e765c2e9",
+      "title": "Jennifer Lopez Says Her Child Told Her at 8 Years Old They Didn't Want to Marry",
       "originalTitle": null,
-      "summary": "The young girl who walked within feet of a mountain lion on her way to school was unfazed by the encounter ... and the 11-year-old tells TMZ she thought it was actually pretty cool.",
-      "url": "https://www.tmz.com/2026/12/08/calabasas-mountain-lion-girl-speaks-out/",
+      "summary": "Jennifer Lopez says her child might get on the floor, but won't walk down the aisle ... revealing they told her years ago they'd never get hitched. J Lo told the story on an episode of Michelle Obama's podcast 'IMO' ...",
+      "url": "https://www.tmz.com/2026/12/09/jennifer-lopez-kid-says-they-would-never-get-married/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-09T03:09:20.000Z",
+      "publishedAt": "2026-12-09T18:00:58.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -403,7 +438,7 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-87886b21c6"
+      "eventId": "ev-e81c1fbf83"
     }
   ]
 }
