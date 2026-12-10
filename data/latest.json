@@ -1,10 +1,10 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T03:29:09.374Z",
+  "generatedAt": "2026-12-10T11:22:43.985Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 268,
-    "afterFilter": 57,
+    "totalCollected": 266,
+    "afterFilter": 45,
     "selected": 8,
     "domesticSelected": 5,
     "domesticRatio": 63,
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1817
+        "ms": 3010
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 770
+        "ms": 681
       },
       {
         "id": "weibo",
@@ -37,7 +37,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 821
+        "ms": 587
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 549
+        "ms": 440
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 619
+        "ms": 456
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 899
+        "ms": 722
       },
       {
         "id": "hupu",
@@ -77,7 +77,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 922
+        "ms": 709
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 890
+        "ms": 705
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1332
+        "ms": 843
       }
     ],
     "ai": {
@@ -108,42 +108,41 @@
     "totalSources": 9
   },
   "mustEat": [
-    "b73fae4ec8a43e4b",
-    "6a29703d30a4d68f",
-    "2ab1e89f9cb38fdf",
-    "7b5979cc4f532d24"
+    "975cf06f814bc906",
+    "317788f2a3c8e4aa"
   ],
   "sections": {
-    "life": [],
-    "romance": [
-      "d2b46621710c3ab1"
+    "life": [
+      "0440d99ae2a97c8d"
     ],
+    "romance": [],
     "oddity": [
-      "6a29703d30a4d68f",
-      "2ab1e89f9cb38fdf",
-      "ad8507bb56c77615"
+      "94bccf712e5789c0",
+      "3feb49861004c14c"
     ],
-    "twist": [],
+    "twist": [
+      "683f87444f435e06"
+    ],
     "entertainment": [],
     "overseas": [
-      "7b5979cc4f532d24",
-      "5cd35cff73c131eb",
-      "0c5be96b3d72384a"
+      "317788f2a3c8e4aa",
+      "e6a103dd109f0c24",
+      "176d3f5f85fe1912"
     ]
   },
   "events": [],
   "items": [
     {
-      "id": "b73fae4ec8a43e4b",
-      "title": "中餐申遗成功 民调显示青年愈发重视“吃”的智慧",
+      "id": "975cf06f814bc906",
+      "title": "“两马”客运航线将双向停航",
       "originalTitle": null,
-      "summary": "近日，我国申报的“中餐——中国人关于食物烹饪及享用的知识和实践”经评审通过，正式列入人类非物质文化遗产代表作名录。申报文本覆盖我国34个省级行政单位，整合了食材选择、加工、组配、烹调与享用的相关知识和实践。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745944.shtml",
+      "summary": "中新网福州12月10日电 (郑江洛)据福州港客运站10日消息，因气象不佳，福州马尾至马祖“小三通”客运航线11日至12日将双向停航。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746245.shtml",
       "image": "",
-      "category": "family",
-      "topicClass": "family",
+      "category": "romance",
+      "topicClass": "romance",
       "contentLevel": "story",
-      "publishedAt": "2026-12-10T02:39:48.000Z",
+      "publishedAt": "2026-12-10T08:40:03.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "chinanews-society",
@@ -163,89 +162,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 79,
-      "ruleScore": 79,
-      "eventId": "ev-4b106b24d0"
+      "score": 60,
+      "ruleScore": 60,
+      "eventId": "ev-ae5504bb52"
     },
     {
-      "id": "6a29703d30a4d68f",
-      "title": "学生仔走路不看路，开车的社会人想教训一下学生仔，没想到踢到了铁板！",
-      "originalTitle": null,
-      "summary": "本想教训别人，没想到学生仔练过，社会人自己先挨了顿教训！ 这下社会人变成了社会性尴尬！",
-      "url": "https://bbs.hupu.com/644512898.html",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-10T03:29:01.701Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 76,
-      "ruleScore": 76,
-      "eventId": "ev-d376729c98"
-    },
-    {
-      "id": "2ab1e89f9cb38fdf",
-      "title": "同款服饰线上线下却两种价格 是经营策略还是价格欺诈？",
-      "originalTitle": null,
-      "summary": "在买衣服的时候，您可能有这样的体会：线下门店可以试穿体验、当场拿货，线上直播、电商平台往往会有更低的活动价。同一件衣服，在实体店和直播间购买，价格可能相差几十元甚至几百元。不只是衣服，很多商品门类都存在类似的现象。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745902.shtml",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "scene",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-10T00:24:19.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 76,
-      "ruleScore": 76,
-      "eventId": "ev-9f1e621f12"
-    },
-    {
-      "id": "7b5979cc4f532d24",
-      "title": "迈克尔·道格拉斯透露凯瑟琳·特纳对他揭露他们的恋情有何感受",
-      "originalTitle": "Michael Douglas reveals how Kathleen Turner felt about him exposing their affair",
-      "summary": "这位《华尔街》演员透露，尽管他与当时的妻子、电影制片人黛安德拉·卢克(Diandra Luker)结婚，但他仍常常在晚上潜入《浪漫石头》联合主演的酒店。",
-      "url": "https://pagesix.com/2026/12/09/celebrity-news/michael-douglas-reveals-how-kathleen-turner-felt-about-him-exposing-their-affair/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fmichael-douglas-kathleen-turner-attend-151597257.jpg?w%3D894",
+      "id": "317788f2a3c8e4aa",
+      "title": "罗伯特·帕丁森在詹姆斯·邦德选角宣布前 20 分钟得知",
+      "originalTitle": "Robert Pattinson learned of James Bond casting 20 minutes before he was announced",
+      "summary": "帕丁森表示，成为下一个邦德“超出了我的想象”。",
+      "url": "https://pagesix.com/2026/12/10/entertainment/robert-pattinson-learned-of-james-bond-casting-20-minutes-before-he-was-announced/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fimage-released-amazon-mgm-studios-148979129.jpg?w%3D768",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-10T03:11:04.000Z",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-10T08:33:37.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -267,29 +198,29 @@
       "translated": true,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-3e372dd2f3"
+      "eventId": "ev-be2f70326a"
     },
     {
-      "id": "d2b46621710c3ab1",
-      "title": "公婆默许儿子出轨与对方父母互称亲家",
+      "id": "0440d99ae2a97c8d",
+      "title": "夫妻高速吵架 丈夫独自开车离去",
       "originalTitle": null,
       "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%85%AC%E5%A9%86%E9%BB%98%E8%AE%B8%E5%84%BF%E5%AD%90%E5%87%BA%E8%BD%A8%E4%B8%8E%E5%AF%B9%E6%96%B9%E7%88%B6%E6%AF%8D%E4%BA%92%E7%A7%B0%E4%BA%B2%E5%AE%B6%23&t=31&band_rank=12&Refer=top",
+      "url": "https://m.baidu.com/s?word=%E5%A4%AB%E5%A6%BB%E9%AB%98%E9%80%9F%E5%90%B5%E6%9E%B6+%E4%B8%88%E5%A4%AB%E7%8B%AC%E8%87%AA%E5%BC%80%E8%BD%A6%E7%A6%BB%E5%8E%BB&sa=fyb_news",
       "image": "",
-      "category": "romance",
-      "topicClass": "romance",
+      "category": "family",
+      "topicClass": "family",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-10T03:29:01.596Z",
+      "publishedAt": "2026-12-10T11:22:37.587Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "weibo",
-      "sourceName": "微博热搜",
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "weibo"
+          "baidu"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -299,21 +230,55 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 46,
-      "ruleScore": 46,
-      "eventId": "ev-d10fb71851"
+      "score": 59,
+      "ruleScore": 59,
+      "eventId": "ev-283e8921e9"
     },
     {
-      "id": "ad8507bb56c77615",
-      "title": "女朋友的离谱三观",
+      "id": "94bccf712e5789c0",
+      "title": "立此存照：“高中生吃两碗米被认定重大违纪”必有反转……",
+      "originalTitle": null,
+      "summary": "老师闲得无聊管学生吃几碗饭？\n 还是三位老师一起上？？\n 还得手机录像视频取证上报？？？\n 预测这事必有反转，\n 和上次“重庆王先生新疆旅游睡车里被酒店收取过夜费一样”……\n \n \n (新闻里说的是一个学生多打了一碗饭被三个老师围攻，\n 官方通报是五个学生一次性取走了十份打包的成套饭菜，老师上前劝阻让吃完一份再拿一份，\n 你品，\n 你细品……)",
+      "url": "https://bbs.hupu.com/644529950.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-10T11:22:35.330Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": true,
+      "translated": false,
+      "score": 68,
+      "ruleScore": 68,
+      "eventId": "ev-5f74cf78e5"
+    },
+    {
+      "id": "3feb49861004c14c",
+      "title": "新冠竟然是历史前4的存在！",
       "originalTitle": null,
       "summary": "",
-      "url": "https://bbs.hupu.com/644509355.html",
+      "url": "https://bbs.hupu.com/644520535.html",
       "image": "",
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-10T03:29:01.701Z",
+      "publishedAt": "2026-12-10T11:22:35.330Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -335,19 +300,53 @@
       "translated": false,
       "score": 63,
       "ruleScore": 63,
-      "eventId": "ev-66247b0c0e"
+      "eventId": "ev-2c4476d70c"
     },
     {
-      "id": "5cd35cff73c131eb",
-      "title": "丹尼斯·理查兹在混乱的亚伦·菲珀斯离婚中寻找“有福利的朋友”",
-      "originalTitle": "Denise Richards looking for ‘friends with benefits’ amid messy Aaron Phypers divorce",
-      "summary": "理查兹此前曾与查理辛结婚，两人育有两个女儿。",
-      "url": "https://pagesix.com/2026/12/09/celebrity-news/denise-richards-looking-for-friends-with-benefits-amid-aaron-phypers-divorce/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fdenise-richards-attends-hulus-alls-151595538.jpg",
+      "id": "683f87444f435e06",
+      "title": "学生盛饭被批评事件学校诚恳致歉",
+      "originalTitle": null,
+      "summary": "河南滑县一名高二学生因饭量较大在包餐制食堂多盛一碗米饭并全部吃完，却被三名教师当众围堵、举手机拍摄并定性为 “重大违纪”致学生发抖流泪",
+      "url": "https://bbs.hupu.com/644533384.html",
+      "image": "",
+      "category": "twist",
+      "topicClass": "twist",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-10T11:22:35.330Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": true,
+      "translated": false,
+      "score": 58,
+      "ruleScore": 58,
+      "eventId": "ev-c3b8ce9e20"
+    },
+    {
+      "id": "e6a103dd109f0c24",
+      "title": "尼基希尔顿在龙虾沙拉丑闻中透露多动症诊断",
+      "originalTitle": "Nicky Hilton reveals ADHD diagnosis amid lobster salad scandal",
+      "summary": "这位 43 岁的亿万富翁女继承人说，她最近去看了医生进行重新评估。",
+      "url": "https://pagesix.com/2026/12/10/celebrity-news/nicky-hilton-reveals-adhd-diagnosis-amid-lobster-salad-scandal/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fnicky-hilton-vehemently-defends-criticizing-151417554_1d5891.jpg?w%3D1024",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-10T02:48:48.000Z",
+      "publishedAt": "2026-12-10T06:52:35.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -369,19 +368,19 @@
       "translated": true,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-5221efdfbe"
+      "eventId": "ev-80480ccae6"
     },
     {
-      "id": "0c5be96b3d72384a",
-      "title": "沙尼娜·谢克寻求与前男友马修·阿德苏扬共同监护 4 岁儿子",
-      "originalTitle": "Shanina Shaik Seeks Joint Custody of 4-Year-Old Son With Ex Matthew Adesuyan",
-      "summary": "模特 Shanina Shaik 正在寻求与前 Matthew Adesuyan 官员达成监护权安排……提交一份关于他们 4 岁儿子的亲子鉴定申请。",
-      "url": "https://www.tmz.com/2026/12/09/shanina-shaik-files-for-joint-custody-son/",
+      "id": "176d3f5f85fe1912",
+      "title": "摩根·沃伦将椅子从屋顶扔下后，监督缓刑即将结束",
+      "originalTitle": "Morgan Wallen's Supervised Probation Coming to an End After Throwing Chair Off Roof",
+      "summary": "摩根·沃伦的监督缓刑将于本周结束，距离他从纳什维尔一家酒吧屋顶扔椅子已有两年多了……TMZ 获悉。",
+      "url": "https://www.tmz.com/2026/12/10/morgan-wallens-supervised-probation-soon-over/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-10T01:30:35.000Z",
+      "publishedAt": "2026-12-10T09:00:14.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -403,7 +402,7 @@
       "translated": true,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-9ad0046745"
+      "eventId": "ev-a256ead993"
     }
   ]
 }
