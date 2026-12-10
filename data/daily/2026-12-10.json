@@ -1,13 +1,13 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-09T18:12:40.748Z",
+  "generatedAt": "2026-12-10T03:29:09.374Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 263,
-    "afterFilter": 38,
-    "selected": 9,
-    "domesticSelected": 6,
-    "domesticRatio": 67,
+    "totalCollected": 268,
+    "afterFilter": 57,
+    "selected": 8,
+    "domesticSelected": 5,
+    "domesticRatio": 63,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1340
+        "ms": 1817
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 720
+        "ms": 770
       },
       {
         "id": "weibo",
@@ -37,17 +37,17 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 568
+        "ms": 821
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 9,
+        "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 308
+        "ms": 549
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 433
+        "ms": 619
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 721
+        "ms": 899
       },
       {
         "id": "hupu",
@@ -77,7 +77,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 678
+        "ms": 922
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 627
+        "ms": 890
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 649
+        "ms": 1332
       }
     ],
     "ai": {
@@ -108,32 +108,65 @@
     "totalSources": 9
   },
   "mustEat": [
+    "b73fae4ec8a43e4b",
     "6a29703d30a4d68f",
-    "0571b4b427e1ef22"
+    "2ab1e89f9cb38fdf",
+    "7b5979cc4f532d24"
   ],
   "sections": {
-    "life": [
-      "1bcd099495a2dc6b"
-    ],
+    "life": [],
     "romance": [
-      "3e9facbd6c433810"
+      "d2b46621710c3ab1"
     ],
     "oddity": [
-      "db36f3cda2b9cb08",
-      "08f3dfd7cb2d80d9"
+      "6a29703d30a4d68f",
+      "2ab1e89f9cb38fdf",
+      "ad8507bb56c77615"
     ],
     "twist": [],
-    "entertainment": [
-      "707a2642fc0462c6"
-    ],
+    "entertainment": [],
     "overseas": [
-      "0571b4b427e1ef22",
-      "5979763d30c10073",
-      "fb7ff595e765c2e9"
+      "7b5979cc4f532d24",
+      "5cd35cff73c131eb",
+      "0c5be96b3d72384a"
     ]
   },
   "events": [],
   "items": [
+    {
+      "id": "b73fae4ec8a43e4b",
+      "title": "中餐申遗成功 民调显示青年愈发重视“吃”的智慧",
+      "originalTitle": null,
+      "summary": "近日，我国申报的“中餐——中国人关于食物烹饪及享用的知识和实践”经评审通过，正式列入人类非物质文化遗产代表作名录。申报文本覆盖我国34个省级行政单位，整合了食材选择、加工、组配、烹调与享用的相关知识和实践。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745944.shtml",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-10T02:39:48.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 79,
+      "ruleScore": 79,
+      "eventId": "ev-4b106b24d0"
+    },
     {
       "id": "6a29703d30a4d68f",
       "title": "学生仔走路不看路，开车的社会人想教训一下学生仔，没想到踢到了铁板！",
@@ -144,7 +177,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "story",
-      "publishedAt": "2026-12-09T18:12:34.446Z",
+      "publishedAt": "2026-12-10T03:29:01.701Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -169,186 +202,16 @@
       "eventId": "ev-d376729c98"
     },
     {
-      "id": "0571b4b427e1ef22",
-      "title": "Timothee Chalamet reveals Kylie Jenner’s opinion on his ‘Dune: Part 3’ buzz cut",
+      "id": "2ab1e89f9cb38fdf",
+      "title": "同款服饰线上线下却两种价格 是经营策略还是价格欺诈？",
       "originalTitle": null,
-      "summary": "While the actor enjoyed the ease of shorter hair, it wasn't necessarily preferred for everyone in his life.",
-      "url": "https://pagesix.com/2026/12/09/style/timothee-chalamet-reveals-kylie-jenners-opinion-on-his-dune-part-3-buzz-cut/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fpart-three-timothee-chalamet-2026-151531922.jpg?w%3D1024",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-09T17:42:18.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-ec4e490504"
-    },
-    {
-      "id": "1bcd099495a2dc6b",
-      "title": "楼下养了约80只猫被楼上起诉",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E6%A5%BC%E4%B8%8B%E5%85%BB%E4%BA%86%E7%BA%A680%E5%8F%AA%E7%8C%AB%E8%A2%AB%E6%A5%BC%E4%B8%8A%E8%B5%B7%E8%AF%89&sa=fyb_news",
-      "image": "",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-09T18:12:35.076Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "baidu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 59,
-      "ruleScore": 59,
-      "eventId": "ev-ff8aa2f1b5"
-    },
-    {
-      "id": "3e9facbd6c433810",
-      "title": "这个离婚协议，有多离谱？",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://bbs.hupu.com/644508589.html",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-09T18:12:34.446Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 65,
-      "ruleScore": 65,
-      "eventId": "ev-1b9c104817"
-    },
-    {
-      "id": "db36f3cda2b9cb08",
-      "title": "Jrs们，太憋屈了，娶了个小仙女回来，在马桶撒泡尿要我坐着尿（我是男的），抖音看多了，说尿液洒的到处都是，我每次尿完都用花洒冲过，还有就是你在房间里放个屁她又得叭叭叭叭个没完",
-      "originalTitle": null,
-      "summary": "自己放屁用被子捂着，晚上就寝不小心搞了点动静出来，又得叭叭叭老半天，而他自己呢，有时你睡着了，娃在床上蹦跶，她只要说到第二遍，娃不听的话，又得歇斯底里，大吼大叫，大半夜的，典型的双标。昨晚我爸在外面搞了点麻辣烫回来，里面有猪心肺，我挺喜欢吃，回来了又说嘴巴好臭，我也刷牙了，我也用漱口水了，另外有一次我在房间玩手机，她洗完澡洗完内裤要我去晾。我说你自己晾啊，你也没事，没看见我在玩手机吗，他就疯了，用力推房门，结果把玻璃推破了，把手划了。还有就是自从生完二胎后，性生活就几乎消失，二宝七个月了，最近2年性生活一个手都能数过来，每次找她亲热，她就说累，不知道是为啥。",
-      "url": "https://bbs.hupu.com/644477287.html",
+      "summary": "在买衣服的时候，您可能有这样的体会：线下门店可以试穿体验、当场拿货，线上直播、电商平台往往会有更低的活动价。同一件衣服，在实体店和直播间购买，价格可能相差几十元甚至几百元。不只是衣服，很多商品门类都存在类似的现象。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745902.shtml",
       "image": "",
       "category": "oddity",
-      "topicClass": "oddity",
+      "topicClass": "scene",
       "contentLevel": "story",
-      "publishedAt": "2026-12-09T18:12:34.446Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 71,
-      "ruleScore": 71,
-      "eventId": "ev-0022025822"
-    },
-    {
-      "id": "08f3dfd7cb2d80d9",
-      "title": "中俄蒙罕见公开表态 日本心虚了",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E4%BF%84%E8%92%99%E7%BD%95%E8%A7%81%E5%85%AC%E5%BC%80%E8%A1%A8%E6%80%81+%E6%97%A5%E6%9C%AC%E5%BF%83%E8%99%9A%E4%BA%86&sa=fyb_news",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-09T18:12:35.076Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "baidu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 61,
-      "ruleScore": 61,
-      "eventId": "ev-21abef492a"
-    },
-    {
-      "id": "707a2642fc0462c6",
-      "title": "中蒙边境牧场的“戍边古丽”",
-      "originalTitle": null,
-      "summary": "中新网乌鲁木齐12月9日电 (齐琳洁 赵赟赟 杨帆)在中蒙边境的新疆生产建设兵团第六师北塔山牧场，“戍边古丽”调解工作室(下称“调解室”)的巾帼们踏遍草原毡房，让矛盾就地化解、法条入脑入心。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745719.shtml",
-      "image": "",
-      "category": "entertainment",
-      "topicClass": "entertainment",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-09T11:35:54.000Z",
+      "publishedAt": "2026-12-10T00:24:19.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "chinanews-society",
@@ -368,21 +231,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 26,
-      "ruleScore": 26,
-      "eventId": "ev-68039be05e"
+      "score": 76,
+      "ruleScore": 76,
+      "eventId": "ev-9f1e621f12"
     },
     {
-      "id": "5979763d30c10073",
-      "title": "Ariana Grande and boyfriend Ricky Alvarez celebrate major relationship milestone with heartwarming family photos",
-      "originalTitle": null,
-      "summary": "The pop star was all smiles as she cuddled up to Alvarez and her family members for holiday snaps.",
-      "url": "https://pagesix.com/2026/12/09/celebrity-news/ariana-grande-and-boyfriend-ricky-alvarez-celebrate-major-relationship-milestone-with-heartwarming-family-photos/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-p-dgs1rv-151540728.jpg?w%3D1024",
+      "id": "7b5979cc4f532d24",
+      "title": "迈克尔·道格拉斯透露凯瑟琳·特纳对他揭露他们的恋情有何感受",
+      "originalTitle": "Michael Douglas reveals how Kathleen Turner felt about him exposing their affair",
+      "summary": "这位《华尔街》演员透露，尽管他与当时的妻子、电影制片人黛安德拉·卢克(Diandra Luker)结婚，但他仍常常在晚上潜入《浪漫石头》联合主演的酒店。",
+      "url": "https://pagesix.com/2026/12/09/celebrity-news/michael-douglas-reveals-how-kathleen-turner-felt-about-him-exposing-their-affair/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fmichael-douglas-kathleen-turner-attend-151597257.jpg?w%3D894",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-09T17:11:34.000Z",
+      "publishedAt": "2026-12-10T03:11:04.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -401,22 +264,124 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": false,
+      "translated": true,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-d311470dac"
+      "eventId": "ev-3e372dd2f3"
     },
     {
-      "id": "fb7ff595e765c2e9",
-      "title": "Jennifer Lopez Says Her Child Told Her at 8 Years Old They Didn't Want to Marry",
+      "id": "d2b46621710c3ab1",
+      "title": "公婆默许儿子出轨与对方父母互称亲家",
       "originalTitle": null,
-      "summary": "Jennifer Lopez says her child might get on the floor, but won't walk down the aisle ... revealing they told her years ago they'd never get hitched. J Lo told the story on an episode of Michelle Obama's podcast 'IMO' ...",
-      "url": "https://www.tmz.com/2026/12/09/jennifer-lopez-kid-says-they-would-never-get-married/",
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%85%AC%E5%A9%86%E9%BB%98%E8%AE%B8%E5%84%BF%E5%AD%90%E5%87%BA%E8%BD%A8%E4%B8%8E%E5%AF%B9%E6%96%B9%E7%88%B6%E6%AF%8D%E4%BA%92%E7%A7%B0%E4%BA%B2%E5%AE%B6%23&t=31&band_rank=12&Refer=top",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-10T03:29:01.596Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "weibo"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 46,
+      "ruleScore": 46,
+      "eventId": "ev-d10fb71851"
+    },
+    {
+      "id": "ad8507bb56c77615",
+      "title": "女朋友的离谱三观",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644509355.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-10T03:29:01.701Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-66247b0c0e"
+    },
+    {
+      "id": "5cd35cff73c131eb",
+      "title": "丹尼斯·理查兹在混乱的亚伦·菲珀斯离婚中寻找“有福利的朋友”",
+      "originalTitle": "Denise Richards looking for ‘friends with benefits’ amid messy Aaron Phypers divorce",
+      "summary": "理查兹此前曾与查理辛结婚，两人育有两个女儿。",
+      "url": "https://pagesix.com/2026/12/09/celebrity-news/denise-richards-looking-for-friends-with-benefits-amid-aaron-phypers-divorce/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fdenise-richards-attends-hulus-alls-151595538.jpg",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-10T02:48:48.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-5221efdfbe"
+    },
+    {
+      "id": "0c5be96b3d72384a",
+      "title": "沙尼娜·谢克寻求与前男友马修·阿德苏扬共同监护 4 岁儿子",
+      "originalTitle": "Shanina Shaik Seeks Joint Custody of 4-Year-Old Son With Ex Matthew Adesuyan",
+      "summary": "模特 Shanina Shaik 正在寻求与前 Matthew Adesuyan 官员达成监护权安排……提交一份关于他们 4 岁儿子的亲子鉴定申请。",
+      "url": "https://www.tmz.com/2026/12/09/shanina-shaik-files-for-joint-custody-son/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-09T18:00:58.000Z",
+      "publishedAt": "2026-12-10T01:30:35.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -435,10 +400,10 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": false,
+      "translated": true,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-e81c1fbf83"
+      "eventId": "ev-9ad0046745"
     }
   ]
 }
