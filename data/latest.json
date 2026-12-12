@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T11:22:43.985Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T06:01:52.815Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 266,
-    "afterFilter": 45,
+    "totalCollected": 254,
+    "afterFilter": 51,
     "selected": 8,
     "domesticSelected": 5,
     "domesticRatio": 63,
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 3010
+        "ms": 1588
       },
       {
         "id": "toutiao",
@@ -27,17 +27,17 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 681
+        "ms": 687
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 587
+        "ms": 603
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 440
+        "ms": 430
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 456
+        "ms": 531
       },
       {
         "id": "zhihu",
@@ -74,10 +74,10 @@
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 709
+        "ms": 716
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 705
+        "ms": 703
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 843
+        "ms": 1218
       }
     ],
     "ai": {
@@ -108,75 +108,75 @@
     "totalSources": 9
   },
   "mustEat": [
-    "975cf06f814bc906",
-    "317788f2a3c8e4aa"
+    "d68e712a07cbb450",
+    "bdad8d268f2f1415"
   ],
   "sections": {
-    "life": [
-      "0440d99ae2a97c8d"
+    "life": [],
+    "romance": [
+      "5874c6fcf34995b6"
     ],
-    "romance": [],
     "oddity": [
       "94bccf712e5789c0",
-      "3feb49861004c14c"
+      "d74ab5241e1f919f"
     ],
-    "twist": [
-      "683f87444f435e06"
+    "twist": [],
+    "entertainment": [
+      "0853f76a1d46274d"
     ],
-    "entertainment": [],
     "overseas": [
-      "317788f2a3c8e4aa",
-      "e6a103dd109f0c24",
-      "176d3f5f85fe1912"
+      "bdad8d268f2f1415",
+      "799f1afc812363d1",
+      "0301a204d88f8f14"
     ]
   },
   "events": [],
   "items": [
     {
-      "id": "975cf06f814bc906",
-      "title": "“两马”客运航线将双向停航",
+      "id": "d68e712a07cbb450",
+      "title": "放眼全球珠海航展确实牛批……",
       "originalTitle": null,
-      "summary": "中新网福州12月10日电 (郑江洛)据福州港客运站10日消息，因气象不佳，福州马尾至马祖“小三通”客运航线11日至12日将双向停航。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746245.shtml",
+      "summary": "万万没想到，珠海航展已经成为孤独求败了。\n \n 放眼全球其他航展，大家拼的都是谁家飞机卖得多、订单签得厚。唯独珠海航展不走寻常路——它直接把一套从太空到水下、覆盖全维度的作战体系给你摆到了台面上。\n \n 全球其他顶级航展是什么路数。比如百年历史的巴黎航展，本质上就是航空业的“超级展销会”，2025年那届订单总额直接冲到了上千亿美元，全场最热闹的永远是波音、空客你追我赶比谁的民航客机签得多。\n \n 英国范堡罗航展也差不多，核心主题就是交易，各家厂商带着明星机型站台，目标很明确：卖飞机、签合同、拿订单。哪怕是莫斯科航展，更多也是俄罗斯拿出几款主力战机撑场面，主打单品卖点。\n \n 但珠海航展早就跳出了“卖单品”的玩法。",
+      "url": "https://bbs.hupu.com/644550755.html",
       "image": "",
-      "category": "romance",
-      "topicClass": "romance",
+      "category": "oddity",
+      "topicClass": "oddity",
       "contentLevel": "story",
-      "publishedAt": "2026-12-10T08:40:03.000Z",
-      "timeBasis": "source",
+      "publishedAt": "2026-12-12T06:01:45.742Z",
+      "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
       "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
         ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
       },
       "reversal": false,
       "translated": false,
-      "score": 60,
-      "ruleScore": 60,
-      "eventId": "ev-ae5504bb52"
+      "score": 91,
+      "ruleScore": 91,
+      "eventId": "ev-364c5ce9c9"
     },
     {
-      "id": "317788f2a3c8e4aa",
-      "title": "罗伯特·帕丁森在詹姆斯·邦德选角宣布前 20 分钟得知",
-      "originalTitle": "Robert Pattinson learned of James Bond casting 20 minutes before he was announced",
-      "summary": "帕丁森表示，成为下一个邦德“超出了我的想象”。",
-      "url": "https://pagesix.com/2026/12/10/entertainment/robert-pattinson-learned-of-james-bond-casting-20-minutes-before-he-was-announced/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fimage-released-amazon-mgm-studios-148979129.jpg?w%3D768",
+      "id": "bdad8d268f2f1415",
+      "title": "Serena Williams and Alexis Ohanian sued by daughter’s swim teacher over alleged violent dog attack",
+      "originalTitle": null,
+      "summary": "Williams and Ohanian share two daughters and reside in Florida.",
+      "url": "https://pagesix.com/2026/12/11/celebrity-news/serena-williams-and-alexis-ohanian-sued-by-daughters-swim-teacher-over-alleged-dog-attack/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fjoint-owners-wtgl-los-angeles-151861100.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-10T08:33:37.000Z",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-12T03:09:13.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -195,32 +195,32 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": true,
+      "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-be2f70326a"
+      "eventId": "ev-94b5da5eb0"
     },
     {
-      "id": "0440d99ae2a97c8d",
-      "title": "夫妻高速吵架 丈夫独自开车离去",
+      "id": "5874c6fcf34995b6",
+      "title": "四级 催婚",
       "originalTitle": null,
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%A4%AB%E5%A6%BB%E9%AB%98%E9%80%9F%E5%90%B5%E6%9E%B6+%E4%B8%88%E5%A4%AB%E7%8B%AC%E8%87%AA%E5%BC%80%E8%BD%A6%E7%A6%BB%E5%8E%BB&sa=fyb_news",
+      "url": "https://s.weibo.com/weibo?q=%E5%9B%9B%E7%BA%A7%20%E5%82%AC%E5%A9%9A&t=31&band_rank=2&Refer=top",
       "image": "",
-      "category": "family",
-      "topicClass": "family",
+      "category": "romance",
+      "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-10T11:22:37.587Z",
+      "publishedAt": "2026-12-12T06:01:45.626Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "baidu"
+          "weibo"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -230,9 +230,9 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 59,
-      "ruleScore": 59,
-      "eventId": "ev-283e8921e9"
+      "score": 65,
+      "ruleScore": 65,
+      "eventId": "ev-c73d8b23df"
     },
     {
       "id": "94bccf712e5789c0",
@@ -244,7 +244,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "story",
-      "publishedAt": "2026-12-10T11:22:35.330Z",
+      "publishedAt": "2026-12-12T06:01:45.742Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -269,16 +269,50 @@
       "eventId": "ev-5f74cf78e5"
     },
     {
-      "id": "3feb49861004c14c",
-      "title": "新冠竟然是历史前4的存在！",
+      "id": "d74ab5241e1f919f",
+      "title": "GPT-6.3 Astra 深夜掀桌",
       "originalTitle": null,
       "summary": "",
-      "url": "https://bbs.hupu.com/644520535.html",
+      "url": "https://m.baidu.com/s?word=GPT-6.3+Astra+%E6%B7%B1%E5%A4%9C%E6%8E%80%E6%A1%8C&sa=fyb_news",
       "image": "",
       "category": "oddity",
-      "topicClass": "oddity",
+      "topicClass": "scene",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-10T11:22:35.330Z",
+      "publishedAt": "2026-12-12T06:01:46.589Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 57,
+      "ruleScore": 57,
+      "eventId": "ev-d63808eed7"
+    },
+    {
+      "id": "0853f76a1d46274d",
+      "title": "谷爱凌天塌了，未来几天预计她本人各种代言要撤",
+      "originalTitle": null,
+      "summary": "因为不当言论，导火索是近期关注比较多的发生在美国一位“梁先生”的事情，谷爱凌评了一句“Wow”。",
+      "url": "https://bbs.hupu.com/644564132.html",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-12T06:01:45.742Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -298,55 +332,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 63,
-      "ruleScore": 63,
-      "eventId": "ev-2c4476d70c"
+      "score": 24,
+      "ruleScore": 24,
+      "eventId": "ev-3a97990137"
     },
     {
-      "id": "683f87444f435e06",
-      "title": "学生盛饭被批评事件学校诚恳致歉",
+      "id": "799f1afc812363d1",
+      "title": "Britney Spears’ inner circle makes fresh bombshell cheating claims after Justin Timberlake’s docuseries: report",
       "originalTitle": null,
-      "summary": "河南滑县一名高二学生因饭量较大在包餐制食堂多盛一碗米饭并全部吃完，却被三名教师当众围堵、举手机拍摄并定性为 “重大违纪”致学生发抖流泪",
-      "url": "https://bbs.hupu.com/644533384.html",
-      "image": "",
-      "category": "twist",
-      "topicClass": "twist",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-10T11:22:35.330Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": true,
-      "translated": false,
-      "score": 58,
-      "ruleScore": 58,
-      "eventId": "ev-c3b8ce9e20"
-    },
-    {
-      "id": "e6a103dd109f0c24",
-      "title": "尼基希尔顿在龙虾沙拉丑闻中透露多动症诊断",
-      "originalTitle": "Nicky Hilton reveals ADHD diagnosis amid lobster salad scandal",
-      "summary": "这位 43 岁的亿万富翁女继承人说，她最近去看了医生进行重新评估。",
-      "url": "https://pagesix.com/2026/12/10/celebrity-news/nicky-hilton-reveals-adhd-diagnosis-amid-lobster-salad-scandal/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fnicky-hilton-vehemently-defends-criticizing-151417554_1d5891.jpg?w%3D1024",
+      "summary": "Timberlake's new documentary was released on Friday.",
+      "url": "https://pagesix.com/2026/12/11/celebrity-news/britney-spears-inner-circle-makes-fresh-cheating-claims-after-justin-timberlakes-doc-report/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fphoto-j-vespa-wireimage-44th-149822774_2a3f5b.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-10T06:52:35.000Z",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-12T03:08:46.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -365,22 +365,22 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": true,
+      "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-80480ccae6"
+      "eventId": "ev-3f5f98fe66"
     },
     {
-      "id": "176d3f5f85fe1912",
-      "title": "摩根·沃伦将椅子从屋顶扔下后，监督缓刑即将结束",
-      "originalTitle": "Morgan Wallen's Supervised Probation Coming to an End After Throwing Chair Off Roof",
-      "summary": "摩根·沃伦的监督缓刑将于本周结束，距离他从纳什维尔一家酒吧屋顶扔椅子已有两年多了……TMZ 获悉。",
-      "url": "https://www.tmz.com/2026/12/10/morgan-wallens-supervised-probation-soon-over/",
+      "id": "0301a204d88f8f14",
+      "title": "Michael B. Jordan Goes Shirtless, Shows Off Ripped Physique on 'Miami Vice '85' Set",
+      "originalTitle": null,
+      "summary": "Michael B. Jordan is giving the Miami Heat a run for their money ... stripping off his shirt and showing off his ridiculously ripped physique on the basketball court!!!",
+      "url": "https://www.tmz.com/2026/12/11/michael-b-jordan-shirtless-basketball/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-10T09:00:14.000Z",
+      "publishedAt": "2026-12-12T01:58:31.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -399,10 +399,10 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": true,
+      "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-a256ead993"
+      "eventId": "ev-6759bd46f2"
     }
   ]
 }
