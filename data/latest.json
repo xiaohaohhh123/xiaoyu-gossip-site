@@ -1,9 +1,9 @@
 {
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T04:48:46.793Z",
+  "generatedAt": "2026-12-13T10:05:59.304Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 268,
+    "totalCollected": 256,
     "afterFilter": 42,
     "selected": 10,
     "domesticSelected": 7,
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1552
+        "ms": 3103
       },
       {
         "id": "toutiao",
@@ -27,17 +27,17 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 829
+        "ms": 1129
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 29,
+        "count": 28,
         "error": null,
         "httpStatus": 200,
-        "ms": 765
+        "ms": 1035
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 606
+        "ms": 818
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 695
+        "ms": 887
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 970
+        "ms": 1135
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 930
+        "ms": 1153
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 930
+        "ms": 1149
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1481
+        "ms": 1872
       }
     ],
     "ai": {
@@ -109,15 +109,17 @@
   },
   "mustEat": [
     "4b23ffb2644f30d2",
-    "e253539a5dff8513"
+    "238ac80c4822aa2d",
+    "6048951b85778c89"
   ],
   "sections": {
     "life": [],
     "romance": [
-      "ff00406da49a43fb"
+      "238ac80c4822aa2d",
+      "7ef50d14d8bd5cfe"
     ],
     "oddity": [
-      "b0ff3f7394be18ec"
+      "82a618dcd96b40c6"
     ],
     "twist": [],
     "entertainment": [
@@ -126,52 +128,12 @@
       "0853f76a1d46274d"
     ],
     "overseas": [
-      "e253539a5dff8513",
-      "04b1ca117b581fa6",
-      "2cc7a465fece4095"
+      "6048951b85778c89",
+      "bfd2552b918f9535",
+      "7bf1ce3c3aeb5743"
     ]
   },
-  "events": [
-    {
-      "id": "ev-0b5349429e",
-      "title": "霍启山娜然婚礼照公布",
-      "sources": [
-        "toutiao",
-        "baidu"
-      ],
-      "fact": {
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
-        "mediaCount": 0,
-        "platformCount": 2
-      },
-      "timeline": [
-        {
-          "at": "2026-12-13T04:48:39.587Z",
-          "title": "霍启山娜然婚礼照公布",
-          "source": "今日头条·热榜",
-          "url": "https://www.toutiao.com/trending/7718013376035848228/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718013376035848228%22%2C%22hot_board_impr_id%22%3A%2220261213124839059522538AE23977A797%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%A4%BC%E7%85%A7%E5%85%AC%E5%B8%83%22%7D&rank=&style_id=40132&topic_id=7718013376035848228",
-          "kind": "platform"
-        },
-        {
-          "at": "2026-12-13T04:48:40.287Z",
-          "title": "霍启山娜然婚礼 简陋",
-          "source": "百度热搜",
-          "url": "https://m.baidu.com/s?word=%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%A4%BC+%E7%AE%80%E9%99%8B&sa=fyb_news",
-          "kind": "platform"
-        },
-        {
-          "at": "2026-12-13T04:48:39.524Z",
-          "title": "李泽楷带外籍女友出席霍启山娜然婚礼",
-          "source": "微博热搜",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E6%B3%BD%E6%A5%B7%E5%B8%A6%E5%A4%96%E7%B1%8D%E5%A5%B3%E5%8F%8B%E5%87%BA%E5%B8%AD%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%A4%BC%23&t=31&band_rank=16&Refer=top",
-          "kind": "platform"
-        }
-      ],
-      "itemId": "c077f918497357e9"
-    }
-  ],
+  "events": [],
   "items": [
     {
       "id": "4b23ffb2644f30d2",
@@ -203,33 +165,67 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 83,
-      "ruleScore": 83,
+      "score": 81,
+      "ruleScore": 81,
       "eventId": "ev-47b8b2adc9"
     },
     {
-      "id": "e253539a5dff8513",
-      "title": "T.I. Reveals He Doesn't Believe in Christmas",
+      "id": "238ac80c4822aa2d",
+      "title": "山海无界，爱意相通：中外新人广州南沙共赴水乡婚礼",
       "originalTitle": null,
-      "summary": "T.I. may give The Grinch a run for his money because he just doesn't believe in Christmas! Speaking with Towanda on \"The TMZ Podcast,\" the rapper claims Christmas isn't even the actual birthday of Jesus and that it's act…",
-      "url": "https://www.tmz.com/2026/12/12/ti-doesnt-believe-christmas/",
+      "summary": "中新网广州12月13日电 (记者 王坚)多对新人12日齐聚广州南沙濠涌之畔，跨越山海、不分国界，沉浸式体验原汁原味的岭南非物质文化遗产(下称“非遗”)水乡婚俗。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747758.shtml",
       "image": "",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
+      "category": "romance",
+      "topicClass": "romance",
       "contentLevel": "story",
-      "publishedAt": "2026-12-12T21:56:29.000Z",
+      "publishedAt": "2026-12-13T05:04:41.000Z",
       "timeBasis": "source",
       "heat": 0,
-      "sourceId": "tmz",
-      "sourceName": "TMZ",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://www.tmz.com/",
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
       "fact": {
         "platformCount": 0,
         "platformSources": [],
         "mediaCount": 1,
         "mediaDomains": [
-          "tmz.com"
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 80,
+      "ruleScore": 80,
+      "eventId": "ev-08a02e13a5"
+    },
+    {
+      "id": "6048951b85778c89",
+      "title": "‘White Lotus’ star Alexandra Daddario rejects grueling Hollywood workouts at 40 for routines that ‘feel good’",
+      "originalTitle": null,
+      "summary": "\"I hate running. I would never do a marathon,\" she said.",
+      "url": "https://pagesix.com/2026/12/13/celebrity-news/white-lotus-star-alexandra-daddario-rejects-grueling-hollywood-workouts-at-40-for-routines-that-feel-good/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Falexandra-daddario-attends-28th-annual-152004658.jpg?w%3D683",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-13T08:42:46.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
         ],
         "key": "tabloid",
         "label": "单源爆料",
@@ -237,21 +233,55 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 3,
-      "ruleScore": 3,
-      "eventId": "ev-f32ef7183e"
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-2a608aebb6"
     },
     {
-      "id": "ff00406da49a43fb",
-      "title": "霍启山娜然婚礼 简陋",
+      "id": "7ef50d14d8bd5cfe",
+      "title": "曝娜然婚后每个月可以领五万零花钱",
       "originalTitle": null,
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%A4%BC+%E7%AE%80%E9%99%8B&sa=fyb_news",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%A8%9C%E7%84%B6%E5%A9%9A%E5%90%8E%E6%AF%8F%E4%B8%AA%E6%9C%88%E5%8F%AF%E4%BB%A5%E9%A2%86%E4%BA%94%E4%B8%87%E9%9B%B6%E8%8A%B1%E9%92%B1%23&t=31&band_rank=16&Refer=top",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-13T04:48:40.287Z",
+      "publishedAt": "2026-12-13T10:05:51.196Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "weibo"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 65,
+      "ruleScore": 65,
+      "eventId": "ev-fd0484f79b"
+    },
+    {
+      "id": "82a618dcd96b40c6",
+      "title": "罕见暴雪预警！多条铁路停运景区闭园",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E7%BD%95%E8%A7%81%E6%9A%B4%E9%9B%AA%E9%A2%84%E8%AD%A6%EF%BC%81%E5%A4%9A%E6%9D%A1%E9%93%81%E8%B7%AF%E5%81%9C%E8%BF%90%E6%99%AF%E5%8C%BA%E9%97%AD%E5%9B%AD&sa=fyb_news",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-13T10:05:53.226Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "baidu",
@@ -259,9 +289,8 @@
       "sourceGroup": "cn",
       "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
       "fact": {
-        "platformCount": 2,
+        "platformCount": 1,
         "platformSources": [
-          "toutiao",
           "baidu"
         ],
         "mediaCount": 0,
@@ -272,43 +301,9 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 66,
-      "ruleScore": 66,
-      "eventId": "ev-0b5349429e"
-    },
-    {
-      "id": "b0ff3f7394be18ec",
-      "title": "备孕去医院检查jing子质量，结果太尴尬了…",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://bbs.hupu.com/644561697.html",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "scene",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-13T04:48:39.692Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 59,
-      "ruleScore": 59,
-      "eventId": "ev-8971def08a"
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-9f6a8f9e3c"
     },
     {
       "id": "1aed6dfc9718c0ed",
@@ -340,8 +335,8 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 32,
-      "ruleScore": 32,
+      "score": 30,
+      "ruleScore": 30,
       "eventId": "ev-b3446fa5c0"
     },
     {
@@ -374,8 +369,8 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 26,
-      "ruleScore": 26,
+      "score": 25,
+      "ruleScore": 25,
       "eventId": "ev-b5117904ee"
     },
     {
@@ -388,7 +383,7 @@
       "category": "entertainment",
       "topicClass": "entertainment",
       "contentLevel": "story",
-      "publishedAt": "2026-12-13T04:48:39.692Z",
+      "publishedAt": "2026-12-13T10:05:51.320Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -413,16 +408,16 @@
       "eventId": "ev-3a97990137"
     },
     {
-      "id": "04b1ca117b581fa6",
-      "title": "Nicky Hilton feels ‘terrible’ amid lobster salad scandal: Source",
+      "id": "bfd2552b918f9535",
+      "title": "Dick Van Dyke beams in heartwarming snap shared by wife Arlene Silver on his 101st birthday",
       "originalTitle": null,
-      "summary": "She’s not an entitled, Marie Antoinette type,\" they tell us, referencing the French Queen who was known for her excess.",
-      "url": "https://pagesix.com/2026/12/12/celebrity-news/nicky-hilton-feels-terrible-amid-lobster-salad-scandal/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fnicky-hilton-vehemently-defends-criticizing-151417533_f32442.jpg",
+      "summary": "Silver, 55, marked the huge milestone by posting a loved-up throwback photo of the couple.",
+      "url": "https://pagesix.com/2026/12/13/celebrity-news/dick-van-dyke-celebrates-101st-birthday-wife-arlene-silver-leads-tributes/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fdick-van-dyke-beams-heartwarming-152001161.jpg?w%3D708",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-13T04:08:36.000Z",
+      "publishedAt": "2026-12-13T08:28:59.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -444,31 +439,31 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-ec6277951c"
+      "eventId": "ev-b1536239bf"
     },
     {
-      "id": "2cc7a465fece4095",
-      "title": "Jason Bateman called out for allegedly bullying fellow child star: He’d ‘throw garbage at me’",
+      "id": "7bf1ce3c3aeb5743",
+      "title": "Stars and Scars -- You Be the Judge",
       "originalTitle": null,
-      "summary": "The \"Little House on the Prairie\" alum called Bateman a bully and \"jerk.\"",
-      "url": "https://pagesix.com/2026/12/12/entertainment/jason-bateman-called-out-for-allegedly-bullying-fellow-child-star/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fd-throw-garbage-me-dec-151972245.jpg?w%3D576",
+      "summary": "Justin Timberlake's documentary pisses off Britney Spears and Janet Jackson fans, Nicky Hilton gets rocked in a lobster beef with her ex-nanny ...",
+      "url": "https://www.tmz.com/2026/12/12/polls-you-be-the-judge/",
+      "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-13T02:09:05.000Z",
+      "publishedAt": "2026-12-12T08:25:52.000Z",
       "timeBasis": "source",
       "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
       "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
+      "sourceHomepage": "https://www.tmz.com/",
       "fact": {
         "platformCount": 0,
         "platformSources": [],
         "mediaCount": 1,
         "mediaDomains": [
-          "pagesix.com"
+          "tmz.com"
         ],
         "key": "tabloid",
         "label": "单源爆料",
@@ -478,42 +473,7 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-d49f0115ac"
-    },
-    {
-      "id": "c077f918497357e9",
-      "title": "霍启山娜然婚礼照公布",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7718013376035848228/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718013376035848228%22%2C%22hot_board_impr_id%22%3A%2220261213124839059522538AE23977A797%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%A4%BC%E7%85%A7%E5%85%AC%E5%B8%83%22%7D&rank=&style_id=40132&topic_id=7718013376035848228",
-      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/96c3e186d3f24836a1bf5d5fe570ef12~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1799712000&x-signature=zynhVxzE7xxwqLtD98HvxjGl69g%3D",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-13T04:48:39.587Z",
-      "timeBasis": "fetch",
-      "heat": 4143000,
-      "sourceId": "toutiao",
-      "sourceName": "今日头条·热榜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.toutiao.com/",
-      "fact": {
-        "platformCount": 2,
-        "platformSources": [
-          "toutiao",
-          "baidu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 66,
-      "ruleScore": 66,
-      "eventId": "ev-0b5349429e"
+      "eventId": "ev-241fbd4066"
     }
   ]
 }
