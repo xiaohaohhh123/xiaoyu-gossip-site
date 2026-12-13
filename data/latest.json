@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T06:01:52.815Z",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T04:48:46.793Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 254,
-    "afterFilter": 51,
-    "selected": 8,
-    "domesticSelected": 5,
-    "domesticRatio": 63,
+    "totalCollected": 268,
+    "afterFilter": 42,
+    "selected": 10,
+    "domesticSelected": 7,
+    "domesticRatio": 70,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1588
+        "ms": 1552
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 687
+        "ms": 829
       },
       {
         "id": "weibo",
@@ -37,7 +37,7 @@
         "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 603
+        "ms": 765
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 430
+        "ms": 606
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 531
+        "ms": 695
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 722
+        "ms": 970
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 20,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 716
+        "ms": 930
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 703
+        "ms": 930
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1218
+        "ms": 1481
       }
     ],
     "ai": {
@@ -108,87 +108,128 @@
     "totalSources": 9
   },
   "mustEat": [
-    "d68e712a07cbb450",
-    "bdad8d268f2f1415"
+    "4b23ffb2644f30d2",
+    "e253539a5dff8513"
   ],
   "sections": {
     "life": [],
     "romance": [
-      "5874c6fcf34995b6"
+      "ff00406da49a43fb"
     ],
     "oddity": [
-      "94bccf712e5789c0",
-      "d74ab5241e1f919f"
+      "b0ff3f7394be18ec"
     ],
     "twist": [],
     "entertainment": [
+      "1aed6dfc9718c0ed",
+      "ac24e9b44e4ea350",
       "0853f76a1d46274d"
     ],
     "overseas": [
-      "bdad8d268f2f1415",
-      "799f1afc812363d1",
-      "0301a204d88f8f14"
+      "e253539a5dff8513",
+      "04b1ca117b581fa6",
+      "2cc7a465fece4095"
     ]
   },
-  "events": [],
+  "events": [
+    {
+      "id": "ev-0b5349429e",
+      "title": "霍启山娜然婚礼照公布",
+      "sources": [
+        "toutiao",
+        "baidu"
+      ],
+      "fact": {
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
+        "mediaCount": 0,
+        "platformCount": 2
+      },
+      "timeline": [
+        {
+          "at": "2026-12-13T04:48:39.587Z",
+          "title": "霍启山娜然婚礼照公布",
+          "source": "今日头条·热榜",
+          "url": "https://www.toutiao.com/trending/7718013376035848228/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718013376035848228%22%2C%22hot_board_impr_id%22%3A%2220261213124839059522538AE23977A797%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%A4%BC%E7%85%A7%E5%85%AC%E5%B8%83%22%7D&rank=&style_id=40132&topic_id=7718013376035848228",
+          "kind": "platform"
+        },
+        {
+          "at": "2026-12-13T04:48:40.287Z",
+          "title": "霍启山娜然婚礼 简陋",
+          "source": "百度热搜",
+          "url": "https://m.baidu.com/s?word=%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%A4%BC+%E7%AE%80%E9%99%8B&sa=fyb_news",
+          "kind": "platform"
+        },
+        {
+          "at": "2026-12-13T04:48:39.524Z",
+          "title": "李泽楷带外籍女友出席霍启山娜然婚礼",
+          "source": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E6%B3%BD%E6%A5%B7%E5%B8%A6%E5%A4%96%E7%B1%8D%E5%A5%B3%E5%8F%8B%E5%87%BA%E5%B8%AD%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%A4%BC%23&t=31&band_rank=16&Refer=top",
+          "kind": "platform"
+        }
+      ],
+      "itemId": "c077f918497357e9"
+    }
+  ],
   "items": [
     {
-      "id": "d68e712a07cbb450",
-      "title": "放眼全球珠海航展确实牛批……",
+      "id": "4b23ffb2644f30d2",
+      "title": "中东部雨雪冰冻天气持续影响 12月中旬大部气温将处于偏低状态",
       "originalTitle": null,
-      "summary": "万万没想到，珠海航展已经成为孤独求败了。\n \n 放眼全球其他航展，大家拼的都是谁家飞机卖得多、订单签得厚。唯独珠海航展不走寻常路——它直接把一套从太空到水下、覆盖全维度的作战体系给你摆到了台面上。\n \n 全球其他顶级航展是什么路数。比如百年历史的巴黎航展，本质上就是航空业的“超级展销会”，2025年那届订单总额直接冲到了上千亿美元，全场最热闹的永远是波音、空客你追我赶比谁的民航客机签得多。\n \n 英国范堡罗航展也差不多，核心主题就是交易，各家厂商带着明星机型站台，目标很明确：卖飞机、签合同、拿订单。哪怕是莫斯科航展，更多也是俄罗斯拿出几款主力战机撑场面，主打单品卖点。\n \n 但珠海航展早就跳出了“卖单品”的玩法。",
-      "url": "https://bbs.hupu.com/644550755.html",
+      "summary": "中国天气网讯 未来三天(12月13日至15日)，中东部仍有大范围雨雪冰冻天气，雪线将继续南压，可至湖南中部至贵州东部，局地降雪量同期罕见，具有一定极端性，公众需关注预警预报，外出注意交通安全。同时，大部地区气温持续走低，南北方气温将大面积创新低，河南、湖北、陕西气温将接近或跌破历史极值，需加强保暖措施。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747677.shtml",
       "image": "",
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "story",
-      "publishedAt": "2026-12-12T06:01:45.742Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 91,
-      "ruleScore": 91,
-      "eventId": "ev-364c5ce9c9"
-    },
-    {
-      "id": "bdad8d268f2f1415",
-      "title": "Serena Williams and Alexis Ohanian sued by daughter’s swim teacher over alleged violent dog attack",
-      "originalTitle": null,
-      "summary": "Williams and Ohanian share two daughters and reside in Florida.",
-      "url": "https://pagesix.com/2026/12/11/celebrity-news/serena-williams-and-alexis-ohanian-sued-by-daughters-swim-teacher-over-alleged-dog-attack/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fjoint-owners-wtgl-los-angeles-151861100.jpg",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-12T03:09:13.000Z",
+      "publishedAt": "2026-12-13T01:31:32.000Z",
       "timeBasis": "source",
       "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
       "fact": {
         "platformCount": 0,
         "platformSources": [],
         "mediaCount": 1,
         "mediaDomains": [
-          "pagesix.com"
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 83,
+      "ruleScore": 83,
+      "eventId": "ev-47b8b2adc9"
+    },
+    {
+      "id": "e253539a5dff8513",
+      "title": "T.I. Reveals He Doesn't Believe in Christmas",
+      "originalTitle": null,
+      "summary": "T.I. may give The Grinch a run for his money because he just doesn't believe in Christmas! Speaking with Towanda on \"The TMZ Podcast,\" the rapper claims Christmas isn't even the actual birthday of Jesus and that it's act…",
+      "url": "https://www.tmz.com/2026/12/12/ti-doesnt-believe-christmas/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-12T21:56:29.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
         ],
         "key": "tabloid",
         "label": "单源爆料",
@@ -196,89 +237,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-94b5da5eb0"
+      "score": 3,
+      "ruleScore": 3,
+      "eventId": "ev-f32ef7183e"
     },
     {
-      "id": "5874c6fcf34995b6",
-      "title": "四级 催婚",
+      "id": "ff00406da49a43fb",
+      "title": "霍启山娜然婚礼 简陋",
       "originalTitle": null,
       "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%E5%9B%9B%E7%BA%A7%20%E5%82%AC%E5%A9%9A&t=31&band_rank=2&Refer=top",
+      "url": "https://m.baidu.com/s?word=%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%A4%BC+%E7%AE%80%E9%99%8B&sa=fyb_news",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-12T06:01:45.626Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "weibo",
-      "sourceName": "微博热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://s.weibo.com/top/summary",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "weibo"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 65,
-      "ruleScore": 65,
-      "eventId": "ev-c73d8b23df"
-    },
-    {
-      "id": "94bccf712e5789c0",
-      "title": "立此存照：“高中生吃两碗米被认定重大违纪”必有反转……",
-      "originalTitle": null,
-      "summary": "老师闲得无聊管学生吃几碗饭？\n 还是三位老师一起上？？\n 还得手机录像视频取证上报？？？\n 预测这事必有反转，\n 和上次“重庆王先生新疆旅游睡车里被酒店收取过夜费一样”……\n \n \n (新闻里说的是一个学生多打了一碗饭被三个老师围攻，\n 官方通报是五个学生一次性取走了十份打包的成套饭菜，老师上前劝阻让吃完一份再拿一份，\n 你品，\n 你细品……)",
-      "url": "https://bbs.hupu.com/644529950.html",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-12T06:01:45.742Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": true,
-      "translated": false,
-      "score": 68,
-      "ruleScore": 68,
-      "eventId": "ev-5f74cf78e5"
-    },
-    {
-      "id": "d74ab5241e1f919f",
-      "title": "GPT-6.3 Astra 深夜掀桌",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=GPT-6.3+Astra+%E6%B7%B1%E5%A4%9C%E6%8E%80%E6%A1%8C&sa=fyb_news",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "scene",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-12T06:01:46.589Z",
+      "publishedAt": "2026-12-13T04:48:40.287Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "baidu",
@@ -286,8 +259,9 @@
       "sourceGroup": "cn",
       "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
       "fact": {
-        "platformCount": 1,
+        "platformCount": 2,
         "platformSources": [
+          "toutiao",
           "baidu"
         ],
         "mediaCount": 0,
@@ -298,9 +272,111 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 57,
-      "ruleScore": 57,
-      "eventId": "ev-d63808eed7"
+      "score": 66,
+      "ruleScore": 66,
+      "eventId": "ev-0b5349429e"
+    },
+    {
+      "id": "b0ff3f7394be18ec",
+      "title": "备孕去医院检查jing子质量，结果太尴尬了…",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644561697.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "scene",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-13T04:48:39.692Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 59,
+      "ruleScore": 59,
+      "eventId": "ev-8971def08a"
+    },
+    {
+      "id": "1aed6dfc9718c0ed",
+      "title": "AI续写经典剧集引发热议 是否涉及侵权 边界在哪里？",
+      "originalTitle": null,
+      "summary": "近日，AI续写经典影视剧成为社交平台的热门话题。B站一位UP主以“如果《我爱我家》在2026年拍摄”为设定，用AI续写了原剧第121、122集，把新式养生骗局、网络直播等当下议题放进视频中，视频播放量突破百万；更早之前，另一位UP主用AI补拍了《爱情公寓》里“关谷悠悠婚礼”的剧情，播放量超过1500万。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747741.shtml",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-13T03:50:59.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 32,
+      "ruleScore": 32,
+      "eventId": "ev-b3446fa5c0"
+    },
+    {
+      "id": "ac24e9b44e4ea350",
+      "title": "两岸电影交流“年终复盘”：台片引进大陆数量回升",
+      "originalTitle": null,
+      "summary": "中新社北京12月13日电 (记者 李百加)2026“光影同舟”两岸电影共创汇12日在北京举行。近200位两岸影视业者齐聚一堂，盘点年度交流成果。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747719.shtml",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-13T03:07:29.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 26,
+      "ruleScore": 26,
+      "eventId": "ev-b5117904ee"
     },
     {
       "id": "0853f76a1d46274d",
@@ -312,7 +388,7 @@
       "category": "entertainment",
       "topicClass": "entertainment",
       "contentLevel": "story",
-      "publishedAt": "2026-12-12T06:01:45.742Z",
+      "publishedAt": "2026-12-13T04:48:39.692Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -337,16 +413,16 @@
       "eventId": "ev-3a97990137"
     },
     {
-      "id": "799f1afc812363d1",
-      "title": "Britney Spears’ inner circle makes fresh bombshell cheating claims after Justin Timberlake’s docuseries: report",
+      "id": "04b1ca117b581fa6",
+      "title": "Nicky Hilton feels ‘terrible’ amid lobster salad scandal: Source",
       "originalTitle": null,
-      "summary": "Timberlake's new documentary was released on Friday.",
-      "url": "https://pagesix.com/2026/12/11/celebrity-news/britney-spears-inner-circle-makes-fresh-cheating-claims-after-justin-timberlakes-doc-report/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fphoto-j-vespa-wireimage-44th-149822774_2a3f5b.jpg",
+      "summary": "She’s not an entitled, Marie Antoinette type,\" they tell us, referencing the French Queen who was known for her excess.",
+      "url": "https://pagesix.com/2026/12/12/celebrity-news/nicky-hilton-feels-terrible-amid-lobster-salad-scandal/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fnicky-hilton-vehemently-defends-criticizing-151417533_f32442.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-12T03:08:46.000Z",
+      "publishedAt": "2026-12-13T04:08:36.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -368,31 +444,31 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-3f5f98fe66"
+      "eventId": "ev-ec6277951c"
     },
     {
-      "id": "0301a204d88f8f14",
-      "title": "Michael B. Jordan Goes Shirtless, Shows Off Ripped Physique on 'Miami Vice '85' Set",
+      "id": "2cc7a465fece4095",
+      "title": "Jason Bateman called out for allegedly bullying fellow child star: He’d ‘throw garbage at me’",
       "originalTitle": null,
-      "summary": "Michael B. Jordan is giving the Miami Heat a run for their money ... stripping off his shirt and showing off his ridiculously ripped physique on the basketball court!!!",
-      "url": "https://www.tmz.com/2026/12/11/michael-b-jordan-shirtless-basketball/",
-      "image": "",
+      "summary": "The \"Little House on the Prairie\" alum called Bateman a bully and \"jerk.\"",
+      "url": "https://pagesix.com/2026/12/12/entertainment/jason-bateman-called-out-for-allegedly-bullying-fellow-child-star/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fd-throw-garbage-me-dec-151972245.jpg?w%3D576",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-12T01:58:31.000Z",
+      "publishedAt": "2026-12-13T02:09:05.000Z",
       "timeBasis": "source",
       "heat": 0,
-      "sourceId": "tmz",
-      "sourceName": "TMZ",
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
       "sourceGroup": "overseas",
-      "sourceHomepage": "https://www.tmz.com/",
+      "sourceHomepage": "https://pagesix.com/",
       "fact": {
         "platformCount": 0,
         "platformSources": [],
         "mediaCount": 1,
         "mediaDomains": [
-          "tmz.com"
+          "pagesix.com"
         ],
         "key": "tabloid",
         "label": "单源爆料",
@@ -402,7 +478,42 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-6759bd46f2"
+      "eventId": "ev-d49f0115ac"
+    },
+    {
+      "id": "c077f918497357e9",
+      "title": "霍启山娜然婚礼照公布",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7718013376035848228/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718013376035848228%22%2C%22hot_board_impr_id%22%3A%2220261213124839059522538AE23977A797%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%A4%BC%E7%85%A7%E5%85%AC%E5%B8%83%22%7D&rank=&style_id=40132&topic_id=7718013376035848228",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/96c3e186d3f24836a1bf5d5fe570ef12~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1799712000&x-signature=zynhVxzE7xxwqLtD98HvxjGl69g%3D",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-13T04:48:39.587Z",
+      "timeBasis": "fetch",
+      "heat": 4143000,
+      "sourceId": "toutiao",
+      "sourceName": "今日头条·热榜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.toutiao.com/",
+      "fact": {
+        "platformCount": 2,
+        "platformSources": [
+          "toutiao",
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 66,
+      "ruleScore": 66,
+      "eventId": "ev-0b5349429e"
     }
   ]
 }
