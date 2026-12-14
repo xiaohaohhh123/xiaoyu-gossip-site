@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T10:05:59.304Z",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T10:53:40.008Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 256,
-    "afterFilter": 42,
-    "selected": 10,
-    "domesticSelected": 7,
-    "domesticRatio": 70,
+    "totalCollected": 266,
+    "afterFilter": 33,
+    "selected": 7,
+    "domesticSelected": 4,
+    "domesticRatio": 57,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 3103
+        "ms": 1721
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 1129
+        "ms": 641
       },
       {
         "id": "weibo",
@@ -37,7 +37,7 @@
         "count": 28,
         "error": null,
         "httpStatus": 200,
-        "ms": 1035
+        "ms": 536
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 818
+        "ms": 309
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 887
+        "ms": 366
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 1135
+        "ms": 672
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 20,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1153
+        "ms": 650
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1149
+        "ms": 616
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1872
+        "ms": 763
       }
     ],
     "ai": {
@@ -108,156 +108,51 @@
     "totalSources": 9
   },
   "mustEat": [
-    "4b23ffb2644f30d2",
-    "238ac80c4822aa2d",
-    "6048951b85778c89"
+    "051c1b03345ba9e1",
+    "d6af7955740eb1c1",
+    "0276a5247086b79e"
   ],
   "sections": {
-    "life": [],
+    "life": [
+      "0276a5247086b79e"
+    ],
     "romance": [
-      "238ac80c4822aa2d",
-      "7ef50d14d8bd5cfe"
+      "d6af7955740eb1c1"
     ],
     "oddity": [
-      "82a618dcd96b40c6"
+      "b0ff3f7394be18ec"
     ],
     "twist": [],
-    "entertainment": [
-      "1aed6dfc9718c0ed",
-      "ac24e9b44e4ea350",
-      "0853f76a1d46274d"
-    ],
+    "entertainment": [],
     "overseas": [
-      "6048951b85778c89",
-      "bfd2552b918f9535",
-      "7bf1ce3c3aeb5743"
+      "7d2457da8ad94651",
+      "aefb9aee809ab30d",
+      "71bb0b9a41b03588"
     ]
   },
   "events": [],
   "items": [
     {
-      "id": "4b23ffb2644f30d2",
-      "title": "中东部雨雪冰冻天气持续影响 12月中旬大部气温将处于偏低状态",
+      "id": "051c1b03345ba9e1",
+      "title": "周琦一番话，点破了国内好苗子被大面积埋没的真相",
       "originalTitle": null,
-      "summary": "中国天气网讯 未来三天(12月13日至15日)，中东部仍有大范围雨雪冰冻天气，雪线将继续南压，可至湖南中部至贵州东部，局地降雪量同期罕见，具有一定极端性，公众需关注预警预报，外出注意交通安全。同时，大部地区气温持续走低，南北方气温将大面积创新低，河南、湖北、陕西气温将接近或跌破历史极值，需加强保暖措施。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747677.shtml",
+      "summary": "周琦一番话，点破了国内青训最核心短板，也让我终于懂了一个残忍的真相：一样的身高，为什么杜兰特能往全能锋线培养，而周琦在国内直接就定位成中锋。\n 最近周琦做客球圈赵探长专访，说的一段大实话，看完挺让人沉默。\n 没抱怨待遇，没扯场外争议，他直接点破了国内青训最拧巴的问题：各个梯队教练都背着实打实的成绩压力，第一要务是保饭碗。\n 要赢当下的球，就只会挑球员长处用，没人愿意花两三年慢慢补短板、赌年轻人的未来。\n 聊到这，再回头看周琦自己的职业生涯，网上那些高赞感慨一下就对上了。\n 不少人忘了，年少周琦根本不是传统站桩中锋：身高拔尖，运球、手感、移动灵活性在同身高里很罕见，能投能拉空间，本来就是现代篮球的好胚子。",
+      "url": "https://bbs.hupu.com/644629250.html",
       "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
+      "category": "twist",
+      "topicClass": "twist",
       "contentLevel": "story",
-      "publishedAt": "2026-12-13T01:31:32.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 81,
-      "ruleScore": 81,
-      "eventId": "ev-47b8b2adc9"
-    },
-    {
-      "id": "238ac80c4822aa2d",
-      "title": "山海无界，爱意相通：中外新人广州南沙共赴水乡婚礼",
-      "originalTitle": null,
-      "summary": "中新网广州12月13日电 (记者 王坚)多对新人12日齐聚广州南沙濠涌之畔，跨越山海、不分国界，沉浸式体验原汁原味的岭南非物质文化遗产(下称“非遗”)水乡婚俗。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747758.shtml",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-13T05:04:41.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 80,
-      "ruleScore": 80,
-      "eventId": "ev-08a02e13a5"
-    },
-    {
-      "id": "6048951b85778c89",
-      "title": "‘White Lotus’ star Alexandra Daddario rejects grueling Hollywood workouts at 40 for routines that ‘feel good’",
-      "originalTitle": null,
-      "summary": "\"I hate running. I would never do a marathon,\" she said.",
-      "url": "https://pagesix.com/2026/12/13/celebrity-news/white-lotus-star-alexandra-daddario-rejects-grueling-hollywood-workouts-at-40-for-routines-that-feel-good/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Falexandra-daddario-attends-28th-annual-152004658.jpg?w%3D683",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-13T08:42:46.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-2a608aebb6"
-    },
-    {
-      "id": "7ef50d14d8bd5cfe",
-      "title": "曝娜然婚后每个月可以领五万零花钱",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%A8%9C%E7%84%B6%E5%A9%9A%E5%90%8E%E6%AF%8F%E4%B8%AA%E6%9C%88%E5%8F%AF%E4%BB%A5%E9%A2%86%E4%BA%94%E4%B8%87%E9%9B%B6%E8%8A%B1%E9%92%B1%23&t=31&band_rank=16&Refer=top",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-13T10:05:51.196Z",
+      "publishedAt": "2026-12-14T10:53:33.080Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "weibo",
-      "sourceName": "微博热搜",
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "weibo"
+          "hupu"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -265,125 +160,23 @@
         "label": "平台热榜",
         "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
       },
-      "reversal": false,
+      "reversal": true,
       "translated": false,
-      "score": 65,
-      "ruleScore": 65,
-      "eventId": "ev-fd0484f79b"
+      "score": 72,
+      "ruleScore": 72,
+      "eventId": "ev-a0695f8f69"
     },
     {
-      "id": "82a618dcd96b40c6",
-      "title": "罕见暴雪预警！多条铁路停运景区闭园",
+      "id": "d6af7955740eb1c1",
+      "title": "霍启山娜然婚礼上找郭晶晶合影的富豪太太们，郭晶晶一点也不输给她们！ ​​​",
       "originalTitle": null,
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E7%BD%95%E8%A7%81%E6%9A%B4%E9%9B%AA%E9%A2%84%E8%AD%A6%EF%BC%81%E5%A4%9A%E6%9D%A1%E9%93%81%E8%B7%AF%E5%81%9C%E8%BF%90%E6%99%AF%E5%8C%BA%E9%97%AD%E5%9B%AD&sa=fyb_news",
+      "url": "https://bbs.hupu.com/644617353.html",
       "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
+      "category": "romance",
+      "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-13T10:05:53.226Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "baidu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 61,
-      "ruleScore": 61,
-      "eventId": "ev-9f6a8f9e3c"
-    },
-    {
-      "id": "1aed6dfc9718c0ed",
-      "title": "AI续写经典剧集引发热议 是否涉及侵权 边界在哪里？",
-      "originalTitle": null,
-      "summary": "近日，AI续写经典影视剧成为社交平台的热门话题。B站一位UP主以“如果《我爱我家》在2026年拍摄”为设定，用AI续写了原剧第121、122集，把新式养生骗局、网络直播等当下议题放进视频中，视频播放量突破百万；更早之前，另一位UP主用AI补拍了《爱情公寓》里“关谷悠悠婚礼”的剧情，播放量超过1500万。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747741.shtml",
-      "image": "",
-      "category": "entertainment",
-      "topicClass": "entertainment",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-13T03:50:59.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 30,
-      "ruleScore": 30,
-      "eventId": "ev-b3446fa5c0"
-    },
-    {
-      "id": "ac24e9b44e4ea350",
-      "title": "两岸电影交流“年终复盘”：台片引进大陆数量回升",
-      "originalTitle": null,
-      "summary": "中新社北京12月13日电 (记者 李百加)2026“光影同舟”两岸电影共创汇12日在北京举行。近200位两岸影视业者齐聚一堂，盘点年度交流成果。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747719.shtml",
-      "image": "",
-      "category": "entertainment",
-      "topicClass": "entertainment",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-13T03:07:29.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 25,
-      "ruleScore": 25,
-      "eventId": "ev-b5117904ee"
-    },
-    {
-      "id": "0853f76a1d46274d",
-      "title": "谷爱凌天塌了，未来几天预计她本人各种代言要撤",
-      "originalTitle": null,
-      "summary": "因为不当言论，导火索是近期关注比较多的发生在美国一位“梁先生”的事情，谷爱凌评了一句“Wow”。",
-      "url": "https://bbs.hupu.com/644564132.html",
-      "image": "",
-      "category": "entertainment",
-      "topicClass": "entertainment",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-13T10:05:51.320Z",
+      "publishedAt": "2026-12-14T10:53:33.080Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -403,21 +196,89 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 24,
-      "ruleScore": 24,
-      "eventId": "ev-3a97990137"
+      "score": 65,
+      "ruleScore": 65,
+      "eventId": "ev-f05caf2146"
     },
     {
-      "id": "bfd2552b918f9535",
-      "title": "Dick Van Dyke beams in heartwarming snap shared by wife Arlene Silver on his 101st birthday",
+      "id": "0276a5247086b79e",
+      "title": "抛妻弃子30年获每月2400元赡养费",
       "originalTitle": null,
-      "summary": "Silver, 55, marked the huge milestone by posting a loved-up throwback photo of the couple.",
-      "url": "https://pagesix.com/2026/12/13/celebrity-news/dick-van-dyke-celebrates-101st-birthday-wife-arlene-silver-leads-tributes/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fdick-van-dyke-beams-heartwarming-152001161.jpg?w%3D708",
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%8A%9B%E5%A6%BB%E5%BC%83%E5%AD%9030%E5%B9%B4%E8%8E%B7%E6%AF%8F%E6%9C%882400%E5%85%83%E8%B5%A1%E5%85%BB%E8%B4%B9%23&t=31&band_rank=29&Refer=top",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-14T10:53:32.962Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "weibo"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-00a15476f7"
+    },
+    {
+      "id": "b0ff3f7394be18ec",
+      "title": "备孕去医院检查jing子质量，结果太尴尬了…",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644561697.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "scene",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-14T10:53:33.080Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 59,
+      "ruleScore": 59,
+      "eventId": "ev-8971def08a"
+    },
+    {
+      "id": "7d2457da8ad94651",
+      "title": "Taylor Swift dazzles in baby blue as she celebrates 37th birthday in NYC",
+      "originalTitle": null,
+      "summary": "Taylor Swift dazzled in a baby-blue satin mini dress as she celebrated her 37th birthday in New York City with a group of her A-lister pals, including Gigi Hadid and Cara Delevingne.",
+      "url": "https://pagesix.com/2026/12/14/entertainment/taylor-swift-stuns-in-baby-blue-as-she-celebrates-37th-birthday-in-nyc/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Ftaylor-swift-seen-attending-birthday-152110287.jpg?w%3D683",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-13T08:28:59.000Z",
+      "publishedAt": "2026-12-14T09:22:57.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -439,19 +300,53 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-b1536239bf"
+      "eventId": "ev-2d2c325470"
     },
     {
-      "id": "7bf1ce3c3aeb5743",
-      "title": "Stars and Scars -- You Be the Judge",
+      "id": "aefb9aee809ab30d",
+      "title": "Bill Belichick, ex Jordon Hudson reunite for Army-Navy Gala 2 months after breakup revealed",
       "originalTitle": null,
-      "summary": "Justin Timberlake's documentary pisses off Britney Spears and Janet Jackson fans, Nicky Hilton gets rocked in a lobster beef with her ex-nanny ...",
-      "url": "https://www.tmz.com/2026/12/12/polls-you-be-the-judge/",
+      "summary": "The sighting comes just two months after news broke that the Patriots great, 74, and his beauty queen business partner, 25, had split late last year.",
+      "url": "https://pagesix.com/2026/12/14/celebrity-news/bill-belichick-ex-jordon-hudson-reunite-for-army-navy-gala-2-months-after-breakup-revealed/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F2026-army-navy-gala-meant-152094298.jpg",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-14T05:45:15.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-3a6b64d0b3"
+    },
+    {
+      "id": "71bb0b9a41b03588",
+      "title": "Detroit Lions' Chuck Clark Punches Helmetless Titan JC Latham, Is Ejected",
+      "originalTitle": null,
+      "summary": "Things got extremely heated during the Lions' game against the Titans Sunday ... when Detroit safety Chuck Clark punched helmetless Tennessee tackle JC Latham.",
+      "url": "https://www.tmz.com/2026/12/13/chuck-clark-and-jc-latham-fight-on-field/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-12T08:25:52.000Z",
+      "publishedAt": "2026-12-13T22:04:49.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -473,7 +368,7 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-241fbd4066"
+      "eventId": "ev-f04123f79c"
     }
   ]
 }
