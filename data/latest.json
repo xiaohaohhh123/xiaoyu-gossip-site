@@ -1,10 +1,10 @@
 {
   "date": "2026-12-15",
-  "generatedAt": "2026-12-14T21:22:29.458Z",
+  "generatedAt": "2026-12-15T10:15:16.202Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 264,
-    "afterFilter": 37,
+    "totalCollected": 267,
+    "afterFilter": 42,
     "selected": 8,
     "domesticSelected": 5,
     "domesticRatio": 63,
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 3090
+        "ms": 1573
       },
       {
         "id": "toutiao",
@@ -27,27 +27,27 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 613
+        "ms": 628
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 29,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 637
+        "ms": 640
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 10,
+        "count": 9,
         "error": null,
         "httpStatus": 200,
-        "ms": 318
+        "ms": 349
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 369
+        "ms": 469
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 793
+        "ms": 864
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 739
+        "ms": 724
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 677
+        "ms": 731
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 973
+        "ms": 5475
       }
     ],
     "ai": {
@@ -108,15 +108,15 @@
     "totalSources": 9
   },
   "mustEat": [
-    "f61396ae9c484c37",
-    "781f9ee9c07883c5",
-    "4926e9450d9ddf04"
+    "d00786cd4f7298eb",
+    "b495aad8393f1533",
+    "57ea83cf368f6873"
   ],
   "sections": {
     "life": [],
     "romance": [
-      "781f9ee9c07883c5",
-      "76347f701762d23f"
+      "b495aad8393f1533",
+      "1937babe507162ba"
     ],
     "oddity": [
       "420bfa885555ac50"
@@ -126,24 +126,24 @@
     ],
     "entertainment": [],
     "overseas": [
-      "4926e9450d9ddf04",
-      "381b66757cbf78f3",
-      "e1e9a401f16d7b27"
+      "57ea83cf368f6873",
+      "96f9cc1885440d5f",
+      "7367e87d0a94afc7"
     ]
   },
   "events": [],
   "items": [
     {
-      "id": "f61396ae9c484c37",
-      "title": "汉密尔顿今天早些时候在Instagram上直播，情绪激动地回应了与金·卡戴珊分手的传闻",
+      "id": "d00786cd4f7298eb",
+      "title": "53岁单亲妈妈靠性服务工作供养三个女儿读完硕博，结果在某次服务中因价格没谈拢被嫖客杀害。",
       "originalTitle": null,
-      "summary": "据报道，刘易斯·汉密尔顿今天早些时候在Instagram上直播，情绪激动地回应了与金·卡戴珊分手的传闻。此前有报道称，有人看到她与漫威影星克里斯·海姆斯沃斯十分亲密，而海姆斯沃斯因饰演雷神而广为人知。\n 刘易斯在声明中说：\n “她问我是否同意她去参加《复仇者联盟：末日之战》的首映礼，但真正让我心碎的是，看到她和我最喜欢的漫威演员之一如此亲密。我真心以为她就是适合我的那个人，但我想我错了。现在，我已经决定和别人在一起，继续向前走。她可以自由地选择自己想要的生活方式，但我再也无法想象自己会娶一个我无法信任的人。”",
-      "url": "https://bbs.hupu.com/644627958.html",
+      "summary": "单亲母亲李芳53岁还在从事性交易。\n 两人约定50元交易，因为超时，李芳要求加价到150，发生争吵后被凶手杀害。\n 三个女儿从小就知道母亲做这一行，母亲以此收入供她们读书成家。\n 大姐：211 硕士、已成家\n 二姐：985 硕士、已成家\n 小妹：211 在读博士\n 工作后，大姐还会向母亲借钱。\n 小女儿读博也在问母亲要生活费。\n 大女儿说，成家后母亲也极少去她们的小家过夜，即便很疲累，休息时，肢体也不会很舒展，“就侧躺在床的边缘”。\n 三个女儿商量帮母亲找工作，以及给钱养老，后面都不了了之。",
+      "url": "https://bbs.hupu.com/644641842.html",
       "image": "",
-      "category": "romance",
-      "topicClass": "romance",
+      "category": "family",
+      "topicClass": "family",
       "contentLevel": "story",
-      "publishedAt": "2026-12-14T21:22:21.031Z",
+      "publishedAt": "2026-12-15T10:15:05.137Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -163,21 +163,89 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 92,
-      "ruleScore": 92,
-      "eventId": "ev-3ba66ed03b"
+      "score": 88,
+      "ruleScore": 88,
+      "eventId": "ev-8bb804f675"
     },
     {
-      "id": "781f9ee9c07883c5",
-      "title": "从收费岗亭到复合窗口 浙江台州高速服务提质增效",
+      "id": "b495aad8393f1533",
+      "title": "9月4日开始的故事，然后加入步行街",
       "originalTitle": null,
-      "summary": "中新网台州12月14日电(蓝伊旎 朱丹 李琴)今年以来，浙江交通集团高速公路台州管理中心(以下简称“台州管理中心”)逐步推动服务转型，让收费站不再只是收卡放行的岗亭，而是成为集业务处置、便民帮扶、文旅引导于一体的复合型服务窗口。从寒风中递上的一盘热饺子，到景区门口的手绘导览图，从站区里的公益义诊，到标准化处置的每一次应答，服务转型的成效正落在一件件可感可及的小事里。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748633.shtml",
+      "summary": "我同事9.5结婚，我一直想她去，她没有同意去\n 后面才知道9月4日开始某些人就一直想约她见面，然后9月5日，她放弃和我参加婚礼的机会，去和男的约会，当时跟我说是之前笔试班同学小聚。",
+      "url": "https://bbs.hupu.com/644642710.html",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "story",
-      "publishedAt": "2026-12-14T13:24:27.000Z",
+      "publishedAt": "2026-12-15T10:15:05.137Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 81,
+      "ruleScore": 81,
+      "eventId": "ev-07e6e21271"
+    },
+    {
+      "id": "57ea83cf368f6873",
+      "title": "身材破碎的一线模特——猜猜是谁！",
+      "originalTitle": "A-List Models With Shredded Bods -- Guess Who!",
+      "summary": "这位比佛利山庄的宝贝在健身房里做这项工作，你能猜出她是谁吗？以下是您的提示：在模特界成名之前，她和姐姐黛利拉一起坐在“RHOBH”忏悔室里。",
+      "url": "https://www.tmz.com/2026/12/15/amelia-gray-hot-abs-picture/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-15T08:01:27.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
+      "score": 4,
+      "ruleScore": 4,
+      "eventId": "ev-4d141659b9"
+    },
+    {
+      "id": "1937babe507162ba",
+      "title": "六盘山下新风起 固原乡村逐渐告别“高彩礼”",
+      "originalTitle": null,
+      "summary": "中新网固原12月15日电 题：六盘山下新风起 固原乡村逐渐告别“高彩礼”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749094.shtml",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-15T09:03:59.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "chinanews-society",
@@ -197,77 +265,9 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 86,
-      "ruleScore": 86,
-      "eventId": "ev-5e33c538b9"
-    },
-    {
-      "id": "4926e9450d9ddf04",
-      "title": "Chase Chrisley welcomes first child just months after secretly marrying wife Sarah",
-      "originalTitle": null,
-      "summary": "Chase shared the exciting life update after his pregnant sister, Savannah, confirmed her romance with her fraudster husband.",
-      "url": "https://pagesix.com/2026/12/14/parents/chase-chrisley-welcomes-first-child-just-months-after-secretly-marrying-wife-sarah/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fchase-chrisley-dad-chrisley-knows-152154410.jpg",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-14T21:05:12.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-14db166a09"
-    },
-    {
-      "id": "76347f701762d23f",
-      "title": "何超琼许晋亨离婚18年后再同框",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E4%BD%95%E8%B6%85%E7%90%BC%E8%AE%B8%E6%99%8B%E4%BA%A8%E7%A6%BB%E5%A9%9A18%E5%B9%B4%E5%90%8E%E5%86%8D%E5%90%8C%E6%A1%86%23&t=31&band_rank=10&Refer=top",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-14T21:22:20.924Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "weibo",
-      "sourceName": "微博热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://s.weibo.com/top/summary",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "weibo"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 65,
-      "ruleScore": 65,
-      "eventId": "ev-db7ea47aba"
+      "score": 68,
+      "ruleScore": 68,
+      "eventId": "ev-27a16535f5"
     },
     {
       "id": "420bfa885555ac50",
@@ -279,7 +279,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-14T21:22:21.031Z",
+      "publishedAt": "2026-12-15T10:15:05.137Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -313,7 +313,7 @@
       "category": "twist",
       "topicClass": "twist",
       "contentLevel": "story",
-      "publishedAt": "2026-12-14T21:22:21.031Z",
+      "publishedAt": "2026-12-15T10:15:05.137Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -338,16 +338,16 @@
       "eventId": "ev-a0695f8f69"
     },
     {
-      "id": "381b66757cbf78f3",
-      "title": "‘RHOP’ recap: Karen shades Gizelle’s storyline & claims ‘assault’ stems from failed legal battle",
-      "originalTitle": null,
-      "summary": "VRT co-hosts Danny Murphy and Evan Real are recapping season 11, episode 10 of the “Real Housewives of Potomac.” In this episode, Karen Huger theorizes that Gizelle Bryant’s finger-pointing “assault” stems from a legal b…",
-      "url": "https://pagesix.com/video/rhop-recap-karen-shades-gizelles-lack-of-storyline-claims-assault-stems-from-failed-legal-battle/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2FRHOP-EP10-WP-VRT-THUMBS.png",
+      "id": "96f9cc1885440d5f",
+      "title": "贾森·比格斯的前任珍妮·莫伦因女服务员给孩子们提供果汁而大发雷霆：“八球可卡因”",
+      "originalTitle": "Jason Biggs’ ex Jenny Mollen goes nuclear over waitress offering their kids juice: ‘Eight ball of f—king cocaine’",
+      "summary": "这位女演员热情地咆哮着，宣称任何服务员都不应该给她的孩子提供果汁。",
+      "url": "https://pagesix.com/2026/12/14/parents/jenny-mollen-goes-nuclear-over-waitress-offering-her-kids-juice-likens-it-to-eight-ball-of-fking-cocaine/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fjenny-mollen-goes-nuclear-waitress-152186739.jpg?w%3D576",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-14T21:04:24.000Z",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-15T03:11:58.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -366,44 +366,44 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": false,
+      "translated": true,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-efddd10bd2"
+      "eventId": "ev-89914e3f83"
     },
     {
-      "id": "e1e9a401f16d7b27",
-      "title": "Warren Buffett's Will Revealed, Left Behind Money For Longtime Employees",
-      "originalTitle": null,
-      "summary": "Warren Buffett's will left behind millions for his longtime employees at Berkshire Hathaway ... and hefty sums for his children.",
-      "url": "https://www.tmz.com/2026/12/14/warren-buffetts-will-revealed-after-death/",
-      "image": "",
+      "id": "7367e87d0a94afc7",
+      "title": "罗伯·雷纳和米歇尔·雷纳的孩子杰克和罗米通过海洋游泳纪念父母残酷杀戮一周年",
+      "originalTitle": "Rob and Michele Reiner’s kids Jake and Romy mark anniversary of parents’ brutal slayings with ocean swim",
+      "summary": "此次外出活动正值兄弟姐妹纪念父母惨痛一周年之际，他们的去世震惊了整个好莱坞。",
+      "url": "https://pagesix.com/2026/12/14/celebrity-news/rob-and-michele-reiners-kids-jake-and-romy-mark-anniversary-of-parents-brutal-slayings-with-ocean-swim/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2FReiner_Beach_023.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-14T20:11:40.000Z",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-15T00:55:47.000Z",
       "timeBasis": "source",
       "heat": 0,
-      "sourceId": "tmz",
-      "sourceName": "TMZ",
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
       "sourceGroup": "overseas",
-      "sourceHomepage": "https://www.tmz.com/",
+      "sourceHomepage": "https://pagesix.com/",
       "fact": {
         "platformCount": 0,
         "platformSources": [],
         "mediaCount": 1,
         "mediaDomains": [
-          "tmz.com"
+          "pagesix.com"
         ],
         "key": "tabloid",
         "label": "单源爆料",
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": false,
+      "translated": true,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-9369222379"
+      "eventId": "ev-5d094a97ff"
     }
   ]
 }
