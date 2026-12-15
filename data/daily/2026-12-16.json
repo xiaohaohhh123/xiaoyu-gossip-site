@@ -1,0 +1,374 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T16:53:46.281Z",
+  "timezone": "Asia/Shanghai",
+  "meta": {
+    "totalCollected": 268,
+    "afterFilter": 52,
+    "selected": 7,
+    "domesticSelected": 4,
+    "domesticRatio": 57,
+    "sources": [
+      {
+        "id": "baidu",
+        "name": "百度热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 51,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 2925
+      },
+      {
+        "id": "toutiao",
+        "name": "今日头条·热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 50,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 903
+      },
+      {
+        "id": "weibo",
+        "name": "微博热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 29,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 882
+      },
+      {
+        "id": "pagesix",
+        "name": "Page Six",
+        "group": "overseas",
+        "ok": true,
+        "count": 10,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 563
+      },
+      {
+        "id": "tmz",
+        "name": "TMZ",
+        "group": "overseas",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 698
+      },
+      {
+        "id": "zhihu",
+        "name": "知乎热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 934
+      },
+      {
+        "id": "hupu",
+        "name": "虎扑热帖",
+        "group": "cn",
+        "ok": true,
+        "count": 29,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 893
+      },
+      {
+        "id": "douyin",
+        "name": "抖音热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1156
+      },
+      {
+        "id": "chinanews-society",
+        "name": "中国新闻网·社会",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1223
+      }
+    ],
+    "ai": {
+      "applied": false,
+      "reason": "disabled(no DEEPSEEK_API_KEY)"
+    },
+    "okSources": 9,
+    "totalSources": 9
+  },
+  "mustEat": [
+    "d00786cd4f7298eb",
+    "b495aad8393f1533",
+    "57ea83cf368f6873"
+  ],
+  "sections": {
+    "life": [
+      "b5f37db5136190b7"
+    ],
+    "romance": [
+      "b495aad8393f1533"
+    ],
+    "oddity": [
+      "420bfa885555ac50"
+    ],
+    "twist": [],
+    "entertainment": [],
+    "overseas": [
+      "57ea83cf368f6873",
+      "fa6dbb20c837f216",
+      "14054f5854d970bd"
+    ]
+  },
+  "events": [],
+  "items": [
+    {
+      "id": "d00786cd4f7298eb",
+      "title": "53岁单亲妈妈靠性服务工作供养三个女儿读完硕博，结果在某次服务中因价格没谈拢被嫖客杀害。",
+      "originalTitle": null,
+      "summary": "单亲母亲李芳53岁还在从事性交易。\n 两人约定50元交易，因为超时，李芳要求加价到150，发生争吵后被凶手杀害。\n 三个女儿从小就知道母亲做这一行，母亲以此收入供她们读书成家。\n 大姐：211 硕士、已成家\n 二姐：985 硕士、已成家\n 小妹：211 在读博士\n 工作后，大姐还会向母亲借钱。\n 小女儿读博也在问母亲要生活费。\n 大女儿说，成家后母亲也极少去她们的小家过夜，即便很疲累，休息时，肢体也不会很舒展，“就侧躺在床的边缘”。\n 三个女儿商量帮母亲找工作，以及给钱养老，后面都不了了之。",
+      "url": "https://bbs.hupu.com/644641842.html",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-15T16:53:39.281Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 88,
+      "ruleScore": 88,
+      "eventId": "ev-8bb804f675"
+    },
+    {
+      "id": "b495aad8393f1533",
+      "title": "9月4日开始的故事，然后加入步行街",
+      "originalTitle": null,
+      "summary": "我同事9.5结婚，我一直想她去，她没有同意去\n 后面才知道9月4日开始某些人就一直想约她见面，然后9月5日，她放弃和我参加婚礼的机会，去和男的约会，当时跟我说是之前笔试班同学小聚。",
+      "url": "https://bbs.hupu.com/644642710.html",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-15T16:53:39.281Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 81,
+      "ruleScore": 81,
+      "eventId": "ev-07e6e21271"
+    },
+    {
+      "id": "57ea83cf368f6873",
+      "title": "A-List Models With Shredded Bods -- Guess Who!",
+      "originalTitle": null,
+      "summary": "This Beverly Hills babe puts in that work at the gym, can you guess who she is? Here are your hints: Before making a name for herself in the modeling world, she sat in the 'RHOBH' confessionals with her sister Delilah.",
+      "url": "https://www.tmz.com/2026/12/15/amelia-gray-hot-abs-picture/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-15T08:01:27.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 2,
+      "ruleScore": 2,
+      "eventId": "ev-4d141659b9"
+    },
+    {
+      "id": "b5f37db5136190b7",
+      "title": "1米48妈妈带1米72女儿打针被当小孩",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%231%E7%B1%B348%E5%A6%88%E5%A6%88%E5%B8%A61%E7%B1%B372%E5%A5%B3%E5%84%BF%E6%89%93%E9%92%88%E8%A2%AB%E5%BD%93%E5%B0%8F%E5%AD%A9%23&t=31&band_rank=9&Refer=top",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-15T16:53:39.266Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "weibo"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-f5a6c1ccf7"
+    },
+    {
+      "id": "420bfa885555ac50",
+      "title": "南京这事真的破防了！审计组本是去查贪腐的，结果查着查着，谁也没想到，竟然查出了一位大医精诚、人间圣手",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644636691.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-15T16:53:39.281Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-13980b04ca"
+    },
+    {
+      "id": "fa6dbb20c837f216",
+      "title": "Justin Timberlake tried to ‘save’ ex Britney Spears, says Aubrey O’Day",
+      "originalTitle": null,
+      "summary": "The Danity Kane alum came to Timberlake's defense after watching the first two episode of his new docuseries, insisting he \"truly loved\" Spears.",
+      "url": "https://pagesix.com/2026/12/15/celebrity-news/justin-timberlake-tried-to-save-ex-britney-spears-aubrey-oday-says/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Faubrey-oday-seen-november-17-152248608.jpg",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-15T16:46:41.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-2e51e6020b"
+    },
+    {
+      "id": "14054f5854d970bd",
+      "title": "‘I Play Rocky’ is released on streaming—Here’s where to watch at home",
+      "originalTitle": null,
+      "summary": "The famously tumultuous production of \"Rocky\" is documented in the new biopic.",
+      "url": "https://pagesix.com/2026/12/15/entertainment/heres-how-to-stream-i-play-rocky-at-home/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F152162951.jpg?quality%3D90%26strip%3Dall",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-15T16:35:42.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-88989cae26"
+    }
+  ]
+}
