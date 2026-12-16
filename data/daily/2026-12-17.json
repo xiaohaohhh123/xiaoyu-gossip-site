@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-16T21:19:19.498Z",
+  "timezone": "Asia/Shanghai",
+  "meta": {
+    "totalCollected": 263,
+    "afterFilter": 37,
+    "selected": 9,
+    "domesticSelected": 6,
+    "domesticRatio": 67,
+    "sources": [
+      {
+        "id": "baidu",
+        "name": "百度热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 51,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 3386
+      },
+      {
+        "id": "toutiao",
+        "name": "今日头条·热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 50,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 596
+      },
+      {
+        "id": "weibo",
+        "name": "微博热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 29,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 578
+      },
+      {
+        "id": "pagesix",
+        "name": "Page Six",
+        "group": "overseas",
+        "ok": true,
+        "count": 9,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 316
+      },
+      {
+        "id": "tmz",
+        "name": "TMZ",
+        "group": "overseas",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 489
+      },
+      {
+        "id": "zhihu",
+        "name": "知乎热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 767
+      },
+      {
+        "id": "hupu",
+        "name": "虎扑热帖",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 710
+      },
+      {
+        "id": "douyin",
+        "name": "抖音热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 713
+      },
+      {
+        "id": "chinanews-society",
+        "name": "中国新闻网·社会",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1335
+      }
+    ],
+    "ai": {
+      "applied": false,
+      "reason": "disabled(no DEEPSEEK_API_KEY)"
+    },
+    "okSources": 9,
+    "totalSources": 9
+  },
+  "mustEat": [
+    "22158a71419c7087",
+    "57b165410c5524f6"
+  ],
+  "sections": {
+    "life": [
+      "daae3021a020d2b4"
+    ],
+    "romance": [
+      "770011475d46cc26"
+    ],
+    "oddity": [
+      "fa2fb3e2d17c49ae"
+    ],
+    "twist": [
+      "051c1b03345ba9e1"
+    ],
+    "entertainment": [
+      "bb8f216ca412911f"
+    ],
+    "overseas": [
+      "57b165410c5524f6",
+      "7477e1b94292f9cf",
+      "63ee3bb8eba753ee"
+    ]
+  },
+  "events": [],
+  "items": [
+    {
+      "id": "22158a71419c7087",
+      "title": "四川乐山机场通航 游客可直抵世界文化与自然双重遗产地",
+      "originalTitle": null,
+      "summary": "中新社四川乐山12月16日电 (袁牟知博)12月16日11时许，四川航空3U6237航班从浙江杭州飞抵四川乐山机场，乐山机场正式通航。对希望游览峨眉山—乐山大佛这一世界文化与自然双重遗产的旅客而言，多了一条直接的空中通道。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749972.shtml",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-16T12:50:40.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 77,
+      "ruleScore": 77,
+      "eventId": "ev-8020034014"
+    },
+    {
+      "id": "57b165410c5524f6",
+      "title": "Karlie Kloss gives a closer look at her maroon lace dress for Taylor Swift’s star-studded 37th birthday party",
+      "originalTitle": null,
+      "summary": "The model was one of many A-list guests at the Grammy winner's intimate dinner party.",
+      "url": "https://pagesix.com/2026/12/16/style/karlie-kloss-gives-a-closer-look-at-her-outfit-for-taylor-swifts-star-studded-37th-birthday-party/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fkarlie-kloss-instagram-story-dec-152354768.jpg?w%3D576",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-16T21:07:08.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-39b8a5c28a"
+    },
+    {
+      "id": "daae3021a020d2b4",
+      "title": "胡锡进被骂到删微博背后：普通老人真的在“空耗医保”吗？",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644674152.html",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-16T21:19:11.425Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-91049aff97"
+    },
+    {
+      "id": "770011475d46cc26",
+      "title": "向太透露霍启山娜然婚礼有几千人去",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%90%91%E5%A4%AA%E9%80%8F%E9%9C%B2%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%A4%BC%E6%9C%89%E5%87%A0%E5%8D%83%E4%BA%BA%E5%8E%BB%23&t=31&band_rank=7&Refer=top",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-16T21:19:11.289Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "weibo"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 65,
+      "ruleScore": 65,
+      "eventId": "ev-471a970c32"
+    },
+    {
+      "id": "fa2fb3e2d17c49ae",
+      "title": "特朗普罕见点名台湾地区领导人",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E7%BD%95%E8%A7%81%E7%82%B9%E5%90%8D%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E9%A2%86%E5%AF%BC%E4%BA%BA&sa=fyb_news",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-16T21:19:14.071Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-c2e16d211c"
+    },
+    {
+      "id": "051c1b03345ba9e1",
+      "title": "周琦一番话，点破了国内好苗子被大面积埋没的真相",
+      "originalTitle": null,
+      "summary": "周琦一番话，点破了国内青训最核心短板，也让我终于懂了一个残忍的真相：一样的身高，为什么杜兰特能往全能锋线培养，而周琦在国内直接就定位成中锋。\n 最近周琦做客球圈赵探长专访，说的一段大实话，看完挺让人沉默。\n 没抱怨待遇，没扯场外争议，他直接点破了国内青训最拧巴的问题：各个梯队教练都背着实打实的成绩压力，第一要务是保饭碗。\n 要赢当下的球，就只会挑球员长处用，没人愿意花两三年慢慢补短板、赌年轻人的未来。\n 聊到这，再回头看周琦自己的职业生涯，网上那些高赞感慨一下就对上了。\n 不少人忘了，年少周琦根本不是传统站桩中锋：身高拔尖，运球、手感、移动灵活性在同身高里很罕见，能投能拉空间，本来就是现代篮球的好胚子。",
+      "url": "https://bbs.hupu.com/644629250.html",
+      "image": "",
+      "category": "twist",
+      "topicClass": "twist",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-16T21:19:11.425Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": true,
+      "translated": false,
+      "score": 72,
+      "ruleScore": 72,
+      "eventId": "ev-a0695f8f69"
+    },
+    {
+      "id": "bb8f216ca412911f",
+      "title": "西北网络辟谣联盟在西安启动",
+      "originalTitle": null,
+      "summary": "中新网西安12月16日电 (梅镱泷 杨璐新)2026“e起辟谣 清朗有我”网络辟谣沙龙(第四季)暨“金石为鉴·陕青同行”主题活动16日在西安举行。活动现场，来自陕西、甘肃、青海、宁夏、新疆五省区的15家媒体代表携手启动了西北网络辟谣联盟。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749986.shtml",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-16T13:02:09.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": true,
+      "translated": false,
+      "score": 27,
+      "ruleScore": 27,
+      "eventId": "ev-c586fa5d54"
+    },
+    {
+      "id": "7477e1b94292f9cf",
+      "title": "Beyoncé set to perform with husband Jay-Z during Super Bowl 2027 halftime show: report",
+      "originalTitle": null,
+      "summary": "The power couple will reportedly take the stage together at SoFi Stadium in California on Valentine's Day.",
+      "url": "https://pagesix.com/2026/12/16/entertainment/beyonce-set-to-perform-with-husband-jay-z-during-super-bowl-2027-halftime-show/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fl-jay-z-perform-stage-152369412.jpg",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-16T20:59:13.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-3aedbc2c02"
+    },
+    {
+      "id": "63ee3bb8eba753ee",
+      "title": "Michelle Obama Gets Schooled on Sex Toys by Daughters Malia and Sasha",
+      "originalTitle": null,
+      "summary": "Michelle Obama is getting some buzzworthy bedroom advice from her daughters ... revealing Malia and Sasha have put her onto some sex toys.",
+      "url": "https://www.tmz.com/2026/12/16/michelle-obama-daughters-give-her-vibrator-advice/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-16T20:39:27.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-12e66ad1f8"
+    }
+  ]
+}

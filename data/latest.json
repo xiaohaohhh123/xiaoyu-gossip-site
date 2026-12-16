@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T15:32:43.995Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-16T21:19:19.498Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 250,
-    "afterFilter": 44,
-    "selected": 6,
-    "domesticSelected": 3,
-    "domesticRatio": 50,
+    "totalCollected": 263,
+    "afterFilter": 37,
+    "selected": 9,
+    "domesticSelected": 6,
+    "domesticRatio": 67,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 2149
+        "ms": 3386
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 1102
+        "ms": 596
       },
       {
         "id": "weibo",
@@ -37,17 +37,17 @@
         "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 807
+        "ms": 578
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 5,
+        "count": 9,
         "error": null,
         "httpStatus": 200,
-        "ms": 688
+        "ms": 316
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 768
+        "ms": 489
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 968
+        "ms": 767
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 19,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 960
+        "ms": 710
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1013
+        "ms": 713
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1084
+        "ms": 1335
       }
     ],
     "ai": {
@@ -109,22 +109,28 @@
   },
   "mustEat": [
     "22158a71419c7087",
-    "862a6d2b6d6cefdb"
+    "57b165410c5524f6"
   ],
   "sections": {
-    "life": [],
-    "romance": [],
-    "oddity": [
-      "697372b6e1a5e86d"
+    "life": [
+      "daae3021a020d2b4"
     ],
-    "twist": [],
+    "romance": [
+      "770011475d46cc26"
+    ],
+    "oddity": [
+      "fa2fb3e2d17c49ae"
+    ],
+    "twist": [
+      "051c1b03345ba9e1"
+    ],
     "entertainment": [
       "bb8f216ca412911f"
     ],
     "overseas": [
-      "862a6d2b6d6cefdb",
-      "6c0673ec2e7ef1d2",
-      "0c4bcfa82c17726d"
+      "57b165410c5524f6",
+      "7477e1b94292f9cf",
+      "63ee3bb8eba753ee"
     ]
   },
   "events": [],
@@ -159,21 +165,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 79,
-      "ruleScore": 79,
+      "score": 77,
+      "ruleScore": 77,
       "eventId": "ev-8020034014"
     },
     {
-      "id": "862a6d2b6d6cefdb",
-      "title": "‘The Golden Life’ recap: Dorinda blasts Ramona’s ‘rude’ mic-snatching antics",
+      "id": "57b165410c5524f6",
+      "title": "Karlie Kloss gives a closer look at her maroon lace dress for Taylor Swift’s star-studded 37th birthday party",
       "originalTitle": null,
-      "summary": "VRT co-hosts Danny Murphy and Evan Real recap season 1, episode 9 of “The Golden Life.” Dorinda Medley admits to leaking Ramona Singer’s mic-snatching antics to Page Six.",
-      "url": "https://pagesix.com/video/the-golden-life-recap-dorinda-blasts-ramonas-rude-mic-snatching-antics/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2FGL-WP-THUMBS.png",
+      "summary": "The model was one of many A-list guests at the Grammy winner's intimate dinner party.",
+      "url": "https://pagesix.com/2026/12/16/style/karlie-kloss-gives-a-closer-look-at-her-outfit-for-taylor-swifts-star-studded-37th-birthday-party/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fkarlie-kloss-instagram-story-dec-152354768.jpg?w%3D576",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-16T15:27:51.000Z",
+      "publishedAt": "2026-12-16T21:07:08.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -191,23 +197,91 @@
         "label": "单源爆料",
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
-      "reversal": true,
+      "reversal": false,
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-beb20ef5c0"
+      "eventId": "ev-39b8a5c28a"
     },
     {
-      "id": "697372b6e1a5e86d",
-      "title": "圆明园内出现罕见“冰蝴蝶”景观",
+      "id": "daae3021a020d2b4",
+      "title": "胡锡进被骂到删微博背后：普通老人真的在“空耗医保”吗？",
       "originalTitle": null,
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%9C%86%E6%98%8E%E5%9B%AD%E5%86%85%E5%87%BA%E7%8E%B0%E7%BD%95%E8%A7%81%E2%80%9C%E5%86%B0%E8%9D%B4%E8%9D%B6%E2%80%9D%E6%99%AF%E8%A7%82&sa=fyb_news",
+      "url": "https://bbs.hupu.com/644674152.html",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-16T21:19:11.425Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-91049aff97"
+    },
+    {
+      "id": "770011475d46cc26",
+      "title": "向太透露霍启山娜然婚礼有几千人去",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%90%91%E5%A4%AA%E9%80%8F%E9%9C%B2%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%A4%BC%E6%9C%89%E5%87%A0%E5%8D%83%E4%BA%BA%E5%8E%BB%23&t=31&band_rank=7&Refer=top",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-16T21:19:11.289Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "weibo"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 65,
+      "ruleScore": 65,
+      "eventId": "ev-471a970c32"
+    },
+    {
+      "id": "fa2fb3e2d17c49ae",
+      "title": "特朗普罕见点名台湾地区领导人",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E7%BD%95%E8%A7%81%E7%82%B9%E5%90%8D%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E9%A2%86%E5%AF%BC%E4%BA%BA&sa=fyb_news",
       "image": "",
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-16T15:32:39.090Z",
+      "publishedAt": "2026-12-16T21:19:14.071Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "baidu",
@@ -229,7 +303,41 @@
       "translated": false,
       "score": 61,
       "ruleScore": 61,
-      "eventId": "ev-719b3316b6"
+      "eventId": "ev-c2e16d211c"
+    },
+    {
+      "id": "051c1b03345ba9e1",
+      "title": "周琦一番话，点破了国内好苗子被大面积埋没的真相",
+      "originalTitle": null,
+      "summary": "周琦一番话，点破了国内青训最核心短板，也让我终于懂了一个残忍的真相：一样的身高，为什么杜兰特能往全能锋线培养，而周琦在国内直接就定位成中锋。\n 最近周琦做客球圈赵探长专访，说的一段大实话，看完挺让人沉默。\n 没抱怨待遇，没扯场外争议，他直接点破了国内青训最拧巴的问题：各个梯队教练都背着实打实的成绩压力，第一要务是保饭碗。\n 要赢当下的球，就只会挑球员长处用，没人愿意花两三年慢慢补短板、赌年轻人的未来。\n 聊到这，再回头看周琦自己的职业生涯，网上那些高赞感慨一下就对上了。\n 不少人忘了，年少周琦根本不是传统站桩中锋：身高拔尖，运球、手感、移动灵活性在同身高里很罕见，能投能拉空间，本来就是现代篮球的好胚子。",
+      "url": "https://bbs.hupu.com/644629250.html",
+      "image": "",
+      "category": "twist",
+      "topicClass": "twist",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-16T21:19:11.425Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": true,
+      "translated": false,
+      "score": 72,
+      "ruleScore": 72,
+      "eventId": "ev-a0695f8f69"
     },
     {
       "id": "bb8f216ca412911f",
@@ -261,21 +369,21 @@
       },
       "reversal": true,
       "translated": false,
-      "score": 29,
-      "ruleScore": 29,
+      "score": 27,
+      "ruleScore": 27,
       "eventId": "ev-c586fa5d54"
     },
     {
-      "id": "6c0673ec2e7ef1d2",
-      "title": "Kim Kardashian issues groveling apology to Kourtney after Lemme founder’s $1B sale",
+      "id": "7477e1b94292f9cf",
+      "title": "Beyoncé set to perform with husband Jay-Z during Super Bowl 2027 halftime show: report",
       "originalTitle": null,
-      "summary": "The Skims founder previously bashed Kourtney for her lack of business ventures on \"Keeping Up With the Kardashians.\"",
-      "url": "https://pagesix.com/2026/12/16/celebrity-news/kim-kardashian-issues-groveling-apology-to-kourtney-after-lemme-founders-1b-sale/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fkim-kardashian-issues-groveling-apology-152340356.jpg?w%3D614",
+      "summary": "The power couple will reportedly take the stage together at SoFi Stadium in California on Valentine's Day.",
+      "url": "https://pagesix.com/2026/12/16/entertainment/beyonce-set-to-perform-with-husband-jay-z-during-super-bowl-2027-halftime-show/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fl-jay-z-perform-stage-152369412.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-16T15:26:42.000Z",
+      "publishedAt": "2026-12-16T20:59:13.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -293,23 +401,23 @@
         "label": "单源爆料",
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
-      "reversal": true,
+      "reversal": false,
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-d6726855bb"
+      "eventId": "ev-3aedbc2c02"
     },
     {
-      "id": "0c4bcfa82c17726d",
-      "title": "Timothy Busfield's Wife Melissa Gilbert Still Standing Behind Him Despite New Charges",
+      "id": "63ee3bb8eba753ee",
+      "title": "Michelle Obama Gets Schooled on Sex Toys by Daughters Malia and Sasha",
       "originalTitle": null,
-      "summary": "Timothy Busfield's actress wife Melissa Gilbert is standing behind the Hollywood director after prosecutors filed new child sex charges against him -- and his attorney is denying any wrongdoing.",
-      "url": "https://www.tmz.com/2026/12/16/timothy-busfield-family-support-amid-new-charges/",
+      "summary": "Michelle Obama is getting some buzzworthy bedroom advice from her daughters ... revealing Malia and Sasha have put her onto some sex toys.",
+      "url": "https://www.tmz.com/2026/12/16/michelle-obama-daughters-give-her-vibrator-advice/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-16T15:20:06.000Z",
+      "publishedAt": "2026-12-16T20:39:27.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -331,7 +439,7 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-2a78eebbcd"
+      "eventId": "ev-12e66ad1f8"
     }
   ]
 }
