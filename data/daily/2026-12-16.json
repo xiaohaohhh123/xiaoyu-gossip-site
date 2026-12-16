@@ -1,13 +1,13 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-15T16:53:46.281Z",
+  "generatedAt": "2026-12-16T00:37:05.277Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 268,
-    "afterFilter": 52,
-    "selected": 7,
-    "domesticSelected": 4,
-    "domesticRatio": 57,
+    "totalCollected": 267,
+    "afterFilter": 41,
+    "selected": 8,
+    "domesticSelected": 5,
+    "domesticRatio": 63,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 2925
+        "ms": 1627
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 903
+        "ms": 428
       },
       {
         "id": "weibo",
@@ -37,17 +37,17 @@
         "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 882
+        "ms": 562
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 10,
+        "count": 9,
         "error": null,
         "httpStatus": 200,
-        "ms": 563
+        "ms": 296
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 698
+        "ms": 448
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 934
+        "ms": 703
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 29,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 893
+        "ms": 1000
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1156
+        "ms": 683
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1223
+        "ms": 1273
       }
     ],
     "ai": {
@@ -109,25 +109,26 @@
   },
   "mustEat": [
     "d00786cd4f7298eb",
-    "b495aad8393f1533",
-    "57ea83cf368f6873"
+    "39bab6acaca8810a"
   ],
   "sections": {
     "life": [
       "b5f37db5136190b7"
     ],
     "romance": [
-      "b495aad8393f1533"
+      "99d072bc3596ff40"
     ],
     "oddity": [
-      "420bfa885555ac50"
+      "63ab1e39a09b017f"
     ],
-    "twist": [],
+    "twist": [
+      "051c1b03345ba9e1"
+    ],
     "entertainment": [],
     "overseas": [
-      "57ea83cf368f6873",
-      "fa6dbb20c837f216",
-      "14054f5854d970bd"
+      "39bab6acaca8810a",
+      "99d66325123b4e9e",
+      "3e813a75f035e71d"
     ]
   },
   "events": [],
@@ -142,7 +143,7 @@
       "category": "family",
       "topicClass": "family",
       "contentLevel": "story",
-      "publishedAt": "2026-12-15T16:53:39.281Z",
+      "publishedAt": "2026-12-16T00:36:58.818Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -167,50 +168,16 @@
       "eventId": "ev-8bb804f675"
     },
     {
-      "id": "b495aad8393f1533",
-      "title": "9月4日开始的故事，然后加入步行街",
+      "id": "39bab6acaca8810a",
+      "title": "King Bach Brings a 'Violent Night' to L.A.",
       "originalTitle": null,
-      "summary": "我同事9.5结婚，我一直想她去，她没有同意去\n 后面才知道9月4日开始某些人就一直想约她见面，然后9月5日，她放弃和我参加婚礼的机会，去和男的约会，当时跟我说是之前笔试班同学小聚。",
-      "url": "https://bbs.hupu.com/644642710.html",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-15T16:53:39.281Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 81,
-      "ruleScore": 81,
-      "eventId": "ev-07e6e21271"
-    },
-    {
-      "id": "57ea83cf368f6873",
-      "title": "A-List Models With Shredded Bods -- Guess Who!",
-      "originalTitle": null,
-      "summary": "This Beverly Hills babe puts in that work at the gym, can you guess who she is? Here are your hints: Before making a name for herself in the modeling world, she sat in the 'RHOBH' confessionals with her sister Delilah.",
-      "url": "https://www.tmz.com/2026/12/15/amelia-gray-hot-abs-picture/",
+      "summary": "King Bach went from ruling Vine with six-second videos to rubbing shoulders with Hollywood's biggest stars ... but his latest starring role came with a party bus and a few rounds of shotskis!",
+      "url": "https://www.tmz.com/2026/12/15/king-bach-hosts-tmz-tour/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-15T08:01:27.000Z",
+      "publishedAt": "2026-12-15T22:38:59.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -232,19 +199,19 @@
       "translated": false,
       "score": 2,
       "ruleScore": 2,
-      "eventId": "ev-4d141659b9"
+      "eventId": "ev-fbfa2460ee"
     },
     {
       "id": "b5f37db5136190b7",
       "title": "1米48妈妈带1米72女儿打针被当小孩",
       "originalTitle": null,
       "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%231%E7%B1%B348%E5%A6%88%E5%A6%88%E5%B8%A61%E7%B1%B372%E5%A5%B3%E5%84%BF%E6%89%93%E9%92%88%E8%A2%AB%E5%BD%93%E5%B0%8F%E5%AD%A9%23&t=31&band_rank=9&Refer=top",
+      "url": "https://s.weibo.com/weibo?q=%231%E7%B1%B348%E5%A6%88%E5%A6%88%E5%B8%A61%E7%B1%B372%E5%A5%B3%E5%84%BF%E6%89%93%E9%92%88%E8%A2%AB%E5%BD%93%E5%B0%8F%E5%AD%A9%23&t=31&band_rank=19&Refer=top",
       "image": "",
       "category": "family",
       "topicClass": "family",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-15T16:53:39.266Z",
+      "publishedAt": "2026-12-16T00:36:58.377Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "weibo",
@@ -269,16 +236,50 @@
       "eventId": "ev-f5a6c1ccf7"
     },
     {
-      "id": "420bfa885555ac50",
-      "title": "南京这事真的破防了！审计组本是去查贪腐的，结果查着查着，谁也没想到，竟然查出了一位大医精诚、人间圣手",
+      "id": "99d072bc3596ff40",
+      "title": "大家现在结婚都要求婚检了吗？",
       "originalTitle": null,
       "summary": "",
-      "url": "https://bbs.hupu.com/644636691.html",
+      "url": "https://bbs.hupu.com/644653986.html",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-16T00:36:58.818Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 65,
+      "ruleScore": 65,
+      "eventId": "ev-5bcaed9814"
+    },
+    {
+      "id": "63ab1e39a09b017f",
+      "title": "GPT-6_3_Astra：全网最离谱的",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644627985.html",
       "image": "",
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-15T16:53:39.281Z",
+      "publishedAt": "2026-12-16T00:36:58.818Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -300,19 +301,53 @@
       "translated": false,
       "score": 63,
       "ruleScore": 63,
-      "eventId": "ev-13980b04ca"
+      "eventId": "ev-67c06e417c"
     },
     {
-      "id": "fa6dbb20c837f216",
-      "title": "Justin Timberlake tried to ‘save’ ex Britney Spears, says Aubrey O’Day",
+      "id": "051c1b03345ba9e1",
+      "title": "周琦一番话，点破了国内好苗子被大面积埋没的真相",
       "originalTitle": null,
-      "summary": "The Danity Kane alum came to Timberlake's defense after watching the first two episode of his new docuseries, insisting he \"truly loved\" Spears.",
-      "url": "https://pagesix.com/2026/12/15/celebrity-news/justin-timberlake-tried-to-save-ex-britney-spears-aubrey-oday-says/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Faubrey-oday-seen-november-17-152248608.jpg",
+      "summary": "周琦一番话，点破了国内青训最核心短板，也让我终于懂了一个残忍的真相：一样的身高，为什么杜兰特能往全能锋线培养，而周琦在国内直接就定位成中锋。\n 最近周琦做客球圈赵探长专访，说的一段大实话，看完挺让人沉默。\n 没抱怨待遇，没扯场外争议，他直接点破了国内青训最拧巴的问题：各个梯队教练都背着实打实的成绩压力，第一要务是保饭碗。\n 要赢当下的球，就只会挑球员长处用，没人愿意花两三年慢慢补短板、赌年轻人的未来。\n 聊到这，再回头看周琦自己的职业生涯，网上那些高赞感慨一下就对上了。\n 不少人忘了，年少周琦根本不是传统站桩中锋：身高拔尖，运球、手感、移动灵活性在同身高里很罕见，能投能拉空间，本来就是现代篮球的好胚子。",
+      "url": "https://bbs.hupu.com/644629250.html",
+      "image": "",
+      "category": "twist",
+      "topicClass": "twist",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-16T00:36:58.818Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": true,
+      "translated": false,
+      "score": 72,
+      "ruleScore": 72,
+      "eventId": "ev-a0695f8f69"
+    },
+    {
+      "id": "99d66325123b4e9e",
+      "title": "Timothy Busfield hit with new child sex abuse charges — 2 months after judge dismissed previous case",
+      "originalTitle": null,
+      "summary": "Busfield and his wife, Melissa Gilbert, were recently spotted on a getaway in Palm Springs, California.",
+      "url": "https://pagesix.com/2026/12/15/celebrity-news/timothy-busfield-hit-with-new-child-sex-abuse-charges/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fbusfield-copy.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-15T16:46:41.000Z",
+      "publishedAt": "2026-12-16T00:17:45.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -334,19 +369,19 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-2e51e6020b"
+      "eventId": "ev-7a428431dd"
     },
     {
-      "id": "14054f5854d970bd",
-      "title": "‘I Play Rocky’ is released on streaming—Here’s where to watch at home",
+      "id": "3e813a75f035e71d",
+      "title": "Kanye West kneels before 10-foot AI version of wife Bianca Censori",
       "originalTitle": null,
-      "summary": "The famously tumultuous production of \"Rocky\" is documented in the new biopic.",
-      "url": "https://pagesix.com/2026/12/15/entertainment/heres-how-to-stream-i-play-rocky-at-home/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F152162951.jpg?quality%3D90%26strip%3Dall",
+      "summary": "\"You came, you knelt, you grinned the whole time,\" the bot told West.",
+      "url": "https://pagesix.com/2026/12/15/celebrity-news/kanye-west-kneels-before-10-foot-ai-version-of-wife-bianca-censori/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fbianca-censori-robot-wing-contemporary-152251722_a6e6c2.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-15T16:35:42.000Z",
+      "publishedAt": "2026-12-15T22:37:57.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -368,7 +403,7 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-88989cae26"
+      "eventId": "ev-ecd3c91c9e"
     }
   ]
 }
