@@ -1,13 +1,13 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T10:14:06.898Z",
+  "generatedAt": "2026-12-16T15:32:43.995Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 263,
-    "afterFilter": 47,
-    "selected": 7,
-    "domesticSelected": 4,
-    "domesticRatio": 57,
+    "totalCollected": 250,
+    "afterFilter": 44,
+    "selected": 6,
+    "domesticSelected": 3,
+    "domesticRatio": 50,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1764
+        "ms": 2149
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 706
+        "ms": 1102
       },
       {
         "id": "weibo",
@@ -37,17 +37,17 @@
         "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 608
+        "ms": 807
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 9,
+        "count": 5,
         "error": null,
         "httpStatus": 200,
-        "ms": 369
+        "ms": 688
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 441
+        "ms": 768
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 686
+        "ms": 968
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 29,
+        "count": 19,
         "error": null,
         "httpStatus": 200,
-        "ms": 677
+        "ms": 960
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 671
+        "ms": 1013
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1325
+        "ms": 1084
       }
     ],
     "ai": {
@@ -108,185 +108,116 @@
     "totalSources": 9
   },
   "mustEat": [
-    "99d072bc3596ff40",
-    "420bfa885555ac50",
-    "117affc4465ab566"
+    "22158a71419c7087",
+    "862a6d2b6d6cefdb"
   ],
   "sections": {
-    "life": [
-      "daae3021a020d2b4"
-    ],
+    "life": [],
     "romance": [],
     "oddity": [
-      "420bfa885555ac50"
+      "697372b6e1a5e86d"
     ],
     "twist": [],
-    "entertainment": [],
+    "entertainment": [
+      "bb8f216ca412911f"
+    ],
     "overseas": [
-      "e0f7f5729299ee10",
-      "3cd8ee12823b5fb0",
-      "728d2f5c41f51057"
+      "862a6d2b6d6cefdb",
+      "6c0673ec2e7ef1d2",
+      "0c4bcfa82c17726d"
     ]
   },
-  "events": [
-    {
-      "id": "ev-d932a0f277",
-      "title": "约基奇莫兰特冲突",
-      "sources": [
-        "weibo",
-        "baidu"
-      ],
-      "fact": {
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
-        "mediaCount": 0,
-        "platformCount": 2
-      },
-      "timeline": [
-        {
-          "at": "2026-12-16T10:13:59.297Z",
-          "title": "约基奇莫兰特冲突",
-          "source": "微博热搜",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%BA%A6%E5%9F%BA%E5%A5%87%E8%8E%AB%E5%85%B0%E7%89%B9%E5%86%B2%E7%AA%81%23&t=31&band_rank=8&Refer=top",
-          "kind": "platform"
-        },
-        {
-          "at": "2026-12-16T10:14:00.408Z",
-          "title": "莫兰特约基奇冲突",
-          "source": "百度热搜",
-          "url": "https://m.baidu.com/s?word=%E8%8E%AB%E5%85%B0%E7%89%B9%E7%BA%A6%E5%9F%BA%E5%A5%87%E5%86%B2%E7%AA%81&sa=fyb_news",
-          "kind": "platform"
-        }
-      ],
-      "itemId": "117affc4465ab566"
-    }
-  ],
+  "events": [],
   "items": [
     {
-      "id": "99d072bc3596ff40",
-      "title": "大家现在结婚都要求婚检了吗？",
+      "id": "22158a71419c7087",
+      "title": "四川乐山机场通航 游客可直抵世界文化与自然双重遗产地",
       "originalTitle": null,
-      "summary": "",
-      "url": "https://bbs.hupu.com/644653986.html",
+      "summary": "中新社四川乐山12月16日电 (袁牟知博)12月16日11时许，四川航空3U6237航班从浙江杭州飞抵四川乐山机场，乐山机场正式通航。对希望游览峨眉山—乐山大佛这一世界文化与自然双重遗产的旅客而言，多了一条直接的空中通道。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749972.shtml",
       "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-16T10:13:59.372Z",
-      "timeBasis": "fetch",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-16T12:50:40.000Z",
+      "timeBasis": "source",
       "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
       "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
         ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
       },
       "reversal": false,
       "translated": false,
-      "score": 65,
-      "ruleScore": 65,
-      "eventId": "ev-5bcaed9814"
+      "score": 79,
+      "ruleScore": 79,
+      "eventId": "ev-8020034014"
     },
     {
-      "id": "420bfa885555ac50",
-      "title": "南京这事真的破防了！审计组本是去查贪腐的，结果查着查着，谁也没想到，竟然查出了一位大医精诚、人间圣手",
+      "id": "862a6d2b6d6cefdb",
+      "title": "‘The Golden Life’ recap: Dorinda blasts Ramona’s ‘rude’ mic-snatching antics",
+      "originalTitle": null,
+      "summary": "VRT co-hosts Danny Murphy and Evan Real recap season 1, episode 9 of “The Golden Life.” Dorinda Medley admits to leaking Ramona Singer’s mic-snatching antics to Page Six.",
+      "url": "https://pagesix.com/video/the-golden-life-recap-dorinda-blasts-ramonas-rude-mic-snatching-antics/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2FGL-WP-THUMBS.png",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-16T15:27:51.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": true,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-beb20ef5c0"
+    },
+    {
+      "id": "697372b6e1a5e86d",
+      "title": "圆明园内出现罕见“冰蝴蝶”景观",
       "originalTitle": null,
       "summary": "",
-      "url": "https://bbs.hupu.com/644636691.html",
+      "url": "https://m.baidu.com/s?word=%E5%9C%86%E6%98%8E%E5%9B%AD%E5%86%85%E5%87%BA%E7%8E%B0%E7%BD%95%E8%A7%81%E2%80%9C%E5%86%B0%E8%9D%B4%E8%9D%B6%E2%80%9D%E6%99%AF%E8%A7%82&sa=fyb_news",
       "image": "",
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-16T10:13:59.372Z",
+      "publishedAt": "2026-12-16T15:32:39.090Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 63,
-      "ruleScore": 63,
-      "eventId": "ev-13980b04ca"
-    },
-    {
-      "id": "117affc4465ab566",
-      "title": "约基奇莫兰特冲突",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E7%BA%A6%E5%9F%BA%E5%A5%87%E8%8E%AB%E5%85%B0%E7%89%B9%E5%86%B2%E7%AA%81%23&t=31&band_rank=8&Refer=top",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "scene",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-16T10:13:59.297Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "weibo",
-      "sourceName": "微博热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://s.weibo.com/top/summary",
-      "fact": {
-        "platformCount": 2,
-        "platformSources": [
-          "weibo",
           "baidu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 62,
-      "ruleScore": 62,
-      "eventId": "ev-d932a0f277"
-    },
-    {
-      "id": "daae3021a020d2b4",
-      "title": "胡锡进被骂到删微博背后：普通老人真的在“空耗医保”吗？",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://bbs.hupu.com/644674152.html",
-      "image": "",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-16T10:13:59.372Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -298,19 +229,53 @@
       "translated": false,
       "score": 61,
       "ruleScore": 61,
-      "eventId": "ev-91049aff97"
+      "eventId": "ev-719b3316b6"
     },
     {
-      "id": "e0f7f5729299ee10",
-      "title": "Emily Blunt addresses Christopher Nolan’s wild claim she told him to ‘shut up’ on ‘Oppenheimer’ set",
+      "id": "bb8f216ca412911f",
+      "title": "西北网络辟谣联盟在西安启动",
       "originalTitle": null,
-      "summary": "The \"Devil Wears Prada\" star gave her version of events while filming an intense scene opposite Cillian Murphy.",
-      "url": "https://pagesix.com/2026/12/15/entertainment/emily-blunt-addresses-christopher-nolans-wild-claim-she-told-him-to-shut-up-on-oppenheimer-set/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fchristopher-nolan-emily-blunt-81st-150736422_c70fa2.jpg?w%3D682",
+      "summary": "中新网西安12月16日电 (梅镱泷 杨璐新)2026“e起辟谣 清朗有我”网络辟谣沙龙(第四季)暨“金石为鉴·陕青同行”主题活动16日在西安举行。活动现场，来自陕西、甘肃、青海、宁夏、新疆五省区的15家媒体代表携手启动了西北网络辟谣联盟。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749986.shtml",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-16T13:02:09.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": true,
+      "translated": false,
+      "score": 29,
+      "ruleScore": 29,
+      "eventId": "ev-c586fa5d54"
+    },
+    {
+      "id": "6c0673ec2e7ef1d2",
+      "title": "Kim Kardashian issues groveling apology to Kourtney after Lemme founder’s $1B sale",
+      "originalTitle": null,
+      "summary": "The Skims founder previously bashed Kourtney for her lack of business ventures on \"Keeping Up With the Kardashians.\"",
+      "url": "https://pagesix.com/2026/12/16/celebrity-news/kim-kardashian-issues-groveling-apology-to-kourtney-after-lemme-founders-1b-sale/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fkim-kardashian-issues-groveling-apology-152340356.jpg?w%3D614",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-16T02:35:27.000Z",
+      "publishedAt": "2026-12-16T15:26:42.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -328,57 +293,23 @@
         "label": "单源爆料",
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
-      "reversal": false,
+      "reversal": true,
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-2dc889bd53"
+      "eventId": "ev-d6726855bb"
     },
     {
-      "id": "3cd8ee12823b5fb0",
-      "title": "Taylor Swift takes major step toward winning her first Oscar for ‘Toy Story 5’ song",
+      "id": "0c4bcfa82c17726d",
+      "title": "Timothy Busfield's Wife Melissa Gilbert Still Standing Behind Him Despite New Charges",
       "originalTitle": null,
-      "summary": "The hitmaker's \"I Knew It, I Knew You\" track was named on the shortlist for the 2027 Oscars.",
-      "url": "https://pagesix.com/2026/12/15/entertainment/taylor-swift-takes-major-step-toward-winning-her-first-oscar-for-toy-story-5-song/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Feditorial-use-no-standalone-publication-148967924.jpg?w%3D686",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-16T01:36:52.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-c1458e0b44"
-    },
-    {
-      "id": "728d2f5c41f51057",
-      "title": "Georgia Couple Deletes Disney World GoFundMe After Backlash Over Vacation Fundraiser",
-      "originalTitle": null,
-      "summary": "A Georgia couple is pulling the plug on their Disney World crowdfunding venture after getting slammed online for asking strangers to help pay for their vacation ... TMZ has learned. Sources tell TMZ ...",
-      "url": "https://www.tmz.com/2026/12/15/georgia-couple-deletes-disney-trip-gofundme/",
+      "summary": "Timothy Busfield's actress wife Melissa Gilbert is standing behind the Hollywood director after prosecutors filed new child sex charges against him -- and his attorney is denying any wrongdoing.",
+      "url": "https://www.tmz.com/2026/12/16/timothy-busfield-family-support-amid-new-charges/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-15T20:09:16.000Z",
+      "publishedAt": "2026-12-16T15:20:06.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -396,11 +327,11 @@
         "label": "单源爆料",
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
-      "reversal": true,
+      "reversal": false,
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-5f6143e5c2"
+      "eventId": "ev-2a78eebbcd"
     }
   ]
 }
