@@ -1,13 +1,13 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T00:37:05.277Z",
+  "generatedAt": "2026-12-16T06:03:37.003Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 267,
-    "afterFilter": 41,
-    "selected": 8,
-    "domesticSelected": 5,
-    "domesticRatio": 63,
+    "totalCollected": 255,
+    "afterFilter": 37,
+    "selected": 7,
+    "domesticSelected": 4,
+    "domesticRatio": 57,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1627
+        "ms": 1293
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 428
+        "ms": 710
       },
       {
         "id": "weibo",
@@ -37,7 +37,7 @@
         "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 562
+        "ms": 690
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 9,
         "error": null,
         "httpStatus": 200,
-        "ms": 296
+        "ms": 534
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 448
+        "ms": 578
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 703
+        "ms": 792
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 18,
         "error": null,
         "httpStatus": 200,
-        "ms": 1000
+        "ms": 751
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 683
+        "ms": 753
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1273
+        "ms": 850
       }
     ],
     "ai": {
@@ -108,42 +108,109 @@
     "totalSources": 9
   },
   "mustEat": [
-    "d00786cd4f7298eb",
-    "39bab6acaca8810a"
+    "289eeb96adc13e84",
+    "b7c063bf4ac8da1b",
+    "64fb01e96a68afda"
   ],
   "sections": {
     "life": [
-      "b5f37db5136190b7"
+      "b7c063bf4ac8da1b"
     ],
-    "romance": [
-      "99d072bc3596ff40"
-    ],
+    "romance": [],
     "oddity": [
-      "63ab1e39a09b017f"
+      "64fb01e96a68afda"
     ],
-    "twist": [
-      "051c1b03345ba9e1"
+    "twist": [],
+    "entertainment": [
+      "b513e7551f55a975"
     ],
-    "entertainment": [],
     "overseas": [
-      "39bab6acaca8810a",
-      "99d66325123b4e9e",
-      "3e813a75f035e71d"
+      "e0f7f5729299ee10",
+      "3cd8ee12823b5fb0",
+      "14da5aa820805b34"
     ]
   },
   "events": [],
   "items": [
     {
-      "id": "d00786cd4f7298eb",
-      "title": "53岁单亲妈妈靠性服务工作供养三个女儿读完硕博，结果在某次服务中因价格没谈拢被嫖客杀害。",
+      "id": "289eeb96adc13e84",
+      "title": "毛阿敏替井柏然“官宣”结婚",
       "originalTitle": null,
-      "summary": "单亲母亲李芳53岁还在从事性交易。\n 两人约定50元交易，因为超时，李芳要求加价到150，发生争吵后被凶手杀害。\n 三个女儿从小就知道母亲做这一行，母亲以此收入供她们读书成家。\n 大姐：211 硕士、已成家\n 二姐：985 硕士、已成家\n 小妹：211 在读博士\n 工作后，大姐还会向母亲借钱。\n 小女儿读博也在问母亲要生活费。\n 大女儿说，成家后母亲也极少去她们的小家过夜，即便很疲累，休息时，肢体也不会很舒展，“就侧躺在床的边缘”。\n 三个女儿商量帮母亲找工作，以及给钱养老，后面都不了了之。",
-      "url": "https://bbs.hupu.com/644641842.html",
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E6%AF%9B%E9%98%BF%E6%95%8F%E6%9B%BF%E4%BA%95%E6%9F%8F%E7%84%B6%E2%80%9C%E5%AE%98%E5%AE%A3%E2%80%9D%E7%BB%93%E5%A9%9A&sa=fyb_news",
       "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-16T06:03:32.121Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-77a4e9f3bb"
+    },
+    {
+      "id": "b7c063bf4ac8da1b",
+      "title": "老人帮继子还赌债上百万遭辱骂",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7719454121670984242/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719454121670984242%22%2C%22hot_board_impr_id%22%3A%2220261216140331980C166E54712679F74A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%80%81%E4%BA%BA%E5%B8%AE%E7%BB%A7%E5%AD%90%E8%BF%98%E8%B5%8C%E5%80%BA%E4%B8%8A%E7%99%BE%E4%B8%87%E9%81%AD%E8%BE%B1%E9%AA%82%22%7D&rank=&style_id=40132&topic_id=7719454121670984242",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/fcf2266391c94b61af24258c92fc37ea~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1799971200&x-signature=Oqxv9jOL7MpipnPEu5%2BNg7NV6ZE%3D",
       "category": "family",
       "topicClass": "family",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-16T00:36:58.818Z",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-16T06:03:31.575Z",
+      "timeBasis": "fetch",
+      "heat": 311316,
+      "sourceId": "toutiao",
+      "sourceName": "今日头条·热榜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.toutiao.com/",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "toutiao"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 59,
+      "ruleScore": 59,
+      "eventId": "ev-ead7d79f4a"
+    },
+    {
+      "id": "64fb01e96a68afda",
+      "title": "男主称自己每月花 10 万元养着女大学生，后来因为资金紧张，转账晚了几天。没想到女学生居然跟别人约会，男主一气之下跑到学校找她对质。",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644680686.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-16T06:03:31.622Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -163,21 +230,123 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 88,
-      "ruleScore": 88,
-      "eventId": "ev-8bb804f675"
+      "score": 59,
+      "ruleScore": 59,
+      "eventId": "ev-aaee6db188"
     },
     {
-      "id": "39bab6acaca8810a",
-      "title": "King Bach Brings a 'Violent Night' to L.A.",
+      "id": "b513e7551f55a975",
+      "title": "对“雪中表演”要关心更要尊重",
       "originalTitle": null,
-      "summary": "King Bach went from ruling Vine with six-second videos to rubbing shoulders with Hollywood's biggest stars ... but his latest starring role came with a party bus and a few rounds of shotskis!",
-      "url": "https://www.tmz.com/2026/12/15/king-bach-hosts-tmz-tour/",
+      "summary": "近日，有网友发布在河南洛邑古城观看“天女散花飞天秀”的视频。画面显示，漫天风雪下，身穿轻薄流苏连衣裙的演员在空中撒下“花瓣”。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749504.shtml",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-16T03:26:53.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 25,
+      "ruleScore": 25,
+      "eventId": "ev-488cc2c835"
+    },
+    {
+      "id": "e0f7f5729299ee10",
+      "title": "Emily Blunt addresses Christopher Nolan’s wild claim she told him to ‘shut up’ on ‘Oppenheimer’ set",
+      "originalTitle": null,
+      "summary": "The \"Devil Wears Prada\" star gave her version of events while filming an intense scene opposite Cillian Murphy.",
+      "url": "https://pagesix.com/2026/12/15/entertainment/emily-blunt-addresses-christopher-nolans-wild-claim-she-told-him-to-shut-up-on-oppenheimer-set/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fchristopher-nolan-emily-blunt-81st-150736422_c70fa2.jpg?w%3D682",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-16T02:35:27.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-2dc889bd53"
+    },
+    {
+      "id": "3cd8ee12823b5fb0",
+      "title": "Taylor Swift takes major step toward winning her first Oscar for ‘Toy Story 5’ song",
+      "originalTitle": null,
+      "summary": "The hitmaker's \"I Knew It, I Knew You\" track was named on the shortlist for the 2027 Oscars.",
+      "url": "https://pagesix.com/2026/12/15/entertainment/taylor-swift-takes-major-step-toward-winning-her-first-oscar-for-toy-story-5-song/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Feditorial-use-no-standalone-publication-148967924.jpg?w%3D686",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-16T01:36:52.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-c1458e0b44"
+    },
+    {
+      "id": "14da5aa820805b34",
+      "title": "Jensen Huang Had Sex With Multiple Foreign Nationals, Report",
+      "originalTitle": null,
+      "summary": "Jensen Huang got up close and personal with more than just one foreign national, despite testimony which seemed to indicate the contrary ... according to a new report.",
+      "url": "https://www.tmz.com/2026/12/15/jensen-huang-had-sex-with-more-multiple-foreign-nationals-report/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-15T22:38:59.000Z",
+      "publishedAt": "2026-12-16T02:04:14.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -197,213 +366,9 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 2,
-      "ruleScore": 2,
-      "eventId": "ev-fbfa2460ee"
-    },
-    {
-      "id": "b5f37db5136190b7",
-      "title": "1米48妈妈带1米72女儿打针被当小孩",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%231%E7%B1%B348%E5%A6%88%E5%A6%88%E5%B8%A61%E7%B1%B372%E5%A5%B3%E5%84%BF%E6%89%93%E9%92%88%E8%A2%AB%E5%BD%93%E5%B0%8F%E5%AD%A9%23&t=31&band_rank=19&Refer=top",
-      "image": "",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-16T00:36:58.377Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "weibo",
-      "sourceName": "微博热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://s.weibo.com/top/summary",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "weibo"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 61,
-      "ruleScore": 61,
-      "eventId": "ev-f5a6c1ccf7"
-    },
-    {
-      "id": "99d072bc3596ff40",
-      "title": "大家现在结婚都要求婚检了吗？",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://bbs.hupu.com/644653986.html",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-16T00:36:58.818Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 65,
-      "ruleScore": 65,
-      "eventId": "ev-5bcaed9814"
-    },
-    {
-      "id": "63ab1e39a09b017f",
-      "title": "GPT-6_3_Astra：全网最离谱的",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://bbs.hupu.com/644627985.html",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-16T00:36:58.818Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 63,
-      "ruleScore": 63,
-      "eventId": "ev-67c06e417c"
-    },
-    {
-      "id": "051c1b03345ba9e1",
-      "title": "周琦一番话，点破了国内好苗子被大面积埋没的真相",
-      "originalTitle": null,
-      "summary": "周琦一番话，点破了国内青训最核心短板，也让我终于懂了一个残忍的真相：一样的身高，为什么杜兰特能往全能锋线培养，而周琦在国内直接就定位成中锋。\n 最近周琦做客球圈赵探长专访，说的一段大实话，看完挺让人沉默。\n 没抱怨待遇，没扯场外争议，他直接点破了国内青训最拧巴的问题：各个梯队教练都背着实打实的成绩压力，第一要务是保饭碗。\n 要赢当下的球，就只会挑球员长处用，没人愿意花两三年慢慢补短板、赌年轻人的未来。\n 聊到这，再回头看周琦自己的职业生涯，网上那些高赞感慨一下就对上了。\n 不少人忘了，年少周琦根本不是传统站桩中锋：身高拔尖，运球、手感、移动灵活性在同身高里很罕见，能投能拉空间，本来就是现代篮球的好胚子。",
-      "url": "https://bbs.hupu.com/644629250.html",
-      "image": "",
-      "category": "twist",
-      "topicClass": "twist",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-16T00:36:58.818Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": true,
-      "translated": false,
-      "score": 72,
-      "ruleScore": 72,
-      "eventId": "ev-a0695f8f69"
-    },
-    {
-      "id": "99d66325123b4e9e",
-      "title": "Timothy Busfield hit with new child sex abuse charges — 2 months after judge dismissed previous case",
-      "originalTitle": null,
-      "summary": "Busfield and his wife, Melissa Gilbert, were recently spotted on a getaway in Palm Springs, California.",
-      "url": "https://pagesix.com/2026/12/15/celebrity-news/timothy-busfield-hit-with-new-child-sex-abuse-charges/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fbusfield-copy.jpg",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-16T00:17:45.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-7a428431dd"
-    },
-    {
-      "id": "3e813a75f035e71d",
-      "title": "Kanye West kneels before 10-foot AI version of wife Bianca Censori",
-      "originalTitle": null,
-      "summary": "\"You came, you knelt, you grinned the whole time,\" the bot told West.",
-      "url": "https://pagesix.com/2026/12/15/celebrity-news/kanye-west-kneels-before-10-foot-ai-version-of-wife-bianca-censori/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fbianca-censori-robot-wing-contemporary-152251722_a6e6c2.jpg",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-15T22:37:57.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-ecd3c91c9e"
+      "eventId": "ev-c856263b56"
     }
   ]
 }
