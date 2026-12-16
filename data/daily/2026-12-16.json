@@ -1,10 +1,10 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T06:03:37.003Z",
+  "generatedAt": "2026-12-16T10:14:06.898Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 255,
-    "afterFilter": 37,
+    "totalCollected": 263,
+    "afterFilter": 47,
     "selected": 7,
     "domesticSelected": 4,
     "domesticRatio": 57,
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1293
+        "ms": 1764
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 710
+        "ms": 706
       },
       {
         "id": "weibo",
@@ -37,7 +37,7 @@
         "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 690
+        "ms": 608
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 9,
         "error": null,
         "httpStatus": 200,
-        "ms": 534
+        "ms": 369
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 578
+        "ms": 441
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 792
+        "ms": 686
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 18,
+        "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 751
+        "ms": 677
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 753
+        "ms": 671
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 850
+        "ms": 1325
       }
     ],
     "ai": {
@@ -108,109 +108,72 @@
     "totalSources": 9
   },
   "mustEat": [
-    "289eeb96adc13e84",
-    "b7c063bf4ac8da1b",
-    "64fb01e96a68afda"
+    "99d072bc3596ff40",
+    "420bfa885555ac50",
+    "117affc4465ab566"
   ],
   "sections": {
     "life": [
-      "b7c063bf4ac8da1b"
+      "daae3021a020d2b4"
     ],
     "romance": [],
     "oddity": [
-      "64fb01e96a68afda"
+      "420bfa885555ac50"
     ],
     "twist": [],
-    "entertainment": [
-      "b513e7551f55a975"
-    ],
+    "entertainment": [],
     "overseas": [
       "e0f7f5729299ee10",
       "3cd8ee12823b5fb0",
-      "14da5aa820805b34"
+      "728d2f5c41f51057"
     ]
   },
-  "events": [],
+  "events": [
+    {
+      "id": "ev-d932a0f277",
+      "title": "约基奇莫兰特冲突",
+      "sources": [
+        "weibo",
+        "baidu"
+      ],
+      "fact": {
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
+        "mediaCount": 0,
+        "platformCount": 2
+      },
+      "timeline": [
+        {
+          "at": "2026-12-16T10:13:59.297Z",
+          "title": "约基奇莫兰特冲突",
+          "source": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BA%A6%E5%9F%BA%E5%A5%87%E8%8E%AB%E5%85%B0%E7%89%B9%E5%86%B2%E7%AA%81%23&t=31&band_rank=8&Refer=top",
+          "kind": "platform"
+        },
+        {
+          "at": "2026-12-16T10:14:00.408Z",
+          "title": "莫兰特约基奇冲突",
+          "source": "百度热搜",
+          "url": "https://m.baidu.com/s?word=%E8%8E%AB%E5%85%B0%E7%89%B9%E7%BA%A6%E5%9F%BA%E5%A5%87%E5%86%B2%E7%AA%81&sa=fyb_news",
+          "kind": "platform"
+        }
+      ],
+      "itemId": "117affc4465ab566"
+    }
+  ],
   "items": [
     {
-      "id": "289eeb96adc13e84",
-      "title": "毛阿敏替井柏然“官宣”结婚",
+      "id": "99d072bc3596ff40",
+      "title": "大家现在结婚都要求婚检了吗？",
       "originalTitle": null,
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E6%AF%9B%E9%98%BF%E6%95%8F%E6%9B%BF%E4%BA%95%E6%9F%8F%E7%84%B6%E2%80%9C%E5%AE%98%E5%AE%A3%E2%80%9D%E7%BB%93%E5%A9%9A&sa=fyb_news",
+      "url": "https://bbs.hupu.com/644653986.html",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-16T06:03:32.121Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "baidu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 63,
-      "ruleScore": 63,
-      "eventId": "ev-77a4e9f3bb"
-    },
-    {
-      "id": "b7c063bf4ac8da1b",
-      "title": "老人帮继子还赌债上百万遭辱骂",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7719454121670984242/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719454121670984242%22%2C%22hot_board_impr_id%22%3A%2220261216140331980C166E54712679F74A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%80%81%E4%BA%BA%E5%B8%AE%E7%BB%A7%E5%AD%90%E8%BF%98%E8%B5%8C%E5%80%BA%E4%B8%8A%E7%99%BE%E4%B8%87%E9%81%AD%E8%BE%B1%E9%AA%82%22%7D&rank=&style_id=40132&topic_id=7719454121670984242",
-      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/fcf2266391c94b61af24258c92fc37ea~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1799971200&x-signature=Oqxv9jOL7MpipnPEu5%2BNg7NV6ZE%3D",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-16T06:03:31.575Z",
-      "timeBasis": "fetch",
-      "heat": 311316,
-      "sourceId": "toutiao",
-      "sourceName": "今日头条·热榜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.toutiao.com/",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "toutiao"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 59,
-      "ruleScore": 59,
-      "eventId": "ev-ead7d79f4a"
-    },
-    {
-      "id": "64fb01e96a68afda",
-      "title": "男主称自己每月花 10 万元养着女大学生，后来因为资金紧张，转账晚了几天。没想到女学生居然跟别人约会，男主一气之下跑到学校找她对质。",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://bbs.hupu.com/644680686.html",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-16T06:03:31.622Z",
+      "publishedAt": "2026-12-16T10:13:59.372Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -230,43 +193,112 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 59,
-      "ruleScore": 59,
-      "eventId": "ev-aaee6db188"
+      "score": 65,
+      "ruleScore": 65,
+      "eventId": "ev-5bcaed9814"
     },
     {
-      "id": "b513e7551f55a975",
-      "title": "对“雪中表演”要关心更要尊重",
+      "id": "420bfa885555ac50",
+      "title": "南京这事真的破防了！审计组本是去查贪腐的，结果查着查着，谁也没想到，竟然查出了一位大医精诚、人间圣手",
       "originalTitle": null,
-      "summary": "近日，有网友发布在河南洛邑古城观看“天女散花飞天秀”的视频。画面显示，漫天风雪下，身穿轻薄流苏连衣裙的演员在空中撒下“花瓣”。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749504.shtml",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644636691.html",
       "image": "",
-      "category": "entertainment",
-      "topicClass": "entertainment",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-16T03:26:53.000Z",
-      "timeBasis": "source",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-16T10:13:59.372Z",
+      "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
       "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
         ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
       },
       "reversal": false,
       "translated": false,
-      "score": 25,
-      "ruleScore": 25,
-      "eventId": "ev-488cc2c835"
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-13980b04ca"
+    },
+    {
+      "id": "117affc4465ab566",
+      "title": "约基奇莫兰特冲突",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BA%A6%E5%9F%BA%E5%A5%87%E8%8E%AB%E5%85%B0%E7%89%B9%E5%86%B2%E7%AA%81%23&t=31&band_rank=8&Refer=top",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "scene",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-16T10:13:59.297Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 2,
+        "platformSources": [
+          "weibo",
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 62,
+      "ruleScore": 62,
+      "eventId": "ev-d932a0f277"
+    },
+    {
+      "id": "daae3021a020d2b4",
+      "title": "胡锡进被骂到删微博背后：普通老人真的在“空耗医保”吗？",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644674152.html",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-16T10:13:59.372Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-91049aff97"
     },
     {
       "id": "e0f7f5729299ee10",
@@ -337,16 +369,16 @@
       "eventId": "ev-c1458e0b44"
     },
     {
-      "id": "14da5aa820805b34",
-      "title": "Jensen Huang Had Sex With Multiple Foreign Nationals, Report",
+      "id": "728d2f5c41f51057",
+      "title": "Georgia Couple Deletes Disney World GoFundMe After Backlash Over Vacation Fundraiser",
       "originalTitle": null,
-      "summary": "Jensen Huang got up close and personal with more than just one foreign national, despite testimony which seemed to indicate the contrary ... according to a new report.",
-      "url": "https://www.tmz.com/2026/12/15/jensen-huang-had-sex-with-more-multiple-foreign-nationals-report/",
+      "summary": "A Georgia couple is pulling the plug on their Disney World crowdfunding venture after getting slammed online for asking strangers to help pay for their vacation ... TMZ has learned. Sources tell TMZ ...",
+      "url": "https://www.tmz.com/2026/12/15/georgia-couple-deletes-disney-trip-gofundme/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-16T02:04:14.000Z",
+      "publishedAt": "2026-12-15T20:09:16.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -364,11 +396,11 @@
         "label": "单源爆料",
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
-      "reversal": false,
+      "reversal": true,
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-c856263b56"
+      "eventId": "ev-5f6143e5c2"
     }
   ]
 }
