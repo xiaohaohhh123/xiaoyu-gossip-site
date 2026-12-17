@@ -1,13 +1,13 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-16T21:19:19.498Z",
+  "generatedAt": "2026-12-17T03:21:56.503Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 263,
-    "afterFilter": 37,
-    "selected": 9,
-    "domesticSelected": 6,
-    "domesticRatio": 67,
+    "totalCollected": 257,
+    "afterFilter": 40,
+    "selected": 8,
+    "domesticSelected": 5,
+    "domesticRatio": 63,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 3386
+        "ms": 2042
       },
       {
         "id": "toutiao",
@@ -27,27 +27,27 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 596
+        "ms": 783
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 29,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 578
+        "ms": 666
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 9,
+        "count": 8,
         "error": null,
         "httpStatus": 200,
-        "ms": 316
+        "ms": 393
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 489
+        "ms": 495
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 767
+        "ms": 755
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 710
+        "ms": 1588
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 713
+        "ms": 760
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1335
+        "ms": 1332
       }
     ],
     "ai": {
@@ -108,44 +108,76 @@
     "totalSources": 9
   },
   "mustEat": [
-    "22158a71419c7087",
-    "57b165410c5524f6"
+    "3d3d185d6eec2bc0",
+    "6691e257f901c52f",
+    "3d9e80d11ae2e43e"
   ],
   "sections": {
-    "life": [
-      "daae3021a020d2b4"
-    ],
+    "life": [],
     "romance": [
-      "770011475d46cc26"
+      "6058deae6fadc978"
     ],
     "oddity": [
-      "fa2fb3e2d17c49ae"
+      "6691e257f901c52f",
+      "41ae8129183fa706"
     ],
-    "twist": [
-      "051c1b03345ba9e1"
-    ],
+    "twist": [],
     "entertainment": [
       "bb8f216ca412911f"
     ],
     "overseas": [
-      "57b165410c5524f6",
-      "7477e1b94292f9cf",
-      "63ee3bb8eba753ee"
+      "3d9e80d11ae2e43e",
+      "6e69e3ac4deb8b66",
+      "3d30aa394d6c59ed"
     ]
   },
   "events": [],
   "items": [
     {
-      "id": "22158a71419c7087",
-      "title": "四川乐山机场通航 游客可直抵世界文化与自然双重遗产地",
+      "id": "3d3d185d6eec2bc0",
+      "title": "外国网友，中国国内全部AI算力：约150万B300算力当量。这还不到OpenAI一家的算力！",
       "originalTitle": null,
-      "summary": "中新社四川乐山12月16日电 (袁牟知博)12月16日11时许，四川航空3U6237航班从浙江杭州飞抵四川乐山机场，乐山机场正式通航。对希望游览峨眉山—乐山大佛这一世界文化与自然双重遗产的旅客而言，多了一条直接的空中通道。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749972.shtml",
+      "summary": "但最让我震惊的是：\n DeepSeek的算力大约只有OpenAI的1/50。但它依然能打造世界级的AI模型。中国搞AI的人，真的强得离谱。\n \n 中国这些人才真的厉害，不过2027我们会快速增加算力。 ​​​",
+      "url": "https://bbs.hupu.com/644682046.html",
       "image": "",
-      "category": "family",
-      "topicClass": "family",
+      "category": "oddity",
+      "topicClass": "oddity",
       "contentLevel": "story",
-      "publishedAt": "2026-12-16T12:50:40.000Z",
+      "publishedAt": "2026-12-17T03:21:49.393Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 80,
+      "ruleScore": 80,
+      "eventId": "ev-111f8f1d13"
+    },
+    {
+      "id": "6691e257f901c52f",
+      "title": "陪诊代办发生纠纷，侵权责任如何承担？",
+      "originalTitle": null,
+      "summary": "近年来，面对患者异地求医、陪伴就医的现实需求，陪诊代办服务逐渐兴起，服务范围涵盖代约挂号、陪诊陪检、送取报告、代办问诊等，为患者提供了便利。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750082.shtml",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "scene",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-16T23:46:38.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "chinanews-society",
@@ -165,33 +197,33 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 77,
-      "ruleScore": 77,
-      "eventId": "ev-8020034014"
+      "score": 74,
+      "ruleScore": 74,
+      "eventId": "ev-d233fe4c54"
     },
     {
-      "id": "57b165410c5524f6",
-      "title": "Karlie Kloss gives a closer look at her maroon lace dress for Taylor Swift’s star-studded 37th birthday party",
+      "id": "3d9e80d11ae2e43e",
+      "title": "'Love Island' Guess The Christmas Kiddo!",
       "originalTitle": null,
-      "summary": "The model was one of many A-list guests at the Grammy winner's intimate dinner party.",
-      "url": "https://pagesix.com/2026/12/16/style/karlie-kloss-gives-a-closer-look-at-her-outfit-for-taylor-swifts-star-studded-37th-birthday-party/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fkarlie-kloss-instagram-story-dec-152354768.jpg?w%3D576",
+      "summary": "This Christmas kid is best known for her \"Love Island\" appearance back in 2019, as well as runnin' it on \"Dancing with the Stars,\" but before she hit the TV screens, she was just pushing her mini-baby stroller in Ireland…",
+      "url": "https://www.tmz.com/2026/12/16/maura-higgins-cute-christmas-photo-game/",
+      "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-16T21:07:08.000Z",
+      "publishedAt": "2026-12-16T22:00:15.000Z",
       "timeBasis": "source",
       "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
       "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
+      "sourceHomepage": "https://www.tmz.com/",
       "fact": {
         "platformCount": 0,
         "platformSources": [],
         "mediaCount": 1,
         "mediaDomains": [
-          "pagesix.com"
+          "tmz.com"
         ],
         "key": "tabloid",
         "label": "单源爆料",
@@ -199,89 +231,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-39b8a5c28a"
+      "score": 3,
+      "ruleScore": 3,
+      "eventId": "ev-5b723f1046"
     },
     {
-      "id": "daae3021a020d2b4",
-      "title": "胡锡进被骂到删微博背后：普通老人真的在“空耗医保”吗？",
+      "id": "6058deae6fadc978",
+      "title": "邯郸七旬男子相亲打伤女方致骨折",
       "originalTitle": null,
       "summary": "",
-      "url": "https://bbs.hupu.com/644674152.html",
-      "image": "",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-16T21:19:11.425Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 61,
-      "ruleScore": 61,
-      "eventId": "ev-91049aff97"
-    },
-    {
-      "id": "770011475d46cc26",
-      "title": "向太透露霍启山娜然婚礼有几千人去",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%90%91%E5%A4%AA%E9%80%8F%E9%9C%B2%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%A4%BC%E6%9C%89%E5%87%A0%E5%8D%83%E4%BA%BA%E5%8E%BB%23&t=31&band_rank=7&Refer=top",
+      "url": "https://m.baidu.com/s?word=%E9%82%AF%E9%83%B8%E4%B8%83%E6%97%AC%E7%94%B7%E5%AD%90%E7%9B%B8%E4%BA%B2%E6%89%93%E4%BC%A4%E5%A5%B3%E6%96%B9%E8%87%B4%E9%AA%A8%E6%8A%98&sa=fyb_news",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-16T21:19:11.289Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "weibo",
-      "sourceName": "微博热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://s.weibo.com/top/summary",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "weibo"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 65,
-      "ruleScore": 65,
-      "eventId": "ev-471a970c32"
-    },
-    {
-      "id": "fa2fb3e2d17c49ae",
-      "title": "特朗普罕见点名台湾地区领导人",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E7%BD%95%E8%A7%81%E7%82%B9%E5%90%8D%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E9%A2%86%E5%AF%BC%E4%BA%BA&sa=fyb_news",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-16T21:19:14.071Z",
+      "publishedAt": "2026-12-17T03:21:49.731Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "baidu",
@@ -301,31 +265,31 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 61,
-      "ruleScore": 61,
-      "eventId": "ev-c2e16d211c"
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-e82525182b"
     },
     {
-      "id": "051c1b03345ba9e1",
-      "title": "周琦一番话，点破了国内好苗子被大面积埋没的真相",
+      "id": "41ae8129183fa706",
+      "title": "圆明园出现罕见冰蝴蝶景观",
       "originalTitle": null,
-      "summary": "周琦一番话，点破了国内青训最核心短板，也让我终于懂了一个残忍的真相：一样的身高，为什么杜兰特能往全能锋线培养，而周琦在国内直接就定位成中锋。\n 最近周琦做客球圈赵探长专访，说的一段大实话，看完挺让人沉默。\n 没抱怨待遇，没扯场外争议，他直接点破了国内青训最拧巴的问题：各个梯队教练都背着实打实的成绩压力，第一要务是保饭碗。\n 要赢当下的球，就只会挑球员长处用，没人愿意花两三年慢慢补短板、赌年轻人的未来。\n 聊到这，再回头看周琦自己的职业生涯，网上那些高赞感慨一下就对上了。\n 不少人忘了，年少周琦根本不是传统站桩中锋：身高拔尖，运球、手感、移动灵活性在同身高里很罕见，能投能拉空间，本来就是现代篮球的好胚子。",
-      "url": "https://bbs.hupu.com/644629250.html",
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%9C%86%E6%98%8E%E5%9B%AD%E5%87%BA%E7%8E%B0%E7%BD%95%E8%A7%81%E5%86%B0%E8%9D%B4%E8%9D%B6%E6%99%AF%E8%A7%82%23&t=31&band_rank=18&Refer=top",
       "image": "",
-      "category": "twist",
-      "topicClass": "twist",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-16T21:19:11.425Z",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-17T03:21:48.461Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "hupu"
+          "weibo"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -333,11 +297,11 @@
         "label": "平台热榜",
         "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
       },
-      "reversal": true,
+      "reversal": false,
       "translated": false,
-      "score": 72,
-      "ruleScore": 72,
-      "eventId": "ev-a0695f8f69"
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-8fb65b77f6"
     },
     {
       "id": "bb8f216ca412911f",
@@ -369,21 +333,55 @@
       },
       "reversal": true,
       "translated": false,
-      "score": 27,
-      "ruleScore": 27,
+      "score": 25,
+      "ruleScore": 25,
       "eventId": "ev-c586fa5d54"
     },
     {
-      "id": "7477e1b94292f9cf",
-      "title": "Beyoncé set to perform with husband Jay-Z during Super Bowl 2027 halftime show: report",
+      "id": "6e69e3ac4deb8b66",
+      "title": "Prince Harry and Meghan Markle’s request to stay at a royal residence during London outing with kids denied: report",
       "originalTitle": null,
-      "summary": "The power couple will reportedly take the stage together at SoFi Stadium in California on Valentine's Day.",
-      "url": "https://pagesix.com/2026/12/16/entertainment/beyonce-set-to-perform-with-husband-jay-z-during-super-bowl-2027-halftime-show/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fl-jay-z-perform-stage-152369412.jpg",
+      "summary": "The Duke and Duchess of Sussex made a surprise move back to the UK in August.",
+      "url": "https://pagesix.com/2026/12/16/royal-family/prince-harry-and-meghan-markles-request-to-stay-at-royal-residence-denied-report/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F550-wounded-injured-sick-serving-151788926.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-16T20:59:13.000Z",
+      "publishedAt": "2026-12-17T03:00:07.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": true,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-54ccaca462"
+    },
+    {
+      "id": "3d30aa394d6c59ed",
+      "title": "CNBC talent grumbling over two staffers named in Warren Buffett’s will: ‘It’s an embarrassment’",
+      "originalTitle": null,
+      "summary": "\"Anchors are privately grousing how bad this makes them look,\" a source says.",
+      "url": "https://pagesix.com/2026/12/16/society/some-cnbc-talent-embarrassed-over-two-staffers-named-in-warren-buffetts-will/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F2023-sun-valley-idaho-every-152235771.jpg?w%3D1024",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-17T02:12:03.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -405,41 +403,7 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-3aedbc2c02"
-    },
-    {
-      "id": "63ee3bb8eba753ee",
-      "title": "Michelle Obama Gets Schooled on Sex Toys by Daughters Malia and Sasha",
-      "originalTitle": null,
-      "summary": "Michelle Obama is getting some buzzworthy bedroom advice from her daughters ... revealing Malia and Sasha have put her onto some sex toys.",
-      "url": "https://www.tmz.com/2026/12/16/michelle-obama-daughters-give-her-vibrator-advice/",
-      "image": "",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-16T20:39:27.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "tmz",
-      "sourceName": "TMZ",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://www.tmz.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "tmz.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-12e66ad1f8"
+      "eventId": "ev-c7cfe826b1"
     }
   ]
 }
