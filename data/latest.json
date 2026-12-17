@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T11:09:40.026Z",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-17T18:00:07.264Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 264,
-    "afterFilter": 41,
-    "selected": 6,
-    "domesticSelected": 3,
-    "domesticRatio": 50,
+    "totalCollected": 269,
+    "afterFilter": 46,
+    "selected": 7,
+    "domesticSelected": 4,
+    "domesticRatio": 57,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 3073
+        "ms": 1737
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 865
+        "ms": 739
       },
       {
         "id": "weibo",
@@ -37,17 +37,17 @@
         "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 810
+        "ms": 1069
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 10,
+        "count": 11,
         "error": null,
         "httpStatus": 200,
-        "ms": 545
+        "ms": 409
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 643
+        "ms": 424
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 953
+        "ms": 911
       },
       {
         "id": "hupu",
@@ -77,7 +77,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 937
+        "ms": 1157
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 934
+        "ms": 1889
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1717
+        "ms": 1301
       }
     ],
     "ai": {
@@ -108,106 +108,72 @@
     "totalSources": 9
   },
   "mustEat": [
-    "3d3d185d6eec2bc0",
-    "6af6e2cc56811b87"
+    "850ce2fbaa46e956",
+    "264245ff0d8391f9",
+    "01f5f98793f30a00"
   ],
   "sections": {
     "life": [],
     "romance": [
-      "8b892f9a41ac7327"
+      "01f5f98793f30a00"
     ],
     "oddity": [
-      "64fb01e96a68afda"
+      "264245ff0d8391f9"
     ],
     "twist": [],
     "entertainment": [],
     "overseas": [
-      "6af6e2cc56811b87",
-      "9a6094dac181f5e2",
-      "c113943843b670f2"
+      "b02bb2e106da26b1",
+      "fa9f7342cdea7693",
+      "02d25bec916c99c6"
     ]
   },
-  "events": [],
-  "items": [
+  "events": [
     {
-      "id": "3d3d185d6eec2bc0",
-      "title": "外国网友，中国国内全部AI算力：约150万B300算力当量。这还不到OpenAI一家的算力！",
-      "originalTitle": null,
-      "summary": "但最让我震惊的是：\n DeepSeek的算力大约只有OpenAI的1/50。但它依然能打造世界级的AI模型。中国搞AI的人，真的强得离谱。\n \n 中国这些人才真的厉害，不过2027我们会快速增加算力。 ​​​",
-      "url": "https://bbs.hupu.com/644682046.html",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-17T11:09:32.131Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "id": "ev-3ce27d5dcd",
+      "title": "A股再现奇葩炒作",
+      "sources": [
+        "toutiao",
+        "baidu"
+      ],
       "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
         "key": "platform",
         "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
+        "mediaCount": 0,
+        "platformCount": 2
       },
-      "reversal": false,
-      "translated": false,
-      "score": 80,
-      "ruleScore": 80,
-      "eventId": "ev-111f8f1d13"
-    },
+      "timeline": [
+        {
+          "at": "2026-12-17T18:00:00.316Z",
+          "title": "A股再现奇葩炒作",
+          "source": "今日头条·热榜",
+          "url": "https://www.toutiao.com/trending/7720148291967484467/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720148291967484467%22%2C%22hot_board_impr_id%22%3A%22202612180200005B543F5AB56C47FF4FA4%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22A%E8%82%A1%E5%86%8D%E7%8E%B0%E5%A5%87%E8%91%A9%E7%82%92%E4%BD%9C%22%7D&rank=&style_id=40132&topic_id=7720148291967484467",
+          "kind": "platform"
+        },
+        {
+          "at": "2026-12-17T18:00:01.277Z",
+          "title": "A股再现奇葩炒作",
+          "source": "百度热搜",
+          "url": "https://m.baidu.com/s?word=A%E8%82%A1%E5%86%8D%E7%8E%B0%E5%A5%87%E8%91%A9%E7%82%92%E4%BD%9C&sa=fyb_news",
+          "kind": "platform"
+        }
+      ],
+      "itemId": "1bc107d5b6442f42"
+    }
+  ],
+  "items": [
     {
-      "id": "6af6e2cc56811b87",
-      "title": "Sloane In 'Ferris Bueller's Day Off' 'Memba Her?!",
-      "originalTitle": null,
-      "summary": "American actress Mia Sara was only a teen when she played Sloane -- Ferris Bueller's effortlessly cool, beautiful and laid-back girlfriend -- in the 1986 comedy/teen film \"Ferris Bueller's Day Off.\" Mia was part of an ic…",
-      "url": "https://www.tmz.com/2026/12/17/mia-sara-as-sloane-in-ferris-buellers-day-off-memba-her/",
-      "image": "",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-17T08:01:38.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "tmz",
-      "sourceName": "TMZ",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://www.tmz.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "tmz.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 4,
-      "ruleScore": 4,
-      "eventId": "ev-5f93b0fb65"
-    },
-    {
-      "id": "8b892f9a41ac7327",
-      "title": "高迪大美正式离婚",
+      "id": "850ce2fbaa46e956",
+      "title": "曝霍启山婚礼信托出钱礼金自留",
       "originalTitle": null,
       "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E8%BF%AA%E5%A4%A7%E7%BE%8E%E6%AD%A3%E5%BC%8F%E7%A6%BB%E5%A9%9A%23&t=31&band_rank=21&Refer=top",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A9%9A%E7%A4%BC%E4%BF%A1%E6%89%98%E5%87%BA%E9%92%B1%E7%A4%BC%E9%87%91%E8%87%AA%E7%95%99%23&t=31&band_rank=20&Refer=top",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-17T11:09:32.001Z",
+      "publishedAt": "2026-12-17T18:00:00.647Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "weibo",
@@ -229,29 +195,30 @@
       "translated": false,
       "score": 65,
       "ruleScore": 65,
-      "eventId": "ev-0b29d147ca"
+      "eventId": "ev-ce50662781"
     },
     {
-      "id": "64fb01e96a68afda",
-      "title": "男主称自己每月花 10 万元养着女大学生，后来因为资金紧张，转账晚了几天。没想到女学生居然跟别人约会，男主一气之下跑到学校找她对质。",
+      "id": "264245ff0d8391f9",
+      "title": "A股再现奇葩炒作",
       "originalTitle": null,
       "summary": "",
-      "url": "https://bbs.hupu.com/644680686.html",
+      "url": "https://m.baidu.com/s?word=A%E8%82%A1%E5%86%8D%E7%8E%B0%E5%A5%87%E8%91%A9%E7%82%92%E4%BD%9C&sa=fyb_news",
       "image": "",
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-17T11:09:32.131Z",
+      "publishedAt": "2026-12-17T18:00:01.277Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
       "fact": {
-        "platformCount": 1,
+        "platformCount": 2,
         "platformSources": [
-          "hupu"
+          "toutiao",
+          "baidu"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -261,21 +228,55 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 59,
-      "ruleScore": 59,
-      "eventId": "ev-aaee6db188"
+      "score": 64,
+      "ruleScore": 64,
+      "eventId": "ev-3ce27d5dcd"
     },
     {
-      "id": "9a6094dac181f5e2",
-      "title": "‘Narnia’ trailer ignites debate over Meryl Streep voicing the lion Aslan: ‘Absolutely awful’",
+      "id": "01f5f98793f30a00",
+      "title": "初代网红大美宣布与高迪正式离婚",
       "originalTitle": null,
-      "summary": "Greta Gerwig's 'The Magician's Nephew' adaptation sparked criticism over the Oscar winner's portrayal of CS Lewis' lion.",
-      "url": "https://pagesix.com/2026/12/17/entertainment/narnia-trailer-ignites-debate-over-meryl-streep-voicing-the-lion-aslan/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fmeryl-streep-attends-le-deuxie-152435503.jpg",
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E5%88%9D%E4%BB%A3%E7%BD%91%E7%BA%A2%E5%A4%A7%E7%BE%8E%E5%AE%A3%E5%B8%83%E4%B8%8E%E9%AB%98%E8%BF%AA%E6%AD%A3%E5%BC%8F%E7%A6%BB%E5%A9%9A&sa=fyb_news",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-17T18:00:01.277Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-3aed028afd"
+    },
+    {
+      "id": "b02bb2e106da26b1",
+      "title": "Anya Taylor-Joy braves the winter chill in underboob-baring cutout dress",
+      "originalTitle": null,
+      "summary": "The \"Dune: Part 3\" star showed lots of skin on a chilly NYC day.",
+      "url": "https://pagesix.com/2026/12/17/style/anya-taylor-joy-braves-the-winter-chill-in-underboob-baring-cutout-dress/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fanya-taylor-joy-seen-december-152468920.jpg?w%3D801",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-17T09:52:04.000Z",
+      "publishedAt": "2026-12-17T17:43:41.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -297,19 +298,19 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-a65049da9c"
+      "eventId": "ev-f78332a025"
     },
     {
-      "id": "c113943843b670f2",
-      "title": "Savannah Chrisley addresses family’s deafening silence after brother Chase’s baby news",
+      "id": "fa9f7342cdea7693",
+      "title": "Dwayne Johnson steps out for ‘Jumanji: Open World’ LA premiere with 3 generations of family in tow",
       "originalTitle": null,
-      "summary": "The podcaster shared why the family has been \"intentional\" about not commenting on her brother's new baby.",
-      "url": "https://pagesix.com/2026/12/16/celebrity-news/savannah-chrisley-addresses-familys-deafening-silence-after-brother-chases-baby-news/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fsavannah-chrisley-julie-chrisley-todd-152401588.jpg?w%3D1024",
+      "summary": "The \"Moana\" star was accompanied by his mom, wife and three daughters.",
+      "url": "https://pagesix.com/2026/12/17/parents/dwayne-johnson-attends-jumanji-open-world-la-premiere-with-3-generations-of-family/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fdwayne-johnson-jasmine-lia-johnson-152436999.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-17T03:41:28.000Z",
+      "publishedAt": "2026-12-17T17:40:58.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -331,7 +332,76 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-6a798d0d35"
+      "eventId": "ev-25bc4badc1"
+    },
+    {
+      "id": "02d25bec916c99c6",
+      "title": "Barack and Michelle Obama Dance the 'Macarena' at Holiday Bash, on Video",
+      "originalTitle": null,
+      "summary": "Barack and Michelle Obama are shaking things up this holiday season ... busting out their best moves to the \"Macarena\" ... and it's all on video.",
+      "url": "https://www.tmz.com/2026/12/17/barack-michelle-obama-dance-macarena/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-17T17:39:13.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-13510d1ef5"
+    },
+    {
+      "id": "1bc107d5b6442f42",
+      "title": "A股再现奇葩炒作",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7720148291967484467/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720148291967484467%22%2C%22hot_board_impr_id%22%3A%22202612180200005B543F5AB56C47FF4FA4%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22A%E8%82%A1%E5%86%8D%E7%8E%B0%E5%A5%87%E8%91%A9%E7%82%92%E4%BD%9C%22%7D&rank=&style_id=40132&topic_id=7720148291967484467",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/c6185b3895dc40379a82938bf2a7eccb~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800057600&x-signature=4C5bjN2ceT4npgr1cOQcDoK2CIM%3D",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-17T18:00:00.316Z",
+      "timeBasis": "fetch",
+      "heat": 5797255,
+      "sourceId": "toutiao",
+      "sourceName": "今日头条·热榜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.toutiao.com/",
+      "fact": {
+        "platformCount": 2,
+        "platformSources": [
+          "toutiao",
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 64,
+      "ruleScore": 64,
+      "eventId": "ev-3ce27d5dcd"
     }
   ]
 }
