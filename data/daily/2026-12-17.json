@@ -1,13 +1,13 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T03:21:56.503Z",
+  "generatedAt": "2026-12-17T11:09:40.026Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 257,
-    "afterFilter": 40,
-    "selected": 8,
-    "domesticSelected": 5,
-    "domesticRatio": 63,
+    "totalCollected": 264,
+    "afterFilter": 41,
+    "selected": 6,
+    "domesticSelected": 3,
+    "domesticRatio": 50,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 2042
+        "ms": 3073
       },
       {
         "id": "toutiao",
@@ -27,27 +27,27 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 783
+        "ms": 865
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 666
+        "ms": 810
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 8,
+        "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 393
+        "ms": 545
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 495
+        "ms": 643
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 755
+        "ms": 953
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 20,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1588
+        "ms": 937
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 760
+        "ms": 934
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1332
+        "ms": 1717
       }
     ],
     "ai": {
@@ -109,26 +109,22 @@
   },
   "mustEat": [
     "3d3d185d6eec2bc0",
-    "6691e257f901c52f",
-    "3d9e80d11ae2e43e"
+    "6af6e2cc56811b87"
   ],
   "sections": {
     "life": [],
     "romance": [
-      "6058deae6fadc978"
+      "8b892f9a41ac7327"
     ],
     "oddity": [
-      "6691e257f901c52f",
-      "41ae8129183fa706"
+      "64fb01e96a68afda"
     ],
     "twist": [],
-    "entertainment": [
-      "bb8f216ca412911f"
-    ],
+    "entertainment": [],
     "overseas": [
-      "3d9e80d11ae2e43e",
-      "6e69e3ac4deb8b66",
-      "3d30aa394d6c59ed"
+      "6af6e2cc56811b87",
+      "9a6094dac181f5e2",
+      "c113943843b670f2"
     ]
   },
   "events": [],
@@ -143,7 +139,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "story",
-      "publishedAt": "2026-12-17T03:21:49.393Z",
+      "publishedAt": "2026-12-17T11:09:32.131Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -168,50 +164,16 @@
       "eventId": "ev-111f8f1d13"
     },
     {
-      "id": "6691e257f901c52f",
-      "title": "陪诊代办发生纠纷，侵权责任如何承担？",
+      "id": "6af6e2cc56811b87",
+      "title": "Sloane In 'Ferris Bueller's Day Off' 'Memba Her?!",
       "originalTitle": null,
-      "summary": "近年来，面对患者异地求医、陪伴就医的现实需求，陪诊代办服务逐渐兴起，服务范围涵盖代约挂号、陪诊陪检、送取报告、代办问诊等，为患者提供了便利。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750082.shtml",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "scene",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-16T23:46:38.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 74,
-      "ruleScore": 74,
-      "eventId": "ev-d233fe4c54"
-    },
-    {
-      "id": "3d9e80d11ae2e43e",
-      "title": "'Love Island' Guess The Christmas Kiddo!",
-      "originalTitle": null,
-      "summary": "This Christmas kid is best known for her \"Love Island\" appearance back in 2019, as well as runnin' it on \"Dancing with the Stars,\" but before she hit the TV screens, she was just pushing her mini-baby stroller in Ireland…",
-      "url": "https://www.tmz.com/2026/12/16/maura-higgins-cute-christmas-photo-game/",
+      "summary": "American actress Mia Sara was only a teen when she played Sloane -- Ferris Bueller's effortlessly cool, beautiful and laid-back girlfriend -- in the 1986 comedy/teen film \"Ferris Bueller's Day Off.\" Mia was part of an ic…",
+      "url": "https://www.tmz.com/2026/12/17/mia-sara-as-sloane-in-ferris-buellers-day-off-memba-her/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-16T22:00:15.000Z",
+      "publishedAt": "2026-12-17T08:01:38.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -231,55 +193,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 3,
-      "ruleScore": 3,
-      "eventId": "ev-5b723f1046"
+      "score": 4,
+      "ruleScore": 4,
+      "eventId": "ev-5f93b0fb65"
     },
     {
-      "id": "6058deae6fadc978",
-      "title": "邯郸七旬男子相亲打伤女方致骨折",
+      "id": "8b892f9a41ac7327",
+      "title": "高迪大美正式离婚",
       "originalTitle": null,
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E9%82%AF%E9%83%B8%E4%B8%83%E6%97%AC%E7%94%B7%E5%AD%90%E7%9B%B8%E4%BA%B2%E6%89%93%E4%BC%A4%E5%A5%B3%E6%96%B9%E8%87%B4%E9%AA%A8%E6%8A%98&sa=fyb_news",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E8%BF%AA%E5%A4%A7%E7%BE%8E%E6%AD%A3%E5%BC%8F%E7%A6%BB%E5%A9%9A%23&t=31&band_rank=21&Refer=top",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-17T03:21:49.731Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "baidu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 63,
-      "ruleScore": 63,
-      "eventId": "ev-e82525182b"
-    },
-    {
-      "id": "41ae8129183fa706",
-      "title": "圆明园出现罕见冰蝴蝶景观",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%9C%86%E6%98%8E%E5%9B%AD%E5%87%BA%E7%8E%B0%E7%BD%95%E8%A7%81%E5%86%B0%E8%9D%B4%E8%9D%B6%E6%99%AF%E8%A7%82%23&t=31&band_rank=18&Refer=top",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-17T03:21:48.461Z",
+      "publishedAt": "2026-12-17T11:09:32.001Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "weibo",
@@ -299,89 +227,55 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 63,
-      "ruleScore": 63,
-      "eventId": "ev-8fb65b77f6"
+      "score": 65,
+      "ruleScore": 65,
+      "eventId": "ev-0b29d147ca"
     },
     {
-      "id": "bb8f216ca412911f",
-      "title": "西北网络辟谣联盟在西安启动",
+      "id": "64fb01e96a68afda",
+      "title": "男主称自己每月花 10 万元养着女大学生，后来因为资金紧张，转账晚了几天。没想到女学生居然跟别人约会，男主一气之下跑到学校找她对质。",
       "originalTitle": null,
-      "summary": "中新网西安12月16日电 (梅镱泷 杨璐新)2026“e起辟谣 清朗有我”网络辟谣沙龙(第四季)暨“金石为鉴·陕青同行”主题活动16日在西安举行。活动现场，来自陕西、甘肃、青海、宁夏、新疆五省区的15家媒体代表携手启动了西北网络辟谣联盟。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749986.shtml",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644680686.html",
       "image": "",
-      "category": "entertainment",
-      "topicClass": "entertainment",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-16T13:02:09.000Z",
-      "timeBasis": "source",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-17T11:09:32.131Z",
+      "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
       "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
         ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
       },
-      "reversal": true,
+      "reversal": false,
       "translated": false,
-      "score": 25,
-      "ruleScore": 25,
-      "eventId": "ev-c586fa5d54"
+      "score": 59,
+      "ruleScore": 59,
+      "eventId": "ev-aaee6db188"
     },
     {
-      "id": "6e69e3ac4deb8b66",
-      "title": "Prince Harry and Meghan Markle’s request to stay at a royal residence during London outing with kids denied: report",
+      "id": "9a6094dac181f5e2",
+      "title": "‘Narnia’ trailer ignites debate over Meryl Streep voicing the lion Aslan: ‘Absolutely awful’",
       "originalTitle": null,
-      "summary": "The Duke and Duchess of Sussex made a surprise move back to the UK in August.",
-      "url": "https://pagesix.com/2026/12/16/royal-family/prince-harry-and-meghan-markles-request-to-stay-at-royal-residence-denied-report/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F550-wounded-injured-sick-serving-151788926.jpg",
+      "summary": "Greta Gerwig's 'The Magician's Nephew' adaptation sparked criticism over the Oscar winner's portrayal of CS Lewis' lion.",
+      "url": "https://pagesix.com/2026/12/17/entertainment/narnia-trailer-ignites-debate-over-meryl-streep-voicing-the-lion-aslan/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fmeryl-streep-attends-le-deuxie-152435503.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-17T03:00:07.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": true,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-54ccaca462"
-    },
-    {
-      "id": "3d30aa394d6c59ed",
-      "title": "CNBC talent grumbling over two staffers named in Warren Buffett’s will: ‘It’s an embarrassment’",
-      "originalTitle": null,
-      "summary": "\"Anchors are privately grousing how bad this makes them look,\" a source says.",
-      "url": "https://pagesix.com/2026/12/16/society/some-cnbc-talent-embarrassed-over-two-staffers-named-in-warren-buffetts-will/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F2023-sun-valley-idaho-every-152235771.jpg?w%3D1024",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-17T02:12:03.000Z",
+      "publishedAt": "2026-12-17T09:52:04.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -403,7 +297,41 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-c7cfe826b1"
+      "eventId": "ev-a65049da9c"
+    },
+    {
+      "id": "c113943843b670f2",
+      "title": "Savannah Chrisley addresses family’s deafening silence after brother Chase’s baby news",
+      "originalTitle": null,
+      "summary": "The podcaster shared why the family has been \"intentional\" about not commenting on her brother's new baby.",
+      "url": "https://pagesix.com/2026/12/16/celebrity-news/savannah-chrisley-addresses-familys-deafening-silence-after-brother-chases-baby-news/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fsavannah-chrisley-julie-chrisley-todd-152401588.jpg?w%3D1024",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-17T03:41:28.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-6a798d0d35"
     }
   ]
 }
