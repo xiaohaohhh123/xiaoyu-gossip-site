@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T10:42:30.694Z",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-18T17:48:39.013Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 256,
-    "afterFilter": 47,
-    "selected": 6,
-    "domesticSelected": 3,
-    "domesticRatio": 50,
+    "totalCollected": 268,
+    "afterFilter": 39,
+    "selected": 8,
+    "domesticSelected": 5,
+    "domesticRatio": 63,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1579
+        "ms": 2818
       },
       {
         "id": "toutiao",
@@ -27,27 +27,27 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 685
+        "ms": 523
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 28,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 662
+        "ms": 615
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 10,
+        "count": 9,
         "error": null,
         "httpStatus": 200,
-        "ms": 475
+        "ms": 368
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 593
+        "ms": 502
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 807
+        "ms": 810
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 20,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 759
+        "ms": 714
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 757
+        "ms": 715
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1463
+        "ms": 1482
       }
     ],
     "ai": {
@@ -108,66 +108,70 @@
     "totalSources": 9
   },
   "mustEat": [
-    "675c107fefb49187",
+    "e80cb8498a111967",
     "0f456cd8ef5961e9"
   ],
   "sections": {
-    "life": [],
+    "life": [
+      "2e1b6557ed1cc35e"
+    ],
     "romance": [
-      "d9c1b8465fce04f5"
+      "278a4ac3cf8e5856"
     ],
     "oddity": [
-      "14254413c1143ecf"
+      "779d32e44eb17203"
     ],
     "twist": [],
-    "entertainment": [],
+    "entertainment": [
+      "e5408588d588ffb1"
+    ],
     "overseas": [
       "0f456cd8ef5961e9",
-      "678b347b96e54ad8",
-      "d92a3cd3c044022f"
+      "e1553cb6fc83fa9d",
+      "2e45679bd9ad1154"
     ]
   },
   "events": [],
   "items": [
     {
-      "id": "675c107fefb49187",
-      "title": "新一轮寒潮影响福建 “两马”航线19日起连续停航三日",
+      "id": "e80cb8498a111967",
+      "title": "急 急 急 有没有兄弟帮忙分析",
       "originalTitle": null,
-      "summary": "中新网福州12月18日电 (郑江洛)新一轮寒潮将影响福建。福州港客运站18日通报，福州马尾至马祖“小三通”客运航线19日至21日将连续停航三日。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751183.shtml",
+      "summary": "昨天晚上在x上碰见一个女生 是同城的 开始聊了之后立马发了张照片过来 然后就互发了一下 加上q之后白天一直聊着 老弟我也是没打过球 性子比较急 周末约她出来 但是没说打球的事 她说周末可以 去猫咖 后面也一直给我发照片和视频 然后她就说周末要不要... 感觉好快啊 平常聊天也感觉她是想要的人 然后她说她之前在灵魂软件上打过一次球 我说订房后要给我A",
+      "url": "https://bbs.hupu.com/644699198.html",
       "image": "",
-      "category": "romance",
-      "topicClass": "romance",
+      "category": "family",
+      "topicClass": "family",
       "contentLevel": "story",
-      "publishedAt": "2026-12-18T10:07:38.000Z",
-      "timeBasis": "source",
+      "publishedAt": "2026-12-18T17:48:30.756Z",
+      "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
       "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
         ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
       },
       "reversal": false,
       "translated": false,
-      "score": 61,
-      "ruleScore": 61,
-      "eventId": "ev-6072263d57"
+      "score": 83,
+      "ruleScore": 83,
+      "eventId": "ev-2ed9143d20"
     },
     {
       "id": "0f456cd8ef5961e9",
-      "title": "Guess The Actress Flashing Her Abs in A Crop Top",
-      "originalTitle": null,
-      "summary": "Happy Friday! Can you guess which slasher queen is showing off her abs in the mirror selfie?! This babe is best known for her role as Samantha Carpenter in the \"Scream\" franchise, where she played the daughter of a seria…",
+      "title": "猜猜这位女演员穿着露脐上衣展示她的腹肌",
+      "originalTitle": "Guess The Actress Flashing Her Abs in A Crop Top",
+      "summary": "星期五快乐！你能猜出哪位杀手女王在对着镜子自拍照炫耀她的腹肌吗？！这位宝贝因在《惊声尖叫》系列中饰演萨曼莎·卡彭特而闻名，她在其中扮演了一个seria的女儿……",
       "url": "https://www.tmz.com/2026/12/18/melissa-barrera-guess-who/",
       "image": "",
       "category": "overseas-ent",
@@ -192,32 +196,32 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": false,
-      "score": 4,
-      "ruleScore": 4,
+      "translated": true,
+      "score": 2,
+      "ruleScore": 2,
       "eventId": "ev-e67db89652"
     },
     {
-      "id": "d9c1b8465fce04f5",
-      "title": "MC梦宣布结婚",
+      "id": "2e1b6557ed1cc35e",
+      "title": "复联5蚁人给女儿打电话看哭了",
       "originalTitle": null,
       "summary": "",
-      "url": "https://m.baidu.com/s?word=MC%E6%A2%A6%E5%AE%A3%E5%B8%83%E7%BB%93%E5%A9%9A&sa=fyb_news",
+      "url": "https://www.douyin.com/hot/2815487",
       "image": "",
-      "category": "romance",
-      "topicClass": "romance",
+      "category": "family",
+      "topicClass": "family",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-18T10:42:25.177Z",
+      "publishedAt": "2026-12-18T17:48:30.757Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
+      "sourceId": "douyin",
+      "sourceName": "抖音热搜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "sourceHomepage": "https://www.douyin.com/hot",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "baidu"
+          "douyin"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -227,21 +231,55 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 63,
-      "ruleScore": 63,
-      "eventId": "ev-65818cd195"
+      "score": 54,
+      "ruleScore": 54,
+      "eventId": "ev-0e97bd953d"
     },
     {
-      "id": "14254413c1143ecf",
-      "title": "西南交通大学，一女生和校咖啡厅服务员发生冲突后将咖啡泼到服务员身上。看得出来，又是熟悉的面相。",
+      "id": "278a4ac3cf8e5856",
+      "title": "男子订婚后因是试管婴儿被退婚",
       "originalTitle": null,
       "summary": "",
-      "url": "https://bbs.hupu.com/644736619.html",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%90%E8%AE%A2%E5%A9%9A%E5%90%8E%E5%9B%A0%E6%98%AF%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E8%A2%AB%E9%80%80%E5%A9%9A%23&t=31&band_rank=4&Refer=top",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-18T17:48:30.654Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "weibo"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 65,
+      "ruleScore": 65,
+      "eventId": "ev-ade2f5e70c"
+    },
+    {
+      "id": "779d32e44eb17203",
+      "title": "你们听过罕见病女孩蓝妮妮吗？",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644728113.html",
       "image": "",
       "category": "oddity",
-      "topicClass": "scene",
+      "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-18T10:42:24.415Z",
+      "publishedAt": "2026-12-18T17:48:30.756Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -261,21 +299,55 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 59,
-      "ruleScore": 59,
-      "eventId": "ev-3ab94ae112"
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-ae70031b39"
     },
     {
-      "id": "678b347b96e54ad8",
-      "title": "‘Baywatch’ star Hassie Harrison compares intense lifeguard training to Taylor Sheridan’s cowboy camp",
+      "id": "e5408588d588ffb1",
+      "title": "“跨越山河·遇见陕西”——“同心杯”征文及短视频大赛颁奖会在西安举办",
       "originalTitle": null,
-      "summary": "\"Yellowstone\" star Hassie Harrison and her \"Baywatch\" castmates went through a \"brutal\" boot camp before the start of filming.",
-      "url": "https://pagesix.com/2026/12/18/celebrity-news/baywatch-star-hassie-harrison-links-brutal-lifeguard-boot-camp-to-yellowstone/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fphoto-fox-via-getty-images-152538366.jpg",
+      "summary": "中新网西安12月18日电 (记者 党田野)“跨越山河·遇见陕西”——“同心杯”征文及短视频大赛颁奖会18日在西安举办。来自港澳台海外社团负责人、评审专家、境外获奖代表等各界代表共400余人参加颁奖会。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751363.shtml",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-18T13:38:05.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 27,
+      "ruleScore": 27,
+      "eventId": "ev-5f39019d7c"
+    },
+    {
+      "id": "e1553cb6fc83fa9d",
+      "title": "梅根·凯利展示节日发型改造：“绅士们更喜欢金发女郎，但他们可能会娶黑发女郎”",
+      "originalTitle": "Megyn Kelly shows off holiday hair transformation: ‘Gentlemen prefer blondes, but they may marry brunettes’",
+      "summary": "她开玩笑说，她想确保与丈夫道格拉斯·布伦特的婚姻“稳固”。",
+      "url": "https://pagesix.com/2026/12/18/style/megyn-kelly-shows-off-new-hair-color-for-the-holidays/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-p-dhedhczrgbp-152570351.jpg?w%3D678",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-18T07:54:52.000Z",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-18T17:47:46.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -294,22 +366,22 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": false,
+      "translated": true,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-7c34aae6e7"
+      "eventId": "ev-874e057fd5"
     },
     {
-      "id": "d92a3cd3c044022f",
-      "title": "Where to watch ‘Tulsa King’ spin-off ‘Frisco King’: Release date, episodes",
-      "originalTitle": null,
-      "summary": "Samuel L. Jackson leads the series set in the \"Tulsa King\" universe.",
-      "url": "https://pagesix.com/2026/12/18/entertainment/where-and-when-to-watch-tulsa-king-spin-off-frisco-king/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F152497152.jpg?quality%3D90%26strip%3Dall",
+      "id": "2e45679bd9ad1154",
+      "title": "从亚瑟小子到黛米摩尔，每个人都喜欢这些精美的挂坠盒",
+      "originalTitle": "Everyone from Usher to Demi Moore loves these giftable lockets",
+      "summary": "这些设计“可以作为日常盔甲，应对当天发生的一切。”",
+      "url": "https://pagesix.com/2026/12/18/style/why-monica-rich-kosann-lockets-make-great-gifts/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F152570219.jpg?quality%3D90%26strip%3Dall",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-18T17:14:22.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -328,10 +400,10 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": false,
+      "translated": true,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-916d8bf58d"
+      "eventId": "ev-a28498799e"
     }
   ]
 }

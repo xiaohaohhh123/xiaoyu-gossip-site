@@ -1,0 +1,409 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-18T17:48:39.013Z",
+  "timezone": "Asia/Shanghai",
+  "meta": {
+    "totalCollected": 268,
+    "afterFilter": 39,
+    "selected": 8,
+    "domesticSelected": 5,
+    "domesticRatio": 63,
+    "sources": [
+      {
+        "id": "baidu",
+        "name": "百度热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 51,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 2818
+      },
+      {
+        "id": "toutiao",
+        "name": "今日头条·热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 50,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 523
+      },
+      {
+        "id": "weibo",
+        "name": "微博热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 615
+      },
+      {
+        "id": "pagesix",
+        "name": "Page Six",
+        "group": "overseas",
+        "ok": true,
+        "count": 9,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 368
+      },
+      {
+        "id": "tmz",
+        "name": "TMZ",
+        "group": "overseas",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 502
+      },
+      {
+        "id": "zhihu",
+        "name": "知乎热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 810
+      },
+      {
+        "id": "hupu",
+        "name": "虎扑热帖",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 714
+      },
+      {
+        "id": "douyin",
+        "name": "抖音热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 715
+      },
+      {
+        "id": "chinanews-society",
+        "name": "中国新闻网·社会",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1482
+      }
+    ],
+    "ai": {
+      "applied": false,
+      "reason": "disabled(no DEEPSEEK_API_KEY)"
+    },
+    "okSources": 9,
+    "totalSources": 9
+  },
+  "mustEat": [
+    "e80cb8498a111967",
+    "0f456cd8ef5961e9"
+  ],
+  "sections": {
+    "life": [
+      "2e1b6557ed1cc35e"
+    ],
+    "romance": [
+      "278a4ac3cf8e5856"
+    ],
+    "oddity": [
+      "779d32e44eb17203"
+    ],
+    "twist": [],
+    "entertainment": [
+      "e5408588d588ffb1"
+    ],
+    "overseas": [
+      "0f456cd8ef5961e9",
+      "e1553cb6fc83fa9d",
+      "2e45679bd9ad1154"
+    ]
+  },
+  "events": [],
+  "items": [
+    {
+      "id": "e80cb8498a111967",
+      "title": "急 急 急 有没有兄弟帮忙分析",
+      "originalTitle": null,
+      "summary": "昨天晚上在x上碰见一个女生 是同城的 开始聊了之后立马发了张照片过来 然后就互发了一下 加上q之后白天一直聊着 老弟我也是没打过球 性子比较急 周末约她出来 但是没说打球的事 她说周末可以 去猫咖 后面也一直给我发照片和视频 然后她就说周末要不要... 感觉好快啊 平常聊天也感觉她是想要的人 然后她说她之前在灵魂软件上打过一次球 我说订房后要给我A",
+      "url": "https://bbs.hupu.com/644699198.html",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-18T17:48:30.756Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 83,
+      "ruleScore": 83,
+      "eventId": "ev-2ed9143d20"
+    },
+    {
+      "id": "0f456cd8ef5961e9",
+      "title": "猜猜这位女演员穿着露脐上衣展示她的腹肌",
+      "originalTitle": "Guess The Actress Flashing Her Abs in A Crop Top",
+      "summary": "星期五快乐！你能猜出哪位杀手女王在对着镜子自拍照炫耀她的腹肌吗？！这位宝贝因在《惊声尖叫》系列中饰演萨曼莎·卡彭特而闻名，她在其中扮演了一个seria的女儿……",
+      "url": "https://www.tmz.com/2026/12/18/melissa-barrera-guess-who/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-18T09:00:39.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
+      "score": 2,
+      "ruleScore": 2,
+      "eventId": "ev-e67db89652"
+    },
+    {
+      "id": "2e1b6557ed1cc35e",
+      "title": "复联5蚁人给女儿打电话看哭了",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://www.douyin.com/hot/2815487",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-18T17:48:30.757Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "douyin",
+      "sourceName": "抖音热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.douyin.com/hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "douyin"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 54,
+      "ruleScore": 54,
+      "eventId": "ev-0e97bd953d"
+    },
+    {
+      "id": "278a4ac3cf8e5856",
+      "title": "男子订婚后因是试管婴儿被退婚",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%90%E8%AE%A2%E5%A9%9A%E5%90%8E%E5%9B%A0%E6%98%AF%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E8%A2%AB%E9%80%80%E5%A9%9A%23&t=31&band_rank=4&Refer=top",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-18T17:48:30.654Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "weibo"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 65,
+      "ruleScore": 65,
+      "eventId": "ev-ade2f5e70c"
+    },
+    {
+      "id": "779d32e44eb17203",
+      "title": "你们听过罕见病女孩蓝妮妮吗？",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644728113.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-18T17:48:30.756Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-ae70031b39"
+    },
+    {
+      "id": "e5408588d588ffb1",
+      "title": "“跨越山河·遇见陕西”——“同心杯”征文及短视频大赛颁奖会在西安举办",
+      "originalTitle": null,
+      "summary": "中新网西安12月18日电 (记者 党田野)“跨越山河·遇见陕西”——“同心杯”征文及短视频大赛颁奖会18日在西安举办。来自港澳台海外社团负责人、评审专家、境外获奖代表等各界代表共400余人参加颁奖会。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751363.shtml",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-18T13:38:05.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 27,
+      "ruleScore": 27,
+      "eventId": "ev-5f39019d7c"
+    },
+    {
+      "id": "e1553cb6fc83fa9d",
+      "title": "梅根·凯利展示节日发型改造：“绅士们更喜欢金发女郎，但他们可能会娶黑发女郎”",
+      "originalTitle": "Megyn Kelly shows off holiday hair transformation: ‘Gentlemen prefer blondes, but they may marry brunettes’",
+      "summary": "她开玩笑说，她想确保与丈夫道格拉斯·布伦特的婚姻“稳固”。",
+      "url": "https://pagesix.com/2026/12/18/style/megyn-kelly-shows-off-new-hair-color-for-the-holidays/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-p-dhedhczrgbp-152570351.jpg?w%3D678",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-18T17:47:46.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-874e057fd5"
+    },
+    {
+      "id": "2e45679bd9ad1154",
+      "title": "从亚瑟小子到黛米摩尔，每个人都喜欢这些精美的挂坠盒",
+      "originalTitle": "Everyone from Usher to Demi Moore loves these giftable lockets",
+      "summary": "这些设计“可以作为日常盔甲，应对当天发生的一切。”",
+      "url": "https://pagesix.com/2026/12/18/style/why-monica-rich-kosann-lockets-make-great-gifts/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F152570219.jpg?quality%3D90%26strip%3Dall",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-18T17:14:22.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-a28498799e"
+    }
+  ]
+}
