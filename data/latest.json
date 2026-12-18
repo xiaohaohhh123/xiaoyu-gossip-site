@@ -1,10 +1,10 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T02:31:52.980Z",
+  "generatedAt": "2026-12-18T10:42:30.694Z",
   "timezone": "Asia/Shanghai",
   "meta": {
     "totalCollected": 256,
-    "afterFilter": 38,
+    "afterFilter": 47,
     "selected": 6,
     "domesticSelected": 3,
     "domesticRatio": 50,
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 2599
+        "ms": 1579
       },
       {
         "id": "toutiao",
@@ -27,27 +27,27 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 535
+        "ms": 685
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 29,
+        "count": 28,
         "error": null,
         "httpStatus": 200,
-        "ms": 851
+        "ms": 662
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 9,
+        "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 506
+        "ms": 475
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 656
+        "ms": 593
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 1009
+        "ms": 807
       },
       {
         "id": "hupu",
@@ -77,7 +77,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 958
+        "ms": 759
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 940
+        "ms": 757
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1384
+        "ms": 1463
       }
     ],
     "ai": {
@@ -108,39 +108,106 @@
     "totalSources": 9
   },
   "mustEat": [
-    "01f5f98793f30a00",
-    "7414b07cb14ebafe",
-    "b7c7c6a410398a41"
+    "675c107fefb49187",
+    "0f456cd8ef5961e9"
   ],
   "sections": {
     "life": [],
     "romance": [
-      "b7c7c6a410398a41"
+      "d9c1b8465fce04f5"
     ],
     "oddity": [
-      "7414b07cb14ebafe"
+      "14254413c1143ecf"
     ],
     "twist": [],
     "entertainment": [],
     "overseas": [
-      "ab0f5fa3b089ef96",
-      "84e0bdf2917579df",
-      "563588443907eb21"
+      "0f456cd8ef5961e9",
+      "678b347b96e54ad8",
+      "d92a3cd3c044022f"
     ]
   },
   "events": [],
   "items": [
     {
-      "id": "01f5f98793f30a00",
-      "title": "初代网红大美宣布与高迪正式离婚",
+      "id": "675c107fefb49187",
+      "title": "新一轮寒潮影响福建 “两马”航线19日起连续停航三日",
+      "originalTitle": null,
+      "summary": "中新网福州12月18日电 (郑江洛)新一轮寒潮将影响福建。福州港客运站18日通报，福州马尾至马祖“小三通”客运航线19日至21日将连续停航三日。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751183.shtml",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-18T10:07:38.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-6072263d57"
+    },
+    {
+      "id": "0f456cd8ef5961e9",
+      "title": "Guess The Actress Flashing Her Abs in A Crop Top",
+      "originalTitle": null,
+      "summary": "Happy Friday! Can you guess which slasher queen is showing off her abs in the mirror selfie?! This babe is best known for her role as Samantha Carpenter in the \"Scream\" franchise, where she played the daughter of a seria…",
+      "url": "https://www.tmz.com/2026/12/18/melissa-barrera-guess-who/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-18T09:00:39.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 4,
+      "ruleScore": 4,
+      "eventId": "ev-e67db89652"
+    },
+    {
+      "id": "d9c1b8465fce04f5",
+      "title": "MC梦宣布结婚",
       "originalTitle": null,
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%88%9D%E4%BB%A3%E7%BD%91%E7%BA%A2%E5%A4%A7%E7%BE%8E%E5%AE%A3%E5%B8%83%E4%B8%8E%E9%AB%98%E8%BF%AA%E6%AD%A3%E5%BC%8F%E7%A6%BB%E5%A9%9A&sa=fyb_news",
+      "url": "https://m.baidu.com/s?word=MC%E6%A2%A6%E5%AE%A3%E5%B8%83%E7%BB%93%E5%A9%9A&sa=fyb_news",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-18T02:31:48.132Z",
+      "publishedAt": "2026-12-18T10:42:25.177Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "baidu",
@@ -162,53 +229,19 @@
       "translated": false,
       "score": 63,
       "ruleScore": 63,
-      "eventId": "ev-3aed028afd"
+      "eventId": "ev-65818cd195"
     },
     {
-      "id": "7414b07cb14ebafe",
-      "title": "一向以「真诚」打动消费者的胖东来，为何在卡蓓诺洗发水事件中翻车了？若造假属实，企业要承担哪些法律责任？",
+      "id": "14254413c1143ecf",
+      "title": "西南交通大学，一女生和校咖啡厅服务员发生冲突后将咖啡泼到服务员身上。看得出来，又是熟悉的面相。",
       "originalTitle": null,
       "summary": "",
-      "url": "https://www.zhihu.com/question/2116829571647664587",
+      "url": "https://bbs.hupu.com/644736619.html",
       "image": "",
       "category": "oddity",
       "topicClass": "scene",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-18T02:31:46.574Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "zhihu",
-      "sourceName": "知乎热榜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.zhihu.com/hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "zhihu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 51,
-      "ruleScore": 51,
-      "eventId": "ev-87f327b8cd"
-    },
-    {
-      "id": "b7c7c6a410398a41",
-      "title": "集美婚内出轨染上艾滋，现在追悔莫及幸好老公两个月没跟她那个了，不然真是成冤大头了。我想说：大家一定要洁身自好",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://bbs.hupu.com/644706986.html",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-18T02:31:46.524Z",
+      "publishedAt": "2026-12-18T10:42:24.415Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -228,21 +261,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 42,
-      "ruleScore": 42,
-      "eventId": "ev-85cdc955f2"
+      "score": 59,
+      "ruleScore": 59,
+      "eventId": "ev-3ab94ae112"
     },
     {
-      "id": "ab0f5fa3b089ef96",
-      "title": "Shakira’s sons Milan, 13, and Sasha, 11, look all grown up at Miami ‘Avengers: Doomsday’ screening",
+      "id": "678b347b96e54ad8",
+      "title": "‘Baywatch’ star Hassie Harrison compares intense lifeguard training to Taylor Sheridan’s cowboy camp",
       "originalTitle": null,
-      "summary": "The brothers made an appearance at the screening of \"Avengers: Doomsday\" at Silverspot Cinema in Miami, Florida.",
-      "url": "https://pagesix.com/2026/12/17/celebrity-news/shakiras-sons-milan-13-and-sasha-11-look-all-grown-up-at-miami-avengers/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fsasha-piqu-mebarak-milan-piqu-152512015.jpg?w%3D685",
+      "summary": "\"Yellowstone\" star Hassie Harrison and her \"Baywatch\" castmates went through a \"brutal\" boot camp before the start of filming.",
+      "url": "https://pagesix.com/2026/12/18/celebrity-news/baywatch-star-hassie-harrison-links-brutal-lifeguard-boot-camp-to-yellowstone/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fphoto-fox-via-getty-images-152538366.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-18T01:24:28.000Z",
+      "publishedAt": "2026-12-18T07:54:52.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -264,19 +297,19 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-1e6d01aab3"
+      "eventId": "ev-7c34aae6e7"
     },
     {
-      "id": "84e0bdf2917579df",
-      "title": "Meredith Marks shuts down singer’s perplexing critique of her ‘RHOSLC’ diss track: ‘Don’t fabricate my lyrics’",
+      "id": "d92a3cd3c044022f",
+      "title": "Where to watch ‘Tulsa King’ spin-off ‘Frisco King’: Release date, episodes",
       "originalTitle": null,
-      "summary": "The Bravo star is firing back after Ashe slammed Meredith’s viral song “Manipulation & Betrayal” during an appearance on “Watch What Happens Live with Andy Cohen” this week.",
-      "url": "https://pagesix.com/2026/12/17/entertainment/meredith-marks-shuts-down-singers-perplexing-critique-of-her-rhoslc-diss-track/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F2027-fashion-show-brookfield-place-152510846.jpg",
+      "summary": "Samuel L. Jackson leads the series set in the \"Tulsa King\" universe.",
+      "url": "https://pagesix.com/2026/12/18/entertainment/where-and-when-to-watch-tulsa-king-spin-off-frisco-king/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F152497152.jpg?quality%3D90%26strip%3Dall",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-18T00:34:13.000Z",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -298,41 +331,7 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-d54becec2c"
-    },
-    {
-      "id": "563588443907eb21",
-      "title": "Justin Timberlake Says He Was Sexually Abused When He Was 3 Years Old",
-      "originalTitle": null,
-      "summary": "Justin Timberlake says he was sexually abused at an infamous daycare in Memphis when he was just 3 years old.",
-      "url": "https://www.tmz.com/2026/12/17/justin-timberlake-says-he-was-abused/",
-      "image": "",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-18T02:00:39.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "tmz",
-      "sourceName": "TMZ",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://www.tmz.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "tmz.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-9eac3917ce"
+      "eventId": "ev-916d8bf58d"
     }
   ]
 }
