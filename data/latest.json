@@ -1,13 +1,13 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T02:23:56.828Z",
+  "generatedAt": "2026-12-19T10:13:59.804Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 268,
-    "afterFilter": 42,
-    "selected": 10,
-    "domesticSelected": 7,
-    "domesticRatio": 70,
+    "totalCollected": 258,
+    "afterFilter": 44,
+    "selected": 8,
+    "domesticSelected": 5,
+    "domesticRatio": 63,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 2784
+        "ms": 1785
       },
       {
         "id": "toutiao",
@@ -27,27 +27,27 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 557
+        "ms": 888
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 29,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 552
+        "ms": 633
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 9,
+        "count": 8,
         "error": null,
         "httpStatus": 200,
-        "ms": 352
+        "ms": 404
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 518
+        "ms": 519
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 690
+        "ms": 793
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 702
+        "ms": 809
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 690
+        "ms": 794
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 949
+        "ms": 1299
       }
     ],
     "ai": {
@@ -109,32 +109,62 @@
   },
   "mustEat": [
     "e80cb8498a111967",
-    "154e7aeadd303311",
-    "e2cbdb673845bfd2"
+    "82644ad3b2c43cf4",
+    "7e737a60fd5fa9f2",
+    "7be0ab93e8657dc5"
   ],
   "sections": {
-    "life": [
-      "154e7aeadd303311",
-      "e0ea0c188084a67a"
-    ],
+    "life": [],
     "romance": [
-      "f81943ef6f886320"
+      "7e737a60fd5fa9f2",
+      "76ec888b2d6d269c"
     ],
     "oddity": [
-      "0b886a715f3dd56e"
+      "82644ad3b2c43cf4",
+      "3be2cdd2675bae32"
     ],
     "twist": [],
-    "entertainment": [
-      "ff3b020cf58b1028",
-      "e5408588d588ffb1"
-    ],
+    "entertainment": [],
     "overseas": [
-      "e2cbdb673845bfd2",
-      "fd7838aa5f23c6fe",
-      "4d409695628cc108"
+      "7be0ab93e8657dc5",
+      "866962d759ae3230",
+      "39e94d8ac2a88b8a"
     ]
   },
-  "events": [],
+  "events": [
+    {
+      "id": "ev-9a0651debc",
+      "title": "刘德华公开结婚日期",
+      "sources": [
+        "weibo",
+        "baidu"
+      ],
+      "fact": {
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
+        "mediaCount": 0,
+        "platformCount": 2
+      },
+      "timeline": [
+        {
+          "at": "2026-12-19T10:13:52.781Z",
+          "title": "刘德华公开结婚日期",
+          "source": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E5%BE%B7%E5%8D%8E%E5%85%AC%E5%BC%80%E7%BB%93%E5%A9%9A%E6%97%A5%E6%9C%9F%23&t=31&band_rank=4&Refer=top",
+          "kind": "platform"
+        },
+        {
+          "at": "2026-12-19T10:13:53.903Z",
+          "title": "刘德华结婚日期公开",
+          "source": "百度热搜",
+          "url": "https://m.baidu.com/s?word=%E5%88%98%E5%BE%B7%E5%8D%8E%E7%BB%93%E5%A9%9A%E6%97%A5%E6%9C%9F%E5%85%AC%E5%BC%80&sa=fyb_news",
+          "kind": "platform"
+        }
+      ],
+      "itemId": "76ec888b2d6d269c"
+    }
+  ],
   "items": [
     {
       "id": "e80cb8498a111967",
@@ -146,7 +176,7 @@
       "category": "family",
       "topicClass": "family",
       "contentLevel": "story",
-      "publishedAt": "2026-12-19T02:23:50.234Z",
+      "publishedAt": "2026-12-19T10:13:52.961Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -171,16 +201,16 @@
       "eventId": "ev-2ed9143d20"
     },
     {
-      "id": "154e7aeadd303311",
-      "title": "最新天文研究：“伯利恒之星”或非天文现象",
+      "id": "82644ad3b2c43cf4",
+      "title": "琼州海峡水上“一站式”多元解纷中心揭牌成立 快速调处商渔纠纷",
       "originalTitle": null,
-      "summary": "中新网北京12月19日电 (记者 孙自法)施普林格·自然旗下专业学术期刊《npj-遗产科学》最新发表一篇天文学论文称，圣经的《马太福音》中对“伯利恒之星”的描述可能与自然天体的运动不一致。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751476.shtml",
+      "summary": "中新网海口12月19日电 (吴淑红)琼州海峡水上“一站式”多元解纷中心18日在海口揭牌，通过整合水上事故处置、渔业监管、船员权益保障、司法衔接等资源，打造联动集成、高效便捷的水上矛盾多元化解平台。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751648.shtml",
       "image": "",
-      "category": "family",
-      "topicClass": "family",
+      "category": "oddity",
+      "topicClass": "scene",
       "contentLevel": "story",
-      "publishedAt": "2026-12-19T01:42:45.000Z",
+      "publishedAt": "2026-12-19T09:43:43.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "chinanews-society",
@@ -200,259 +230,55 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 78,
-      "ruleScore": 78,
-      "eventId": "ev-566597948e"
+      "score": 77,
+      "ruleScore": 77,
+      "eventId": "ev-e2036e2554"
     },
     {
-      "id": "e2cbdb673845bfd2",
-      "title": "Princess Eugenie fleeing the UK for good with her husband and children after her parents’ scandals",
+      "id": "7e737a60fd5fa9f2",
+      "title": "受强冷空气影响 两条“小三通”客运航线将持续停航",
       "originalTitle": null,
-      "summary": "Their move to Dubai is said to be \"imminent.\"",
-      "url": "https://pagesix.com/2026/12/18/royal-family/princess-eugenie-fleeing-the-uk-for-good-after-her-parents-scandals/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fembargoed-publication-uk-newspapers-24-152385445.jpg?w%3D1024",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
+      "summary": "中新网福州12月19日电 (郑江洛)据福州港客运站19日通报，福州黄岐至马祖“小三通”客运航线20日将持续停航，自19日起连续停航2天；福州马尾至马祖“小三通”客运航线自19日起连续停航3天。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751672.shtml",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
       "contentLevel": "story",
-      "publishedAt": "2026-12-19T01:34:09.000Z",
+      "publishedAt": "2026-12-19T10:03:12.000Z",
       "timeBasis": "source",
       "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
       "fact": {
         "platformCount": 0,
         "platformSources": [],
         "mediaCount": 1,
         "mediaDomains": [
-          "pagesix.com"
+          "chinanews.com.cn"
         ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-69bc54284f"
-    },
-    {
-      "id": "e0ea0c188084a67a",
-      "title": "羊只要不在狼嘴边，也就不会担心被吃。你让新加坡和俄罗斯做邻居试试？ ​​​",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://bbs.hupu.com/644681997.html",
-      "image": "",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-19T02:23:50.234Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 61,
-      "ruleScore": 61,
-      "eventId": "ev-2ef07dfb15"
-    },
-    {
-      "id": "f81943ef6f886320",
-      "title": "结婚以后才发现，男人连在家躺着的权利都没有了",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://bbs.hupu.com/644740926.html",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-19T02:23:50.234Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 65,
-      "ruleScore": 65,
-      "eventId": "ev-b2df648eae"
-    },
-    {
-      "id": "0b886a715f3dd56e",
-      "title": "“母亲卖淫供养三个女儿”居然是南方周末编的彻头彻尾的假新闻？？？？？？ ​​​",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://bbs.hupu.com/644701765.html",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-19T02:23:50.234Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
       },
       "reversal": false,
       "translated": false,
       "score": 63,
       "ruleScore": 63,
-      "eventId": "ev-f29a814978"
+      "eventId": "ev-af18556899"
     },
     {
-      "id": "ff3b020cf58b1028",
-      "title": "流水线炮制虚假人设牟利，如何追责主播背后的MCN机构？",
-      "originalTitle": null,
-      "summary": "“离异独自带娃”、生活困顿、情感失意……直播间里，不少主播靠悲情身世博取粉丝同情。粉丝打赏、私下转账之后才发现，这些坎坷经历全是剧本。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751448.shtml",
-      "image": "",
-      "category": "entertainment",
-      "topicClass": "entertainment",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-18T23:13:47.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 25,
-      "ruleScore": 25,
-      "eventId": "ev-9a8a232cc7"
-    },
-    {
-      "id": "e5408588d588ffb1",
-      "title": "“跨越山河·遇见陕西”——“同心杯”征文及短视频大赛颁奖会在西安举办",
-      "originalTitle": null,
-      "summary": "中新网西安12月18日电 (记者 党田野)“跨越山河·遇见陕西”——“同心杯”征文及短视频大赛颁奖会18日在西安举办。来自港澳台海外社团负责人、评审专家、境外获奖代表等各界代表共400余人参加颁奖会。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751363.shtml",
-      "image": "",
-      "category": "entertainment",
-      "topicClass": "entertainment",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-18T13:38:05.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 25,
-      "ruleScore": 25,
-      "eventId": "ev-5f39019d7c"
-    },
-    {
-      "id": "fd7838aa5f23c6fe",
-      "title": "What disgraced inmates Nick Reiner, Sean ‘Diddy’ Combs and others are eating for Christmas behind bars",
-      "originalTitle": null,
-      "summary": "From Cornish game hen to peanut butter sandwiches, here’s what some of Hollywood’s most notorious inmates will be eating Christmas Day.",
-      "url": "https://pagesix.com/2026/12/18/celebrity-news/what-disgraced-inmates-nick-reiner-sean-diddy-combs-and-others-are-eating-for-christmas-behind-bars/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2FGettyImages-2262692326_60f1bd.jpg?w%3D1024",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-19T00:38:58.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-b7c2919145"
-    },
-    {
-      "id": "4d409695628cc108",
-      "title": "TSA Officers Discover Knife Wrapped in Tin Foil Inside Passenger's Knee Pads",
-      "originalTitle": null,
-      "summary": "A passenger at a Maryland airport got busted trying to sneak a knife past TSA ... using a pair of knee pads to conceal the blade.",
-      "url": "https://www.tmz.com/2026/12/18/baltimore-maryland-airport-tsa-concealed-knife/",
+      "id": "7be0ab93e8657dc5",
+      "title": "这张演员照片中你能说出多少位演员的名字？",
+      "originalTitle": "How Many Actors Can You Name In This Cast Photo?",
+      "summary": "这张演员照片中你能说出多少位明星的名字？从左到右...她是 Netflix 原创限定剧中的国际象棋神童。您可能在漫威宇宙中见过她几次。这位即将到来的女演员...",
+      "url": "https://www.tmz.com/2026/12/19/how-many-actors-can-you-name-at-the-dune-premiere/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-19T02:00:47.000Z",
+      "publishedAt": "2026-12-19T08:45:00.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -471,10 +297,147 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
+      "translated": true,
+      "score": 4,
+      "ruleScore": 4,
+      "eventId": "ev-fc7b911ab7"
+    },
+    {
+      "id": "76ec888b2d6d269c",
+      "title": "刘德华公开结婚日期",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E5%BE%B7%E5%8D%8E%E5%85%AC%E5%BC%80%E7%BB%93%E5%A9%9A%E6%97%A5%E6%9C%9F%23&t=31&band_rank=4&Refer=top",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-19T10:13:52.781Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 2,
+        "platformSources": [
+          "weibo",
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
       "translated": false,
+      "score": 68,
+      "ruleScore": 68,
+      "eventId": "ev-9a0651debc"
+    },
+    {
+      "id": "3be2cdd2675bae32",
+      "title": "以新总理要哈马斯缴械冲突会升级吗",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7720939608535469611/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720939608535469611%22%2C%22hot_board_impr_id%22%3A%2220261219181352A6F9F71424B537A6F238%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BB%A5%E6%96%B0%E6%80%BB%E7%90%86%E8%A6%81%E5%93%88%E9%A9%AC%E6%96%AF%E7%BC%B4%E6%A2%B0%E5%86%B2%E7%AA%81%E4%BC%9A%E5%8D%87%E7%BA%A7%E5%90%97%22%7D&rank=&style_id=40132&topic_id=7720939608535469611",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/935e11c7b31a46c68512b61ac8bfd927~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800230400&x-signature=e17wNN8NZlHd9448Mas6eYdAQ08%3D",
+      "category": "oddity",
+      "topicClass": "scene",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-19T10:13:53.035Z",
+      "timeBasis": "fetch",
+      "heat": 108210,
+      "sourceId": "toutiao",
+      "sourceName": "今日头条·热榜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.toutiao.com/",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "toutiao"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 57,
+      "ruleScore": 57,
+      "eventId": "ev-b6b9c94b41"
+    },
+    {
+      "id": "866962d759ae3230",
+      "title": "戴克斯·谢泼德回忆起向家人暴露酗酒问题的假期事件",
+      "originalTitle": "Dax Shepard recalls holiday incident that exposed drinking problem to his family",
+      "summary": "谢泼德和妻子克里斯汀·贝尔于 2013 年结婚，并生下了两个女儿。",
+      "url": "https://pagesix.com/2026/12/18/celebrity-news/dax-shepard-recalls-holiday-incident-that-exposed-drinking-problem-to-his-family/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fdax-shepard-seen-november-25-152606186.jpg",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-19T03:27:34.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-b051e72bce"
+      "eventId": "ev-ad3ca25b49"
+    },
+    {
+      "id": "39e94d8ac2a88b8a",
+      "title": "臭名昭著的私人贾斯汀·汀布莱克和杰西卡·贝尔的儿子在《汀布莱克》纪录片中出人意料地客串",
+      "originalTitle": "Notoriously private Justin Timberlake and Jessica Biel’s sons make unexpected cameo in ‘Timberlake’ doc",
+      "summary": "这部由四部分组成的系列纪录片揭露了许多有关这位“SexyBack”热门制作人的爆炸性事件。",
+      "url": "https://pagesix.com/2026/12/18/parents/justin-timberlake-and-jessica-biels-sons-silas-and-phineas-appear-in-documentary/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fjustin-timberlake-jessica-biels-sons-152613548.jpg",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-19T02:59:42.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-d295d6fd5d"
     }
   ]
 }
