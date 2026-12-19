@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T10:13:59.804Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-19T17:14:25.027Z",
   "timezone": "Asia/Shanghai",
   "meta": {
     "totalCollected": 258,
     "afterFilter": 44,
-    "selected": 8,
-    "domesticSelected": 5,
-    "domesticRatio": 63,
+    "selected": 7,
+    "domesticSelected": 4,
+    "domesticRatio": 57,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1785
+        "ms": 1320
       },
       {
         "id": "toutiao",
@@ -27,27 +27,27 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 888
+        "ms": 1064
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 633
+        "ms": 630
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 8,
+        "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 404
+        "ms": 544
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 519
+        "ms": 624
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 793
+        "ms": 716
       },
       {
         "id": "hupu",
@@ -77,7 +77,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 809
+        "ms": 710
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 794
+        "ms": 697
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1299
+        "ms": 1268
       }
     ],
     "ai": {
@@ -108,75 +108,39 @@
     "totalSources": 9
   },
   "mustEat": [
-    "e80cb8498a111967",
-    "82644ad3b2c43cf4",
-    "7e737a60fd5fa9f2",
-    "7be0ab93e8657dc5"
+    "1bcc4dae00526fc4",
+    "0ea5a74bd8337c82",
+    "5d73f10a955d8686"
   ],
   "sections": {
     "life": [],
     "romance": [
-      "7e737a60fd5fa9f2",
-      "76ec888b2d6d269c"
+      "0ea5a74bd8337c82"
     ],
     "oddity": [
-      "82644ad3b2c43cf4",
-      "3be2cdd2675bae32"
+      "510b7de85d72e915"
     ],
     "twist": [],
     "entertainment": [],
     "overseas": [
       "7be0ab93e8657dc5",
-      "866962d759ae3230",
-      "39e94d8ac2a88b8a"
+      "f6f4d8e3a315fa92",
+      "41e4e352ff8d4c26"
     ]
   },
-  "events": [
-    {
-      "id": "ev-9a0651debc",
-      "title": "刘德华公开结婚日期",
-      "sources": [
-        "weibo",
-        "baidu"
-      ],
-      "fact": {
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
-        "mediaCount": 0,
-        "platformCount": 2
-      },
-      "timeline": [
-        {
-          "at": "2026-12-19T10:13:52.781Z",
-          "title": "刘德华公开结婚日期",
-          "source": "微博热搜",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E5%BE%B7%E5%8D%8E%E5%85%AC%E5%BC%80%E7%BB%93%E5%A9%9A%E6%97%A5%E6%9C%9F%23&t=31&band_rank=4&Refer=top",
-          "kind": "platform"
-        },
-        {
-          "at": "2026-12-19T10:13:53.903Z",
-          "title": "刘德华结婚日期公开",
-          "source": "百度热搜",
-          "url": "https://m.baidu.com/s?word=%E5%88%98%E5%BE%B7%E5%8D%8E%E7%BB%93%E5%A9%9A%E6%97%A5%E6%9C%9F%E5%85%AC%E5%BC%80&sa=fyb_news",
-          "kind": "platform"
-        }
-      ],
-      "itemId": "76ec888b2d6d269c"
-    }
-  ],
+  "events": [],
   "items": [
     {
-      "id": "e80cb8498a111967",
-      "title": "急 急 急 有没有兄弟帮忙分析",
+      "id": "1bcc4dae00526fc4",
+      "title": "“你爸妈知道你要结婚，就该把房子准备好”",
       "originalTitle": null,
-      "summary": "昨天晚上在x上碰见一个女生 是同城的 开始聊了之后立马发了张照片过来 然后就互发了一下 加上q之后白天一直聊着 老弟我也是没打过球 性子比较急 周末约她出来 但是没说打球的事 她说周末可以 去猫咖 后面也一直给我发照片和视频 然后她就说周末要不要... 感觉好快啊 平常聊天也感觉她是想要的人 然后她说她之前在灵魂软件上打过一次球 我说订房后要给我A",
-      "url": "https://bbs.hupu.com/644699198.html",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644741218.html",
       "image": "",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-19T10:13:52.961Z",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-19T17:14:19.593Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -196,77 +160,111 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 83,
-      "ruleScore": 83,
-      "eventId": "ev-2ed9143d20"
+      "score": 65,
+      "ruleScore": 65,
+      "eventId": "ev-7150f481c4"
     },
     {
-      "id": "82644ad3b2c43cf4",
-      "title": "琼州海峡水上“一站式”多元解纷中心揭牌成立 快速调处商渔纠纷",
+      "id": "0ea5a74bd8337c82",
+      "title": "霍启山大婚后首亮相",
       "originalTitle": null,
-      "summary": "中新网海口12月19日电 (吴淑红)琼州海峡水上“一站式”多元解纷中心18日在海口揭牌，通过整合水上事故处置、渔业监管、船员权益保障、司法衔接等资源，打造联动集成、高效便捷的水上矛盾多元化解平台。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751648.shtml",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "scene",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-19T09:43:43.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 77,
-      "ruleScore": 77,
-      "eventId": "ev-e2036e2554"
-    },
-    {
-      "id": "7e737a60fd5fa9f2",
-      "title": "受强冷空气影响 两条“小三通”客运航线将持续停航",
-      "originalTitle": null,
-      "summary": "中新网福州12月19日电 (郑江洛)据福州港客运站19日通报，福州黄岐至马祖“小三通”客运航线20日将持续停航，自19日起连续停航2天；福州马尾至马祖“小三通”客运航线自19日起连续停航3天。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751672.shtml",
-      "image": "",
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7720889064438055450/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720889064438055450%22%2C%22hot_board_impr_id%22%3A%2220261220011419E2F6D101FBC677392D59%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A4%A7%E5%A9%9A%E5%90%8E%E9%A6%96%E4%BA%AE%E7%9B%B8%22%7D&rank=&style_id=40132&topic_id=7720889064438055450",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/ca5c19fb02f14d56b192447f7e4cbcba~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800230400&x-signature=NoQQB%2FEYt1sopAFitN276YP9zw4%3D",
       "category": "romance",
       "topicClass": "romance",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-19T10:03:12.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-19T17:14:19.943Z",
+      "timeBasis": "fetch",
+      "heat": 4952806,
+      "sourceId": "toutiao",
+      "sourceName": "今日头条·热榜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "sourceHomepage": "https://www.toutiao.com/",
       "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
+        "platformCount": 1,
+        "platformSources": [
+          "toutiao"
         ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
       },
       "reversal": false,
       "translated": false,
       "score": 63,
       "ruleScore": 63,
-      "eventId": "ev-af18556899"
+      "eventId": "ev-23d2f4d5b3"
+    },
+    {
+      "id": "5d73f10a955d8686",
+      "title": "刘德华披露结婚日期",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7720597073911677450/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720597073911677450%22%2C%22hot_board_impr_id%22%3A%2220261220011419E2F6D101FBC677392D59%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%88%98%E5%BE%B7%E5%8D%8E%E6%8A%AB%E9%9C%B2%E7%BB%93%E5%A9%9A%E6%97%A5%E6%9C%9F%22%7D&rank=&style_id=40132&topic_id=7720597073911677450",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/811eea4420b4421ba7b4b77c66971f48~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800230400&x-signature=tQqidQlSMrv%2F09JRqIxHclotPHE%3D",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-19T17:14:19.943Z",
+      "timeBasis": "fetch",
+      "heat": 4055014,
+      "sourceId": "toutiao",
+      "sourceName": "今日头条·热榜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.toutiao.com/",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "toutiao"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-d8a2c93fa7"
+    },
+    {
+      "id": "510b7de85d72e915",
+      "title": "特朗普说不卖给中国芯片相当荒唐",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E4%B8%8D%E5%8D%96%E7%BB%99%E4%B8%AD%E5%9B%BD%E8%8A%AF%E7%89%87%E7%9B%B8%E5%BD%93%E8%8D%92%E5%94%90%23&t=31&band_rank=18&Refer=top",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-19T17:14:19.510Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "weibo"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-db797c98e2"
     },
     {
       "id": "7be0ab93e8657dc5",
@@ -298,90 +296,21 @@
       },
       "reversal": false,
       "translated": true,
-      "score": 4,
-      "ruleScore": 4,
+      "score": 2,
+      "ruleScore": 2,
       "eventId": "ev-fc7b911ab7"
     },
     {
-      "id": "76ec888b2d6d269c",
-      "title": "刘德华公开结婚日期",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E5%BE%B7%E5%8D%8E%E5%85%AC%E5%BC%80%E7%BB%93%E5%A9%9A%E6%97%A5%E6%9C%9F%23&t=31&band_rank=4&Refer=top",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-19T10:13:52.781Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "weibo",
-      "sourceName": "微博热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://s.weibo.com/top/summary",
-      "fact": {
-        "platformCount": 2,
-        "platformSources": [
-          "weibo",
-          "baidu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 68,
-      "ruleScore": 68,
-      "eventId": "ev-9a0651debc"
-    },
-    {
-      "id": "3be2cdd2675bae32",
-      "title": "以新总理要哈马斯缴械冲突会升级吗",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7720939608535469611/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720939608535469611%22%2C%22hot_board_impr_id%22%3A%2220261219181352A6F9F71424B537A6F238%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BB%A5%E6%96%B0%E6%80%BB%E7%90%86%E8%A6%81%E5%93%88%E9%A9%AC%E6%96%AF%E7%BC%B4%E6%A2%B0%E5%86%B2%E7%AA%81%E4%BC%9A%E5%8D%87%E7%BA%A7%E5%90%97%22%7D&rank=&style_id=40132&topic_id=7720939608535469611",
-      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/935e11c7b31a46c68512b61ac8bfd927~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800230400&x-signature=e17wNN8NZlHd9448Mas6eYdAQ08%3D",
-      "category": "oddity",
-      "topicClass": "scene",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-19T10:13:53.035Z",
-      "timeBasis": "fetch",
-      "heat": 108210,
-      "sourceId": "toutiao",
-      "sourceName": "今日头条·热榜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.toutiao.com/",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "toutiao"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 57,
-      "ruleScore": 57,
-      "eventId": "ev-b6b9c94b41"
-    },
-    {
-      "id": "866962d759ae3230",
-      "title": "戴克斯·谢泼德回忆起向家人暴露酗酒问题的假期事件",
-      "originalTitle": "Dax Shepard recalls holiday incident that exposed drinking problem to his family",
-      "summary": "谢泼德和妻子克里斯汀·贝尔于 2013 年结婚，并生下了两个女儿。",
-      "url": "https://pagesix.com/2026/12/18/celebrity-news/dax-shepard-recalls-holiday-incident-that-exposed-drinking-problem-to-his-family/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fdax-shepard-seen-november-25-152606186.jpg",
+      "id": "f6f4d8e3a315fa92",
+      "title": "玛丽亚·凯莉的儿子摩洛哥人在全家去阿斯彭度假期间比歌手还要高大",
+      "originalTitle": "Mariah Carey’s son, Moroccan, towers over singer during family holiday trip to Aspen",
+      "summary": "周五，两人被发现离开名人聚集地 Casa Tua。",
+      "url": "https://pagesix.com/2026/12/19/parents/mariah-careys-son-moroccan-towers-over-singer-during-family-holiday-trip-to-aspen/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fmariah-carey-wants-christmas-fabulous-152624514.jpg?w%3D683",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-19T03:27:34.000Z",
+      "publishedAt": "2026-12-19T17:11:23.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -403,19 +332,19 @@
       "translated": true,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-ad3ca25b49"
+      "eventId": "ev-7dec835a59"
     },
     {
-      "id": "39e94d8ac2a88b8a",
-      "title": "臭名昭著的私人贾斯汀·汀布莱克和杰西卡·贝尔的儿子在《汀布莱克》纪录片中出人意料地客串",
-      "originalTitle": "Notoriously private Justin Timberlake and Jessica Biel’s sons make unexpected cameo in ‘Timberlake’ doc",
-      "summary": "这部由四部分组成的系列纪录片揭露了许多有关这位“SexyBack”热门制作人的爆炸性事件。",
-      "url": "https://pagesix.com/2026/12/18/parents/justin-timberlake-and-jessica-biels-sons-silas-and-phineas-appear-in-documentary/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fjustin-timberlake-jessica-biels-sons-152613548.jpg",
+      "id": "41e4e352ff8d4c26",
+      "title": "克里斯蒂娜·里奇在揭露真相的纪录片发布后似乎对前联合主演贾斯汀·汀布莱克产生了阴影",
+      "originalTitle": "Christina Ricci seemingly shades former co-star Justin Timberlake following tell-all documentary release",
+      "summary": "目前还不清楚是什么原因导致这位《卡斯帕》女演员分享了关于她的《黑蛇呻吟》联合主演的神秘帖子。",
+      "url": "https://pagesix.com/2026/12/19/celebrity-news/christina-ricci-seemingly-shades-justin-timberlake-following-documentary-release/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fchristina-ricci-speaks-newport-beach-152658892.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-19T02:59:42.000Z",
+      "publishedAt": "2026-12-19T16:40:48.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -437,7 +366,7 @@
       "translated": true,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-d295d6fd5d"
+      "eventId": "ev-80b4e15a65"
     }
   ]
 }
