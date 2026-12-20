@@ -1,10 +1,10 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T02:02:05.740Z",
+  "generatedAt": "2026-12-20T10:18:35.612Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 266,
-    "afterFilter": 55,
+    "totalCollected": 257,
+    "afterFilter": 51,
     "selected": 8,
     "domesticSelected": 5,
     "domesticRatio": 63,
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1533
+        "ms": 2632
       },
       {
         "id": "toutiao",
@@ -27,17 +27,17 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 785
+        "ms": 509
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 28,
+        "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 657
+        "ms": 566
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 392
+        "ms": 347
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 423
+        "ms": 476
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 723
+        "ms": 709
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 713
+        "ms": 697
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 663
+        "ms": 696
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 606
+        "ms": 11198
       }
     ],
     "ai": {
@@ -108,31 +108,31 @@
     "totalSources": 9
   },
   "mustEat": [
+    "a35b06e30922d876",
     "42ce4b793b7919f8",
-    "5bb763721cd1228b"
+    "dc819977812ed196"
   ],
   "sections": {
-    "life": [
-      "86812214a69fdea6"
-    ],
+    "life": [],
     "romance": [
-      "9df4c26c92a20844"
+      "42ce4b793b7919f8",
+      "2976afe2c8e263fb"
     ],
     "oddity": [
-      "154c6c072c660636"
+      "baa46ebd9a47ce19"
     ],
     "twist": [],
     "entertainment": [],
     "overseas": [
-      "5bb763721cd1228b",
-      "037b31f3dea5a97e",
-      "2b3ba7680ea408ba"
+      "dc819977812ed196",
+      "49e1619019409b0f",
+      "b8fcdabe672212ad"
     ]
   },
   "events": [
     {
-      "id": "ev-9f8d70cc6e",
-      "title": "父亲写保证书阻止女儿离婚 法院判了",
+      "id": "ev-2f8f32f26c",
+      "title": "脑瘫女孩被帅小伙倒追已结婚怀孕",
       "sources": [
         "toutiao",
         "baidu"
@@ -146,24 +146,65 @@
       },
       "timeline": [
         {
-          "at": "2026-12-19T10:13:53.035Z",
-          "title": "父亲写保证书阻止女儿离婚 法院判了",
-          "source": "今日头条·热榜",
-          "url": "https://www.toutiao.com/trending/7720202235992424998/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720202235992424998%22%2C%22hot_board_impr_id%22%3A%2220261219181352A6F9F71424B537A6F238%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%88%B6%E4%BA%B2%E5%86%99%E4%BF%9D%E8%AF%81%E4%B9%A6%E9%98%BB%E6%AD%A2%E5%A5%B3%E5%84%BF%E7%A6%BB%E5%A9%9A+%E6%B3%95%E9%99%A2%E5%88%A4%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7720202235992424998",
+          "at": "2026-12-20T02:01:59.437Z",
+          "title": "脑瘫女孩被帅小伙倒追已结婚怀孕",
+          "source": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E8%A2%AB%E5%B8%85%E5%B0%8F%E4%BC%99%E5%80%92%E8%BF%BD%E5%B7%B2%E7%BB%93%E5%A9%9A%E6%80%80%E5%AD%95%23&t=31&band_rank=1&Refer=top",
           "kind": "platform"
         },
         {
-          "at": "2026-12-20T02:02:00.285Z",
-          "title": "父亲私下写保证书阻止女儿离婚",
+          "at": "2026-12-20T10:18:19.800Z",
+          "title": "脑瘫女孩被帅小伙倒追已结婚怀孕",
+          "source": "今日头条·热榜",
+          "url": "https://www.toutiao.com/trending/7721143847644267058/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721143847644267058%22%2C%22hot_board_impr_id%22%3A%22202612201818196B24B8D952B55429CFAB%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E8%A2%AB%E5%B8%85%E5%B0%8F%E4%BC%99%E5%80%92%E8%BF%BD%E5%B7%B2%E7%BB%93%E5%A9%9A%E6%80%80%E5%AD%95%22%7D&rank=&style_id=40132&topic_id=7721143847644267058",
+          "kind": "platform"
+        },
+        {
+          "at": "2026-12-20T10:18:21.886Z",
+          "title": "脑瘫女孩被帅小伙追求已结婚怀孕",
           "source": "百度热搜",
-          "url": "https://m.baidu.com/s?word=%E7%88%B6%E4%BA%B2%E7%A7%81%E4%B8%8B%E5%86%99%E4%BF%9D%E8%AF%81%E4%B9%A6%E9%98%BB%E6%AD%A2%E5%A5%B3%E5%84%BF%E7%A6%BB%E5%A9%9A&sa=fyb_news",
+          "url": "https://m.baidu.com/s?word=%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E8%A2%AB%E5%B8%85%E5%B0%8F%E4%BC%99%E8%BF%BD%E6%B1%82%E5%B7%B2%E7%BB%93%E5%A9%9A%E6%80%80%E5%AD%95&sa=fyb_news",
           "kind": "platform"
         }
       ],
-      "itemId": "ef936951e3233b4f"
+      "itemId": "40bf9c228cdddd19"
     }
   ],
   "items": [
+    {
+      "id": "a35b06e30922d876",
+      "title": "宫百万这件事，好像没那么简单",
+      "originalTitle": null,
+      "summary": "1 是4000人的居民区，围墙高度随便一个熊孩子都能翻过去\n 2 隔壁不到200米有社区儿童医院\n 3 2024年他们牵着老虎出门被居民报警\n 4 次年又有人报警\n 5 用私人动物园的名义办证，但养在自家住宅\n 6 白虎在乌克兰属于黑色产业链\n 7 乌克兰官方说这个地方没有登记任何野生动物饲养或者经营主体(这个和5好像有点矛盾，具体啥情况我也不知道)\n 8 乌克兰动物保护法第25条第11款明确规定，禁止在私人住宅或者居民用地养大型猛兽\n 9 这件事好像是刑事案件",
+      "url": "https://bbs.hupu.com/644745244.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "scene",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-20T10:18:19.994Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 85,
+      "ruleScore": 85,
+      "eventId": "ev-d8decb0af0"
+    },
     {
       "id": "42ce4b793b7919f8",
       "title": "老爸长期出轨，有点让我不敢相信",
@@ -174,7 +215,7 @@
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "story",
-      "publishedAt": "2026-12-20T02:01:59.496Z",
+      "publishedAt": "2026-12-20T10:18:19.994Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -199,16 +240,16 @@
       "eventId": "ev-b9d3e06b75"
     },
     {
-      "id": "5bb763721cd1228b",
-      "title": "Lily Collins no-shows ‘Emily in Paris’ event after learning JD Vance would attend",
+      "id": "dc819977812ed196",
+      "title": "Heather Locklear says she hid in a closet to avoid being caught lying to Tom Cruise",
       "originalTitle": null,
-      "summary": "According to Vanity Fair, Collins, 37, was expected to appear at French Ambassador Aurélien Lechevallier's residence in Washington, D.C., for a short conversation about the popular Netflix series.",
-      "url": "https://pagesix.com/2026/12/19/media/lily-collins-no-shows-emily-in-paris-event-after-learning-jd-vance-would-attend/",
-      "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fparis-france-actress-lily-collins-152315374.jpg?w%3D732",
+      "summary": "Heather Locklear once hid in a closet to avoid hanging out with a future Academy Award-nominated actor after lying to him, early in both of their careers.",
+      "url": "https://pagesix.com/2026/12/20/celebrity-news/heather-locklear-hid-in-a-closet-to-avoid-tom-cruise-early-in-her-hollywood-career/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fphoto-ron-galella-ron-galella-152722151.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-20T01:25:29.000Z",
+      "publishedAt": "2026-12-20T08:43:26.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -230,53 +271,19 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-72710490d3"
+      "eventId": "ev-583ae86ab9"
     },
     {
-      "id": "86812214a69fdea6",
-      "title": "罗素兄弟直言《复联 5》不是打安全牌的电影，上映前已清楚哪里会有争议，并深思熟虑过，怎样看待这一表态？",
+      "id": "2976afe2c8e263fb",
+      "title": "脑瘫女孩被帅小伙追求已结婚怀孕",
       "originalTitle": null,
       "summary": "",
-      "url": "https://www.zhihu.com/question/2117579452280595716",
-      "image": "",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-20T02:01:59.506Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "zhihu",
-      "sourceName": "知乎热榜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.zhihu.com/hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "zhihu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 53,
-      "ruleScore": 53,
-      "eventId": "ev-f96ed0e280"
-    },
-    {
-      "id": "9df4c26c92a20844",
-      "title": "父亲私下写保证书阻止女儿离婚",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E7%88%B6%E4%BA%B2%E7%A7%81%E4%B8%8B%E5%86%99%E4%BF%9D%E8%AF%81%E4%B9%A6%E9%98%BB%E6%AD%A2%E5%A5%B3%E5%84%BF%E7%A6%BB%E5%A9%9A&sa=fyb_news",
+      "url": "https://m.baidu.com/s?word=%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E8%A2%AB%E5%B8%85%E5%B0%8F%E4%BC%99%E8%BF%BD%E6%B1%82%E5%B7%B2%E7%BB%93%E5%A9%9A%E6%80%80%E5%AD%95&sa=fyb_news",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-20T02:02:00.285Z",
+      "publishedAt": "2026-12-20T10:18:21.886Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "baidu",
@@ -299,29 +306,29 @@
       "translated": false,
       "score": 66,
       "ruleScore": 66,
-      "eventId": "ev-9f8d70cc6e"
+      "eventId": "ev-2f8f32f26c"
     },
     {
-      "id": "154c6c072c660636",
-      "title": "曼城门将超级巨大离谱失误",
+      "id": "baa46ebd9a47ce19",
+      "title": "一刀划开猪肉 竟然掏出一只大金镯",
       "originalTitle": null,
       "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%BC%E5%9F%8E%E9%97%A8%E5%B0%86%E8%B6%85%E7%BA%A7%E5%B7%A8%E5%A4%A7%E7%A6%BB%E8%B0%B1%E5%A4%B1%E8%AF%AF%23&t=31&band_rank=18&Refer=top",
+      "url": "https://m.baidu.com/s?word=%E4%B8%80%E5%88%80%E5%88%92%E5%BC%80%E7%8C%AA%E8%82%89+%E7%AB%9F%E7%84%B6%E6%8E%8F%E5%87%BA%E4%B8%80%E5%8F%AA%E5%A4%A7%E9%87%91%E9%95%AF&sa=fyb_news",
       "image": "",
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-20T02:01:59.437Z",
+      "publishedAt": "2026-12-20T10:18:21.886Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "weibo",
-      "sourceName": "微博热搜",
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "weibo"
+          "baidu"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -331,21 +338,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 63,
-      "ruleScore": 63,
-      "eventId": "ev-b1c944ebbc"
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-2317d9757b"
     },
     {
-      "id": "037b31f3dea5a97e",
-      "title": "Timothée Chalamet hosts the last ‘SNL’ of 2026—Here’s where to watch it",
+      "id": "49e1619019409b0f",
+      "title": "Kat Dennings recalls brutal body-shaming after studio exec demanded her ‘thunderous’ arms be hidden",
       "originalTitle": null,
-      "summary": "Chalamet becomes a four-timer tonight, as he hosts his second holiday episode.",
-      "url": "https://pagesix.com/2026/12/19/entertainment/how-to-watch-timothee-chalamet-host-the-last-snl-of-2026/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F152564236.jpg?quality%3D90%26strip%3Dall",
+      "summary": "Dennings previously defended Billie Eilish against body shamers.",
+      "url": "https://pagesix.com/2026/12/19/celebrity-news/kat-dennings-recalls-studio-exec-body-shaming-her-over-her-arms/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fkat-dennings-recalls-brutal-body-152705818.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-20T00:30:00.000Z",
+      "publishedAt": "2026-12-20T02:44:35.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -367,19 +374,19 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-86568c3fa7"
+      "eventId": "ev-da498bd2d7"
     },
     {
-      "id": "2b3ba7680ea408ba",
-      "title": "Stars and Scars -- You Be the Judge",
+      "id": "b8fcdabe672212ad",
+      "title": "Erika Jayne Settles Divorce From Tom Girardi After His Embezzlement Case, Incarceration",
       "originalTitle": null,
-      "summary": "Luigi Mangione's sentence divides the nation, Justin Timberlake's childhood trauma draws more questions than sympathy ...",
-      "url": "https://www.tmz.com/2026/12/19/polls-you-be-the-judge/",
+      "summary": "\"The Real Housewives of Beverly Hills\" star Erika Jayne has hashed out a divorce deal with her estranged husband, Tom Girardi ... TMZ has learned.",
+      "url": "https://www.tmz.com/2026/12/20/erika-jayne-tom-girardi-divorce-finalized/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-19T08:25:50.000Z",
+      "publishedAt": "2026-12-20T09:00:32.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -401,21 +408,21 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-170e5bd560"
+      "eventId": "ev-1669358064"
     },
     {
-      "id": "ef936951e3233b4f",
-      "title": "父亲写保证书阻止女儿离婚 法院判了",
+      "id": "40bf9c228cdddd19",
+      "title": "脑瘫女孩被帅小伙倒追已结婚怀孕",
       "originalTitle": null,
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7720202235992424998/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720202235992424998%22%2C%22hot_board_impr_id%22%3A%2220261220100159344A3E6641CCC4C6F7C6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%88%B6%E4%BA%B2%E5%86%99%E4%BF%9D%E8%AF%81%E4%B9%A6%E9%98%BB%E6%AD%A2%E5%A5%B3%E5%84%BF%E7%A6%BB%E5%A9%9A+%E6%B3%95%E9%99%A2%E5%88%A4%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7720202235992424998",
-      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/bb7002701815477e9f3f0dff2afab353~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800316800&x-signature=1UyP%2BdDIwkFxC46j7u487bAqtw4%3D",
+      "url": "https://www.toutiao.com/trending/7721143847644267058/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721143847644267058%22%2C%22hot_board_impr_id%22%3A%22202612201818196B24B8D952B55429CFAB%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E8%A2%AB%E5%B8%85%E5%B0%8F%E4%BC%99%E5%80%92%E8%BF%BD%E5%B7%B2%E7%BB%93%E5%A9%9A%E6%80%80%E5%AD%95%22%7D&rank=&style_id=40132&topic_id=7721143847644267058",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/47db626a7a074bafbec6d7e364793f4a~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800316800&x-signature=Ufr5FrQGA0r1uN9lsaL%2BFDz2Z7k%3D",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-20T02:01:59.564Z",
+      "publishedAt": "2026-12-20T10:18:19.800Z",
       "timeBasis": "fetch",
-      "heat": 114187,
+      "heat": 311201,
       "sourceId": "toutiao",
       "sourceName": "今日头条·热榜",
       "sourceGroup": "cn",
@@ -436,7 +443,7 @@
       "translated": false,
       "score": 66,
       "ruleScore": 66,
-      "eventId": "ev-9f8d70cc6e"
+      "eventId": "ev-2f8f32f26c"
     }
   ]
 }
