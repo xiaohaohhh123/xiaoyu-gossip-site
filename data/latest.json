@@ -1,13 +1,13 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-19T17:14:25.027Z",
+  "generatedAt": "2026-12-20T02:02:05.740Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 258,
-    "afterFilter": 44,
-    "selected": 7,
-    "domesticSelected": 4,
-    "domesticRatio": 57,
+    "totalCollected": 266,
+    "afterFilter": 55,
+    "selected": 8,
+    "domesticSelected": 5,
+    "domesticRatio": 63,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1320
+        "ms": 1533
       },
       {
         "id": "toutiao",
@@ -27,17 +27,17 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 1064
+        "ms": 785
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 29,
+        "count": 28,
         "error": null,
         "httpStatus": 200,
-        "ms": 630
+        "ms": 657
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 544
+        "ms": 392
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 624
+        "ms": 423
       },
       {
         "id": "zhihu",
@@ -67,17 +67,17 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 716
+        "ms": 723
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 20,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 710
+        "ms": 713
       },
       {
         "id": "douyin",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 697
+        "ms": 663
       },
       {
         "id": "chinanews-society",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1268
+        "ms": 606
       }
     ],
     "ai": {
@@ -108,39 +108,73 @@
     "totalSources": 9
   },
   "mustEat": [
-    "1bcc4dae00526fc4",
-    "0ea5a74bd8337c82",
-    "5d73f10a955d8686"
+    "42ce4b793b7919f8",
+    "5bb763721cd1228b"
   ],
   "sections": {
-    "life": [],
+    "life": [
+      "86812214a69fdea6"
+    ],
     "romance": [
-      "0ea5a74bd8337c82"
+      "9df4c26c92a20844"
     ],
     "oddity": [
-      "510b7de85d72e915"
+      "154c6c072c660636"
     ],
     "twist": [],
     "entertainment": [],
     "overseas": [
-      "7be0ab93e8657dc5",
-      "f6f4d8e3a315fa92",
-      "41e4e352ff8d4c26"
+      "5bb763721cd1228b",
+      "037b31f3dea5a97e",
+      "2b3ba7680ea408ba"
     ]
   },
-  "events": [],
+  "events": [
+    {
+      "id": "ev-9f8d70cc6e",
+      "title": "父亲写保证书阻止女儿离婚 法院判了",
+      "sources": [
+        "toutiao",
+        "baidu"
+      ],
+      "fact": {
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
+        "mediaCount": 0,
+        "platformCount": 2
+      },
+      "timeline": [
+        {
+          "at": "2026-12-19T10:13:53.035Z",
+          "title": "父亲写保证书阻止女儿离婚 法院判了",
+          "source": "今日头条·热榜",
+          "url": "https://www.toutiao.com/trending/7720202235992424998/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720202235992424998%22%2C%22hot_board_impr_id%22%3A%2220261219181352A6F9F71424B537A6F238%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%88%B6%E4%BA%B2%E5%86%99%E4%BF%9D%E8%AF%81%E4%B9%A6%E9%98%BB%E6%AD%A2%E5%A5%B3%E5%84%BF%E7%A6%BB%E5%A9%9A+%E6%B3%95%E9%99%A2%E5%88%A4%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7720202235992424998",
+          "kind": "platform"
+        },
+        {
+          "at": "2026-12-20T02:02:00.285Z",
+          "title": "父亲私下写保证书阻止女儿离婚",
+          "source": "百度热搜",
+          "url": "https://m.baidu.com/s?word=%E7%88%B6%E4%BA%B2%E7%A7%81%E4%B8%8B%E5%86%99%E4%BF%9D%E8%AF%81%E4%B9%A6%E9%98%BB%E6%AD%A2%E5%A5%B3%E5%84%BF%E7%A6%BB%E5%A9%9A&sa=fyb_news",
+          "kind": "platform"
+        }
+      ],
+      "itemId": "ef936951e3233b4f"
+    }
+  ],
   "items": [
     {
-      "id": "1bcc4dae00526fc4",
-      "title": "“你爸妈知道你要结婚，就该把房子准备好”",
+      "id": "42ce4b793b7919f8",
+      "title": "老爸长期出轨，有点让我不敢相信",
       "originalTitle": null,
-      "summary": "",
-      "url": "https://bbs.hupu.com/644741218.html",
+      "summary": "不记得具体什么时候了，应该是高二的时候，我坐我老爸车上看到我老爸手机屏幕，他当时在跟人聊天那个聊天记录，当时我看着就挺怀疑的，但我觉得我爸应该不是那种人，也就没有多想。\n 然后从大概几个月之前，我老爸老妈就开始吵架，然后我妈在陪读期间也经常一个人到厨房关上门一直在那说什么情绪很激动，但后来他们两个一起在我面前出现的时候还挺和气的。知道有一次我中午睡觉门没有关严实，我妈房间门也没关，我听到他拿语音输入说什么早上吃完早饭就去那个⌚️子的那个地方混啥的我才确定了。",
+      "url": "https://bbs.hupu.com/644747029.html",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-19T17:14:19.593Z",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-20T02:01:59.496Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -160,31 +194,65 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 65,
-      "ruleScore": 65,
-      "eventId": "ev-7150f481c4"
+      "score": 71,
+      "ruleScore": 71,
+      "eventId": "ev-b9d3e06b75"
     },
     {
-      "id": "0ea5a74bd8337c82",
-      "title": "霍启山大婚后首亮相",
+      "id": "5bb763721cd1228b",
+      "title": "Lily Collins no-shows ‘Emily in Paris’ event after learning JD Vance would attend",
+      "originalTitle": null,
+      "summary": "According to Vanity Fair, Collins, 37, was expected to appear at French Ambassador Aurélien Lechevallier's residence in Washington, D.C., for a short conversation about the popular Netflix series.",
+      "url": "https://pagesix.com/2026/12/19/media/lily-collins-no-shows-emily-in-paris-event-after-learning-jd-vance-would-attend/",
+      "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fparis-france-actress-lily-collins-152315374.jpg?w%3D732",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-20T01:25:29.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-72710490d3"
+    },
+    {
+      "id": "86812214a69fdea6",
+      "title": "罗素兄弟直言《复联 5》不是打安全牌的电影，上映前已清楚哪里会有争议，并深思熟虑过，怎样看待这一表态？",
       "originalTitle": null,
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7720889064438055450/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720889064438055450%22%2C%22hot_board_impr_id%22%3A%2220261220011419E2F6D101FBC677392D59%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A4%A7%E5%A9%9A%E5%90%8E%E9%A6%96%E4%BA%AE%E7%9B%B8%22%7D&rank=&style_id=40132&topic_id=7720889064438055450",
-      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/ca5c19fb02f14d56b192447f7e4cbcba~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800230400&x-signature=NoQQB%2FEYt1sopAFitN276YP9zw4%3D",
-      "category": "romance",
-      "topicClass": "romance",
+      "url": "https://www.zhihu.com/question/2117579452280595716",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-19T17:14:19.943Z",
+      "publishedAt": "2026-12-20T02:01:59.506Z",
       "timeBasis": "fetch",
-      "heat": 4952806,
-      "sourceId": "toutiao",
-      "sourceName": "今日头条·热榜",
+      "heat": 0,
+      "sourceId": "zhihu",
+      "sourceName": "知乎热榜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://www.toutiao.com/",
+      "sourceHomepage": "https://www.zhihu.com/hot",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "toutiao"
+          "zhihu"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -194,31 +262,32 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 63,
-      "ruleScore": 63,
-      "eventId": "ev-23d2f4d5b3"
+      "score": 53,
+      "ruleScore": 53,
+      "eventId": "ev-f96ed0e280"
     },
     {
-      "id": "5d73f10a955d8686",
-      "title": "刘德华披露结婚日期",
+      "id": "9df4c26c92a20844",
+      "title": "父亲私下写保证书阻止女儿离婚",
       "originalTitle": null,
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7720597073911677450/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720597073911677450%22%2C%22hot_board_impr_id%22%3A%2220261220011419E2F6D101FBC677392D59%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%88%98%E5%BE%B7%E5%8D%8E%E6%8A%AB%E9%9C%B2%E7%BB%93%E5%A9%9A%E6%97%A5%E6%9C%9F%22%7D&rank=&style_id=40132&topic_id=7720597073911677450",
-      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/811eea4420b4421ba7b4b77c66971f48~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800230400&x-signature=tQqidQlSMrv%2F09JRqIxHclotPHE%3D",
+      "url": "https://m.baidu.com/s?word=%E7%88%B6%E4%BA%B2%E7%A7%81%E4%B8%8B%E5%86%99%E4%BF%9D%E8%AF%81%E4%B9%A6%E9%98%BB%E6%AD%A2%E5%A5%B3%E5%84%BF%E7%A6%BB%E5%A9%9A&sa=fyb_news",
+      "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-19T17:14:19.943Z",
+      "publishedAt": "2026-12-20T02:02:00.285Z",
       "timeBasis": "fetch",
-      "heat": 4055014,
-      "sourceId": "toutiao",
-      "sourceName": "今日头条·热榜",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://www.toutiao.com/",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
       "fact": {
-        "platformCount": 1,
+        "platformCount": 2,
         "platformSources": [
-          "toutiao"
+          "toutiao",
+          "baidu"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -228,21 +297,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 63,
-      "ruleScore": 63,
-      "eventId": "ev-d8a2c93fa7"
+      "score": 66,
+      "ruleScore": 66,
+      "eventId": "ev-9f8d70cc6e"
     },
     {
-      "id": "510b7de85d72e915",
-      "title": "特朗普说不卖给中国芯片相当荒唐",
+      "id": "154c6c072c660636",
+      "title": "曼城门将超级巨大离谱失误",
       "originalTitle": null,
       "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E4%B8%8D%E5%8D%96%E7%BB%99%E4%B8%AD%E5%9B%BD%E8%8A%AF%E7%89%87%E7%9B%B8%E5%BD%93%E8%8D%92%E5%94%90%23&t=31&band_rank=18&Refer=top",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%BC%E5%9F%8E%E9%97%A8%E5%B0%86%E8%B6%85%E7%BA%A7%E5%B7%A8%E5%A4%A7%E7%A6%BB%E8%B0%B1%E5%A4%B1%E8%AF%AF%23&t=31&band_rank=18&Refer=top",
       "image": "",
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-19T17:14:19.510Z",
+      "publishedAt": "2026-12-20T02:01:59.437Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "weibo",
@@ -264,19 +333,53 @@
       "translated": false,
       "score": 63,
       "ruleScore": 63,
-      "eventId": "ev-db797c98e2"
+      "eventId": "ev-b1c944ebbc"
     },
     {
-      "id": "7be0ab93e8657dc5",
-      "title": "这张演员照片中你能说出多少位演员的名字？",
-      "originalTitle": "How Many Actors Can You Name In This Cast Photo?",
-      "summary": "这张演员照片中你能说出多少位明星的名字？从左到右...她是 Netflix 原创限定剧中的国际象棋神童。您可能在漫威宇宙中见过她几次。这位即将到来的女演员...",
-      "url": "https://www.tmz.com/2026/12/19/how-many-actors-can-you-name-at-the-dune-premiere/",
+      "id": "037b31f3dea5a97e",
+      "title": "Timothée Chalamet hosts the last ‘SNL’ of 2026—Here’s where to watch it",
+      "originalTitle": null,
+      "summary": "Chalamet becomes a four-timer tonight, as he hosts his second holiday episode.",
+      "url": "https://pagesix.com/2026/12/19/entertainment/how-to-watch-timothee-chalamet-host-the-last-snl-of-2026/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F152564236.jpg?quality%3D90%26strip%3Dall",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-20T00:30:00.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-86568c3fa7"
+    },
+    {
+      "id": "2b3ba7680ea408ba",
+      "title": "Stars and Scars -- You Be the Judge",
+      "originalTitle": null,
+      "summary": "Luigi Mangione's sentence divides the nation, Justin Timberlake's childhood trauma draws more questions than sympathy ...",
+      "url": "https://www.tmz.com/2026/12/19/polls-you-be-the-judge/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-19T08:45:00.000Z",
+      "publishedAt": "2026-12-19T08:25:50.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -295,78 +398,45 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": true,
-      "score": 2,
-      "ruleScore": 2,
-      "eventId": "ev-fc7b911ab7"
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-170e5bd560"
     },
     {
-      "id": "f6f4d8e3a315fa92",
-      "title": "玛丽亚·凯莉的儿子摩洛哥人在全家去阿斯彭度假期间比歌手还要高大",
-      "originalTitle": "Mariah Carey’s son, Moroccan, towers over singer during family holiday trip to Aspen",
-      "summary": "周五，两人被发现离开名人聚集地 Casa Tua。",
-      "url": "https://pagesix.com/2026/12/19/parents/mariah-careys-son-moroccan-towers-over-singer-during-family-holiday-trip-to-aspen/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fmariah-carey-wants-christmas-fabulous-152624514.jpg?w%3D683",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
+      "id": "ef936951e3233b4f",
+      "title": "父亲写保证书阻止女儿离婚 法院判了",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7720202235992424998/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720202235992424998%22%2C%22hot_board_impr_id%22%3A%2220261220100159344A3E6641CCC4C6F7C6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%88%B6%E4%BA%B2%E5%86%99%E4%BF%9D%E8%AF%81%E4%B9%A6%E9%98%BB%E6%AD%A2%E5%A5%B3%E5%84%BF%E7%A6%BB%E5%A9%9A+%E6%B3%95%E9%99%A2%E5%88%A4%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7720202235992424998",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/bb7002701815477e9f3f0dff2afab353~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800316800&x-signature=1UyP%2BdDIwkFxC46j7u487bAqtw4%3D",
+      "category": "romance",
+      "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-19T17:11:23.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
+      "publishedAt": "2026-12-20T02:01:59.564Z",
+      "timeBasis": "fetch",
+      "heat": 114187,
+      "sourceId": "toutiao",
+      "sourceName": "今日头条·热榜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.toutiao.com/",
       "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
+        "platformCount": 2,
+        "platformSources": [
+          "toutiao",
+          "baidu"
         ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
       },
       "reversal": false,
-      "translated": true,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-7dec835a59"
-    },
-    {
-      "id": "41e4e352ff8d4c26",
-      "title": "克里斯蒂娜·里奇在揭露真相的纪录片发布后似乎对前联合主演贾斯汀·汀布莱克产生了阴影",
-      "originalTitle": "Christina Ricci seemingly shades former co-star Justin Timberlake following tell-all documentary release",
-      "summary": "目前还不清楚是什么原因导致这位《卡斯帕》女演员分享了关于她的《黑蛇呻吟》联合主演的神秘帖子。",
-      "url": "https://pagesix.com/2026/12/19/celebrity-news/christina-ricci-seemingly-shades-justin-timberlake-following-documentary-release/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fchristina-ricci-speaks-newport-beach-152658892.jpg",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-19T16:40:48.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": true,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-80b4e15a65"
+      "translated": false,
+      "score": 66,
+      "ruleScore": 66,
+      "eventId": "ev-9f8d70cc6e"
     }
   ]
 }
