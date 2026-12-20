@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T10:18:35.612Z",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-20T17:27:34.558Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 257,
-    "afterFilter": 51,
+    "totalCollected": 280,
+    "afterFilter": 59,
     "selected": 8,
     "domesticSelected": 5,
     "domesticRatio": 63,
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 2632
+        "ms": 1415
       },
       {
         "id": "toutiao",
@@ -27,17 +27,17 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 509
+        "ms": 508
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 29,
+        "count": 25,
         "error": null,
         "httpStatus": 200,
-        "ms": 566
+        "ms": 460
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 347
+        "ms": 241
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 476
+        "ms": 299
       },
       {
         "id": "zhihu",
@@ -67,17 +67,27 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 709
+        "ms": 564
+      },
+      {
+        "id": "bilibili-hot",
+        "name": "B站热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 563
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 20,
+        "count": 18,
         "error": null,
         "httpStatus": 200,
-        "ms": 697
+        "ms": 586
       },
       {
         "id": "douyin",
@@ -87,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 696
+        "ms": 545
       },
       {
         "id": "chinanews-society",
@@ -97,91 +107,53 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 11198
+        "ms": 660
       }
     ],
     "ai": {
       "applied": false,
       "reason": "disabled(no DEEPSEEK_API_KEY)"
     },
-    "okSources": 9,
-    "totalSources": 9
+    "okSources": 10,
+    "totalSources": 10
   },
   "mustEat": [
-    "a35b06e30922d876",
+    "013a38c4a0e24676",
     "42ce4b793b7919f8",
-    "dc819977812ed196"
+    "2ce6c28c9863c620"
   ],
   "sections": {
-    "life": [],
+    "life": [
+      "9c416cc90bc7f3d9"
+    ],
     "romance": [
       "42ce4b793b7919f8",
-      "2976afe2c8e263fb"
+      "1bcc4dae00526fc4"
     ],
     "oddity": [
-      "baa46ebd9a47ce19"
+      "11aed8818fec2310"
     ],
     "twist": [],
     "entertainment": [],
     "overseas": [
-      "dc819977812ed196",
-      "49e1619019409b0f",
-      "b8fcdabe672212ad"
+      "2ce6c28c9863c620",
+      "2196d4ad02fc3b9f",
+      "8f47f4275cc728f5"
     ]
   },
-  "events": [
-    {
-      "id": "ev-2f8f32f26c",
-      "title": "脑瘫女孩被帅小伙倒追已结婚怀孕",
-      "sources": [
-        "toutiao",
-        "baidu"
-      ],
-      "fact": {
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
-        "mediaCount": 0,
-        "platformCount": 2
-      },
-      "timeline": [
-        {
-          "at": "2026-12-20T02:01:59.437Z",
-          "title": "脑瘫女孩被帅小伙倒追已结婚怀孕",
-          "source": "微博热搜",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E8%A2%AB%E5%B8%85%E5%B0%8F%E4%BC%99%E5%80%92%E8%BF%BD%E5%B7%B2%E7%BB%93%E5%A9%9A%E6%80%80%E5%AD%95%23&t=31&band_rank=1&Refer=top",
-          "kind": "platform"
-        },
-        {
-          "at": "2026-12-20T10:18:19.800Z",
-          "title": "脑瘫女孩被帅小伙倒追已结婚怀孕",
-          "source": "今日头条·热榜",
-          "url": "https://www.toutiao.com/trending/7721143847644267058/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721143847644267058%22%2C%22hot_board_impr_id%22%3A%22202612201818196B24B8D952B55429CFAB%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E8%A2%AB%E5%B8%85%E5%B0%8F%E4%BC%99%E5%80%92%E8%BF%BD%E5%B7%B2%E7%BB%93%E5%A9%9A%E6%80%80%E5%AD%95%22%7D&rank=&style_id=40132&topic_id=7721143847644267058",
-          "kind": "platform"
-        },
-        {
-          "at": "2026-12-20T10:18:21.886Z",
-          "title": "脑瘫女孩被帅小伙追求已结婚怀孕",
-          "source": "百度热搜",
-          "url": "https://m.baidu.com/s?word=%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E8%A2%AB%E5%B8%85%E5%B0%8F%E4%BC%99%E8%BF%BD%E6%B1%82%E5%B7%B2%E7%BB%93%E5%A9%9A%E6%80%80%E5%AD%95&sa=fyb_news",
-          "kind": "platform"
-        }
-      ],
-      "itemId": "40bf9c228cdddd19"
-    }
-  ],
+  "events": [],
   "items": [
     {
-      "id": "a35b06e30922d876",
-      "title": "宫百万这件事，好像没那么简单",
+      "id": "013a38c4a0e24676",
+      "title": "街上吹牛自己高收入的人怎么这么多，年收入500w穿安踏？",
       "originalTitle": null,
-      "summary": "1 是4000人的居民区，围墙高度随便一个熊孩子都能翻过去\n 2 隔壁不到200米有社区儿童医院\n 3 2024年他们牵着老虎出门被居民报警\n 4 次年又有人报警\n 5 用私人动物园的名义办证，但养在自家住宅\n 6 白虎在乌克兰属于黑色产业链\n 7 乌克兰官方说这个地方没有登记任何野生动物饲养或者经营主体(这个和5好像有点矛盾，具体啥情况我也不知道)\n 8 乌克兰动物保护法第25条第11款明确规定，禁止在私人住宅或者居民用地养大型猛兽\n 9 这件事好像是刑事案件",
-      "url": "https://bbs.hupu.com/644745244.html",
+      "summary": "蚌埠住了，一个人发帖吹自己年收入500w，深圳两套房，穿李宁很好，西餐厅200感觉不实惠。。。。给我看呆了。\n 然后一查历史发帖记录，他想买宝马3系。。。。这个3系就是给没钱人满足虚荣心用的。 属于小宝马。 服了。\n 你相信这个人年入500万吗？",
+      "url": "https://bbs.hupu.com/644785504.html",
       "image": "",
       "category": "oddity",
-      "topicClass": "scene",
+      "topicClass": "oddity",
       "contentLevel": "story",
-      "publishedAt": "2026-12-20T10:18:19.994Z",
+      "publishedAt": "2026-12-20T17:27:28.544Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -199,11 +171,11 @@
         "label": "平台热榜",
         "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
       },
-      "reversal": false,
+      "reversal": true,
       "translated": false,
-      "score": 85,
-      "ruleScore": 85,
-      "eventId": "ev-d8decb0af0"
+      "score": 91,
+      "ruleScore": 91,
+      "eventId": "ev-62754ab73f"
     },
     {
       "id": "42ce4b793b7919f8",
@@ -215,7 +187,7 @@
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "story",
-      "publishedAt": "2026-12-20T10:18:19.994Z",
+      "publishedAt": "2026-12-20T17:27:28.544Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -235,158 +207,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 71,
-      "ruleScore": 71,
+      "score": 83,
+      "ruleScore": 83,
       "eventId": "ev-b9d3e06b75"
     },
     {
-      "id": "dc819977812ed196",
-      "title": "Heather Locklear says she hid in a closet to avoid being caught lying to Tom Cruise",
+      "id": "2ce6c28c9863c620",
+      "title": "Charlie Sheen Says He Wants Out of Los Angeles for Good",
       "originalTitle": null,
-      "summary": "Heather Locklear once hid in a closet to avoid hanging out with a future Academy Award-nominated actor after lying to him, early in both of their careers.",
-      "url": "https://pagesix.com/2026/12/20/celebrity-news/heather-locklear-hid-in-a-closet-to-avoid-tom-cruise-early-in-her-hollywood-career/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fphoto-ron-galella-ron-galella-152722151.jpg",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-20T08:43:26.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-583ae86ab9"
-    },
-    {
-      "id": "2976afe2c8e263fb",
-      "title": "脑瘫女孩被帅小伙追求已结婚怀孕",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E8%A2%AB%E5%B8%85%E5%B0%8F%E4%BC%99%E8%BF%BD%E6%B1%82%E5%B7%B2%E7%BB%93%E5%A9%9A%E6%80%80%E5%AD%95&sa=fyb_news",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-20T10:18:21.886Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
-      "fact": {
-        "platformCount": 2,
-        "platformSources": [
-          "toutiao",
-          "baidu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 66,
-      "ruleScore": 66,
-      "eventId": "ev-2f8f32f26c"
-    },
-    {
-      "id": "baa46ebd9a47ce19",
-      "title": "一刀划开猪肉 竟然掏出一只大金镯",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E4%B8%80%E5%88%80%E5%88%92%E5%BC%80%E7%8C%AA%E8%82%89+%E7%AB%9F%E7%84%B6%E6%8E%8F%E5%87%BA%E4%B8%80%E5%8F%AA%E5%A4%A7%E9%87%91%E9%95%AF&sa=fyb_news",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-20T10:18:21.886Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "baidu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 61,
-      "ruleScore": 61,
-      "eventId": "ev-2317d9757b"
-    },
-    {
-      "id": "49e1619019409b0f",
-      "title": "Kat Dennings recalls brutal body-shaming after studio exec demanded her ‘thunderous’ arms be hidden",
-      "originalTitle": null,
-      "summary": "Dennings previously defended Billie Eilish against body shamers.",
-      "url": "https://pagesix.com/2026/12/19/celebrity-news/kat-dennings-recalls-studio-exec-body-shaming-her-over-her-arms/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fkat-dennings-recalls-brutal-body-152705818.jpg",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-20T02:44:35.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-da498bd2d7"
-    },
-    {
-      "id": "b8fcdabe672212ad",
-      "title": "Erika Jayne Settles Divorce From Tom Girardi After His Embezzlement Case, Incarceration",
-      "originalTitle": null,
-      "summary": "\"The Real Housewives of Beverly Hills\" star Erika Jayne has hashed out a divorce deal with her estranged husband, Tom Girardi ... TMZ has learned.",
-      "url": "https://www.tmz.com/2026/12/20/erika-jayne-tom-girardi-divorce-finalized/",
+      "summary": "Charlie Sheen has a dream and it's to leave California in the dust. Last week, Charlie sat down with fellow actors David Spade and Dana Carvey on the \"Fly on the Wall\" podcast and, at one point during their convo, Charli…",
+      "url": "https://www.tmz.com/2026/12/20/charlie-sheen-wants-to-leave-los-angeles/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-20T09:00:32.000Z",
+      "publishedAt": "2026-12-20T13:44:22.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -406,31 +241,98 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-1669358064"
+      "score": 4,
+      "ruleScore": 4,
+      "eventId": "ev-300c5b406c"
     },
     {
-      "id": "40bf9c228cdddd19",
-      "title": "脑瘫女孩被帅小伙倒追已结婚怀孕",
+      "id": "9c416cc90bc7f3d9",
+      "title": "各位球友都在什么意想不到的地方打过球",
+      "originalTitle": null,
+      "summary": "楼主先说\n 大学的时候跟当时的女朋友去爬山 在山崖边上\n 各位呢",
+      "url": "https://bbs.hupu.com/644749571.html",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-20T17:27:28.544Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 68,
+      "ruleScore": 68,
+      "eventId": "ev-cbae9703c5"
+    },
+    {
+      "id": "1bcc4dae00526fc4",
+      "title": "“你爸妈知道你要结婚，就该把房子准备好”",
       "originalTitle": null,
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7721143847644267058/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721143847644267058%22%2C%22hot_board_impr_id%22%3A%22202612201818196B24B8D952B55429CFAB%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E8%A2%AB%E5%B8%85%E5%B0%8F%E4%BC%99%E5%80%92%E8%BF%BD%E5%B7%B2%E7%BB%93%E5%A9%9A%E6%80%80%E5%AD%95%22%7D&rank=&style_id=40132&topic_id=7721143847644267058",
-      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/47db626a7a074bafbec6d7e364793f4a~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800316800&x-signature=Ufr5FrQGA0r1uN9lsaL%2BFDz2Z7k%3D",
+      "url": "https://bbs.hupu.com/644741218.html",
+      "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-20T10:18:19.800Z",
+      "publishedAt": "2026-12-20T17:27:28.544Z",
       "timeBasis": "fetch",
-      "heat": 311201,
-      "sourceId": "toutiao",
-      "sourceName": "今日头条·热榜",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://www.toutiao.com/",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
       "fact": {
-        "platformCount": 2,
+        "platformCount": 1,
         "platformSources": [
-          "toutiao",
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 73,
+      "ruleScore": 73,
+      "eventId": "ev-7150f481c4"
+    },
+    {
+      "id": "11aed8818fec2310",
+      "title": "女子买苹果18pm被强卖配件当场摔新机",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%90%E4%B9%B0%E8%8B%B9%E6%9E%9C18pm%E8%A2%AB%E5%BC%BA%E5%8D%96%E9%85%8D%E4%BB%B6%E5%BD%93%E5%9C%BA%E6%91%94%E6%96%B0%E6%9C%BA&sa=fyb_news",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "scene",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-20T17:27:29.328Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
           "baidu"
         ],
         "mediaCount": 0,
@@ -441,9 +343,77 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 66,
-      "ruleScore": 66,
-      "eventId": "ev-2f8f32f26c"
+      "score": 67,
+      "ruleScore": 67,
+      "eventId": "ev-2ea55affd9"
+    },
+    {
+      "id": "2196d4ad02fc3b9f",
+      "title": "Chainsmokers' Drew Taggart Hit in the Head by Drone at Festival",
+      "originalTitle": null,
+      "summary": "This is the moment a drone smashed into The Chainsmokers singer Drew Taggart's head mid-concert. Taggart was in the middle of singing \"Sick Boy\" at the Indian Sneaker Festival last night in Gurugram, India ...",
+      "url": "https://www.tmz.com/2026/12/20/drew-taggart-hit-by-drone-head-at-concert/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-20T15:42:45.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 3,
+      "ruleScore": 3,
+      "eventId": "ev-398d88437c"
+    },
+    {
+      "id": "8f47f4275cc728f5",
+      "title": "Jennifer Lopez’s ex Casper Smart arrested for alleged felony domestic violence",
+      "originalTitle": null,
+      "summary": "Smart dated Lopez on and off for several years from 2011 to 2016.",
+      "url": "https://pagesix.com/2026/12/20/celebrity-news/jennifer-lopezs-ex-casper-smart-arrested-for-alleged-felony-domestic-violence/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Flos-angeles-ca-celebrities-attend-150540234.jpg",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-20T16:48:35.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-a86844af55"
     }
   ]
 }

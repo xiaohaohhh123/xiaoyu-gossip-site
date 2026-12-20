@@ -1,0 +1,419 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-20T17:27:34.558Z",
+  "timezone": "Asia/Shanghai",
+  "meta": {
+    "totalCollected": 280,
+    "afterFilter": 59,
+    "selected": 8,
+    "domesticSelected": 5,
+    "domesticRatio": 63,
+    "sources": [
+      {
+        "id": "baidu",
+        "name": "百度热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 51,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1415
+      },
+      {
+        "id": "toutiao",
+        "name": "今日头条·热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 50,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 508
+      },
+      {
+        "id": "weibo",
+        "name": "微博热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 25,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 460
+      },
+      {
+        "id": "pagesix",
+        "name": "Page Six",
+        "group": "overseas",
+        "ok": true,
+        "count": 10,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 241
+      },
+      {
+        "id": "tmz",
+        "name": "TMZ",
+        "group": "overseas",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 299
+      },
+      {
+        "id": "zhihu",
+        "name": "知乎热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 564
+      },
+      {
+        "id": "bilibili-hot",
+        "name": "B站热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 563
+      },
+      {
+        "id": "hupu",
+        "name": "虎扑热帖",
+        "group": "cn",
+        "ok": true,
+        "count": 18,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 586
+      },
+      {
+        "id": "douyin",
+        "name": "抖音热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 545
+      },
+      {
+        "id": "chinanews-society",
+        "name": "中国新闻网·社会",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 660
+      }
+    ],
+    "ai": {
+      "applied": false,
+      "reason": "disabled(no DEEPSEEK_API_KEY)"
+    },
+    "okSources": 10,
+    "totalSources": 10
+  },
+  "mustEat": [
+    "013a38c4a0e24676",
+    "42ce4b793b7919f8",
+    "2ce6c28c9863c620"
+  ],
+  "sections": {
+    "life": [
+      "9c416cc90bc7f3d9"
+    ],
+    "romance": [
+      "42ce4b793b7919f8",
+      "1bcc4dae00526fc4"
+    ],
+    "oddity": [
+      "11aed8818fec2310"
+    ],
+    "twist": [],
+    "entertainment": [],
+    "overseas": [
+      "2ce6c28c9863c620",
+      "2196d4ad02fc3b9f",
+      "8f47f4275cc728f5"
+    ]
+  },
+  "events": [],
+  "items": [
+    {
+      "id": "013a38c4a0e24676",
+      "title": "街上吹牛自己高收入的人怎么这么多，年收入500w穿安踏？",
+      "originalTitle": null,
+      "summary": "蚌埠住了，一个人发帖吹自己年收入500w，深圳两套房，穿李宁很好，西餐厅200感觉不实惠。。。。给我看呆了。\n 然后一查历史发帖记录，他想买宝马3系。。。。这个3系就是给没钱人满足虚荣心用的。 属于小宝马。 服了。\n 你相信这个人年入500万吗？",
+      "url": "https://bbs.hupu.com/644785504.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-20T17:27:28.544Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": true,
+      "translated": false,
+      "score": 91,
+      "ruleScore": 91,
+      "eventId": "ev-62754ab73f"
+    },
+    {
+      "id": "42ce4b793b7919f8",
+      "title": "老爸长期出轨，有点让我不敢相信",
+      "originalTitle": null,
+      "summary": "不记得具体什么时候了，应该是高二的时候，我坐我老爸车上看到我老爸手机屏幕，他当时在跟人聊天那个聊天记录，当时我看着就挺怀疑的，但我觉得我爸应该不是那种人，也就没有多想。\n 然后从大概几个月之前，我老爸老妈就开始吵架，然后我妈在陪读期间也经常一个人到厨房关上门一直在那说什么情绪很激动，但后来他们两个一起在我面前出现的时候还挺和气的。知道有一次我中午睡觉门没有关严实，我妈房间门也没关，我听到他拿语音输入说什么早上吃完早饭就去那个⌚️子的那个地方混啥的我才确定了。",
+      "url": "https://bbs.hupu.com/644747029.html",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-20T17:27:28.544Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 83,
+      "ruleScore": 83,
+      "eventId": "ev-b9d3e06b75"
+    },
+    {
+      "id": "2ce6c28c9863c620",
+      "title": "Charlie Sheen Says He Wants Out of Los Angeles for Good",
+      "originalTitle": null,
+      "summary": "Charlie Sheen has a dream and it's to leave California in the dust. Last week, Charlie sat down with fellow actors David Spade and Dana Carvey on the \"Fly on the Wall\" podcast and, at one point during their convo, Charli…",
+      "url": "https://www.tmz.com/2026/12/20/charlie-sheen-wants-to-leave-los-angeles/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-20T13:44:22.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 4,
+      "ruleScore": 4,
+      "eventId": "ev-300c5b406c"
+    },
+    {
+      "id": "9c416cc90bc7f3d9",
+      "title": "各位球友都在什么意想不到的地方打过球",
+      "originalTitle": null,
+      "summary": "楼主先说\n 大学的时候跟当时的女朋友去爬山 在山崖边上\n 各位呢",
+      "url": "https://bbs.hupu.com/644749571.html",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-20T17:27:28.544Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 68,
+      "ruleScore": 68,
+      "eventId": "ev-cbae9703c5"
+    },
+    {
+      "id": "1bcc4dae00526fc4",
+      "title": "“你爸妈知道你要结婚，就该把房子准备好”",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644741218.html",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-20T17:27:28.544Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 73,
+      "ruleScore": 73,
+      "eventId": "ev-7150f481c4"
+    },
+    {
+      "id": "11aed8818fec2310",
+      "title": "女子买苹果18pm被强卖配件当场摔新机",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%90%E4%B9%B0%E8%8B%B9%E6%9E%9C18pm%E8%A2%AB%E5%BC%BA%E5%8D%96%E9%85%8D%E4%BB%B6%E5%BD%93%E5%9C%BA%E6%91%94%E6%96%B0%E6%9C%BA&sa=fyb_news",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "scene",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-20T17:27:29.328Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 67,
+      "ruleScore": 67,
+      "eventId": "ev-2ea55affd9"
+    },
+    {
+      "id": "2196d4ad02fc3b9f",
+      "title": "Chainsmokers' Drew Taggart Hit in the Head by Drone at Festival",
+      "originalTitle": null,
+      "summary": "This is the moment a drone smashed into The Chainsmokers singer Drew Taggart's head mid-concert. Taggart was in the middle of singing \"Sick Boy\" at the Indian Sneaker Festival last night in Gurugram, India ...",
+      "url": "https://www.tmz.com/2026/12/20/drew-taggart-hit-by-drone-head-at-concert/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-20T15:42:45.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 3,
+      "ruleScore": 3,
+      "eventId": "ev-398d88437c"
+    },
+    {
+      "id": "8f47f4275cc728f5",
+      "title": "Jennifer Lopez’s ex Casper Smart arrested for alleged felony domestic violence",
+      "originalTitle": null,
+      "summary": "Smart dated Lopez on and off for several years from 2011 to 2016.",
+      "url": "https://pagesix.com/2026/12/20/celebrity-news/jennifer-lopezs-ex-casper-smart-arrested-for-alleged-felony-domestic-violence/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Flos-angeles-ca-celebrities-attend-150540234.jpg",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-20T16:48:35.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-a86844af55"
+    }
+  ]
+}
