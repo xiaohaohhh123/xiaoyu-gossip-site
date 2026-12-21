@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T12:09:32.741Z",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-21T21:14:31.790Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 297,
-    "afterFilter": 46,
-    "selected": 10,
-    "domesticSelected": 7,
-    "domesticRatio": 70,
+    "totalCollected": 290,
+    "afterFilter": 43,
+    "selected": 7,
+    "domesticSelected": 4,
+    "domesticRatio": 57,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1363
+        "ms": 1557
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 938
+        "ms": 834
       },
       {
         "id": "weibo",
@@ -37,17 +37,17 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 819
+        "ms": 803
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 8,
+        "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 431
+        "ms": 496
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 580
+        "ms": 611
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 865
+        "ms": 935
       },
       {
         "id": "bilibili-hot",
@@ -77,17 +77,17 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 817
+        "ms": 1077
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 794
+        "ms": 977
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 797
+        "ms": 943
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1342
+        "ms": 1496
       }
     ],
     "ai": {
@@ -119,14 +119,10 @@
   },
   "mustEat": [
     "013a38c4a0e24676",
-    "cf841c884844c4fb",
-    "9a3fccdd527e3278"
+    "0b35c4252f893576"
   ],
   "sections": {
-    "life": [
-      "cf841c884844c4fb",
-      "322bb25cda3aaa4f"
-    ],
+    "life": [],
     "romance": [
       "faef084aabb299dc"
     ],
@@ -135,13 +131,12 @@
     ],
     "twist": [],
     "entertainment": [
-      "7da88fffb74dc988",
-      "36835d9383d327a1"
+      "7da88fffb74dc988"
     ],
     "overseas": [
-      "9a3fccdd527e3278",
-      "d562b16fc1f96261",
-      "b579b2ee5621e81f"
+      "0b35c4252f893576",
+      "7d2e321221dfea8f",
+      "bdd548da3d8e7b30"
     ]
   },
   "events": [],
@@ -156,7 +151,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "story",
-      "publishedAt": "2026-12-21T12:09:27.186Z",
+      "publishedAt": "2026-12-21T21:14:25.542Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -181,62 +176,28 @@
       "eventId": "ev-62754ab73f"
     },
     {
-      "id": "cf841c884844c4fb",
-      "title": "闲置园所“变身”聚人气 漳州龙文探索民生服务综合体新“玩”法",
+      "id": "0b35c4252f893576",
+      "title": "Guess The Hot Stars In Sexy Robes",
       "originalTitle": null,
-      "summary": "中新网漳州12月21日电 (彭莉芳 张金川 陈悦 )自11月底华昌上郡好客邻里中心试运营以来，家住漳州龙文区景山小区的63岁居民林全宝发现，这个离家几分钟步程的新去处，带动社区周边人气旺了不少。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752419.shtml",
+      "summary": "Baby, it's cold outside ... but there's good news ... this Maxim model is heating up in a black bikini and a white-hot robe ... can you guess who she is???",
+      "url": "https://www.tmz.com/2026/12/21/hannah-palmer-cute-robe-picture/",
       "image": "",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-21T08:47:14.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 79,
-      "ruleScore": 79,
-      "eventId": "ev-a783166f51"
-    },
-    {
-      "id": "9a3fccdd527e3278",
-      "title": "Former Playboy model Karissa Shannon leaves Hollywood spotlight for sobriety, motherhood in Michigan",
-      "originalTitle": null,
-      "summary": "The former 'Girls Next Door' star is expecting her first child and pursuing a real estate license after reality TV fame.",
-      "url": "https://pagesix.com/2026/12/21/entertainment/former-playboy-model-karissa-shannon-leaves-hollywood-spotlight-for-sobriety-motherhood-in-michigan/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fformer-girls-next-door-star-152813123.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-21T06:34:28.000Z",
+      "publishedAt": "2026-12-21T19:00:21.000Z",
       "timeBasis": "source",
       "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
       "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
+      "sourceHomepage": "https://www.tmz.com/",
       "fact": {
         "platformCount": 0,
         "platformSources": [],
         "mediaCount": 1,
         "mediaDomains": [
-          "pagesix.com"
+          "tmz.com"
         ],
         "key": "tabloid",
         "label": "单源爆料",
@@ -244,43 +205,9 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-1a7fdb3a8b"
-    },
-    {
-      "id": "322bb25cda3aaa4f",
-      "title": "小区物业半夜敲门催缴物业费",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%B0%8F%E5%8C%BA%E7%89%A9%E4%B8%9A%E5%8D%8A%E5%A4%9C%E6%95%B2%E9%97%A8%E5%82%AC%E7%BC%B4%E7%89%A9%E4%B8%9A%E8%B4%B9&sa=fyb_news",
-      "image": "",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-21T12:09:27.729Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "baidu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 61,
-      "ruleScore": 61,
-      "eventId": "ev-ec21e66b65"
+      "score": 3,
+      "ruleScore": 3,
+      "eventId": "ev-ce339119fe"
     },
     {
       "id": "faef084aabb299dc",
@@ -292,7 +219,7 @@
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-21T12:09:27.186Z",
+      "publishedAt": "2026-12-21T21:14:25.542Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -326,7 +253,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-21T12:09:27.186Z",
+      "publishedAt": "2026-12-21T21:14:25.542Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -360,7 +287,7 @@
       "category": "entertainment",
       "topicClass": "entertainment",
       "contentLevel": "story",
-      "publishedAt": "2026-12-21T12:09:27.186Z",
+      "publishedAt": "2026-12-21T21:14:25.542Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -385,84 +312,16 @@
       "eventId": "ev-8dd333ec95"
     },
     {
-      "id": "36835d9383d327a1",
-      "title": "事已至此，qz开心吗",
-      "originalTitle": null,
-      "summary": "看综艺本来还挺喜欢qz的，小孩挺真诚有担当的，奈何dw风皮啊，qz你连dw都不管教，历史又一次重演，综艺人设翻车，失望，和这么多人都闹掰，你真的开心吗",
-      "url": "https://bbs.hupu.com/644816198.html",
-      "image": "",
-      "category": "entertainment",
-      "topicClass": "entertainment",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-21T12:09:27.186Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 40,
-      "ruleScore": 40,
-      "eventId": "ev-e3f2f9fdc7"
-    },
-    {
-      "id": "d562b16fc1f96261",
-      "title": "‘Gilded Age’ Season 4 finale introduces shocking celeb love interest for Aunt Agnes",
-      "originalTitle": null,
-      "summary": "“A new man on a new day offers infinite possibilities.” (Heck yeah, Agnes!)",
-      "url": "https://decider.com/2026/12/20/gilded-age-season-4-finale-introduces-peter-gallagher-as-james-willoughby/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fgilded-age-agnes-willougby.jpg?quality%3D90%26strip%3Dall",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-21T03:00:00.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "decider.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-b518275aee"
-    },
-    {
-      "id": "b579b2ee5621e81f",
-      "title": "'Love & Hip Hop' Star Bobby Lytes Arrested in Miami",
-      "originalTitle": null,
-      "summary": "Bobby Lytes is in trouble with the law again ... the \"Love & Hip Hop: Miami\" star was arrested in South Florida, TMZ has learned.",
-      "url": "https://www.tmz.com/2026/12/20/bobby-lytes-arrested/",
+      "id": "7d2e321221dfea8f",
+      "title": "鲁默·威利斯声称前夫在监护权争夺战中失血过多",
+      "originalTitle": "Rumer Willis Claims Ex-Husband is Bleeding Her Dry In Custody Battle",
+      "summary": "鲁默·威利斯 (Rumer Willis) 敦促法官在她的孩子监护权之争中控制住她的前男友德里克·托马斯 (Derek Thomas)，她说他不必要地让她损失了数十万美元……TMZ 获悉。",
+      "url": "https://www.tmz.com/2026/12/21/rumer-willis-custody-battle-financial-issues/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-21T03:07:23.000Z",
+      "publishedAt": "2026-12-21T20:30:42.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -481,10 +340,44 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": false,
+      "translated": true,
+      "score": 2,
+      "ruleScore": 2,
+      "eventId": "ev-64123e9232"
+    },
+    {
+      "id": "bdd548da3d8e7b30",
+      "title": "迪伦·斯普罗斯回忆起阿姆的“残酷”互动，这让他和弟弟科尔都感到羞辱：“我们被压垮了”",
+      "originalTitle": "Dylan Sprouse recalls ‘brutal’ Eminem interaction that left him, brother Cole humiliated: ‘We were crushed’",
+      "summary": "迪伦表示，他被20年前发生在《小查与科迪的顶级生活》片场的这件事“毁了”。",
+      "url": "https://pagesix.com/2026/12/21/celebrity-news/dylan-sprouse-recalls-brutal-eminem-interaction-that-left-him-brother-cole-humiliated/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-youtube-com-watch-v-152851355.jpg",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-21T21:11:03.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-9de3077f0b"
+      "eventId": "ev-f90ec21040"
     }
   ]
 }

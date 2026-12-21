@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-21T21:14:31.790Z",
+  "timezone": "Asia/Shanghai",
+  "meta": {
+    "totalCollected": 290,
+    "afterFilter": 43,
+    "selected": 7,
+    "domesticSelected": 4,
+    "domesticRatio": 57,
+    "sources": [
+      {
+        "id": "baidu",
+        "name": "百度热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 51,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1557
+      },
+      {
+        "id": "toutiao",
+        "name": "今日头条·热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 50,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 834
+      },
+      {
+        "id": "weibo",
+        "name": "微博热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 803
+      },
+      {
+        "id": "pagesix",
+        "name": "Page Six",
+        "group": "overseas",
+        "ok": true,
+        "count": 10,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 496
+      },
+      {
+        "id": "tmz",
+        "name": "TMZ",
+        "group": "overseas",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 611
+      },
+      {
+        "id": "zhihu",
+        "name": "知乎热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 935
+      },
+      {
+        "id": "bilibili-hot",
+        "name": "B站热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1077
+      },
+      {
+        "id": "hupu",
+        "name": "虎扑热帖",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 977
+      },
+      {
+        "id": "douyin",
+        "name": "抖音热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 943
+      },
+      {
+        "id": "chinanews-society",
+        "name": "中国新闻网·社会",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1496
+      }
+    ],
+    "ai": {
+      "applied": false,
+      "reason": "disabled(no DEEPSEEK_API_KEY)"
+    },
+    "okSources": 10,
+    "totalSources": 10
+  },
+  "mustEat": [
+    "013a38c4a0e24676",
+    "0b35c4252f893576"
+  ],
+  "sections": {
+    "life": [],
+    "romance": [
+      "faef084aabb299dc"
+    ],
+    "oddity": [
+      "d94b05bdd93506eb"
+    ],
+    "twist": [],
+    "entertainment": [
+      "7da88fffb74dc988"
+    ],
+    "overseas": [
+      "0b35c4252f893576",
+      "7d2e321221dfea8f",
+      "bdd548da3d8e7b30"
+    ]
+  },
+  "events": [],
+  "items": [
+    {
+      "id": "013a38c4a0e24676",
+      "title": "街上吹牛自己高收入的人怎么这么多，年收入500w穿安踏？",
+      "originalTitle": null,
+      "summary": "蚌埠住了，一个人发帖吹自己年收入500w，深圳两套房，穿李宁很好，西餐厅200感觉不实惠。。。。给我看呆了。\n 然后一查历史发帖记录，他想买宝马3系。。。。这个3系就是给没钱人满足虚荣心用的。 属于小宝马。 服了。\n 你相信这个人年入500万吗？",
+      "url": "https://bbs.hupu.com/644785504.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-21T21:14:25.542Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": true,
+      "translated": false,
+      "score": 91,
+      "ruleScore": 91,
+      "eventId": "ev-62754ab73f"
+    },
+    {
+      "id": "0b35c4252f893576",
+      "title": "Guess The Hot Stars In Sexy Robes",
+      "originalTitle": null,
+      "summary": "Baby, it's cold outside ... but there's good news ... this Maxim model is heating up in a black bikini and a white-hot robe ... can you guess who she is???",
+      "url": "https://www.tmz.com/2026/12/21/hannah-palmer-cute-robe-picture/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-21T19:00:21.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 3,
+      "ruleScore": 3,
+      "eventId": "ev-ce339119fe"
+    },
+    {
+      "id": "faef084aabb299dc",
+      "title": "《求助》老婆和别人拍的 兄弟们看看给我带绿帽了吗？",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644804404.html",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-21T21:14:25.542Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 77,
+      "ruleScore": 77,
+      "eventId": "ev-4cd83f4baa"
+    },
+    {
+      "id": "d94b05bdd93506eb",
+      "title": "荒诞的”换妻活动”涉嫌聚众淫乱罪！",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644785446.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-21T21:14:25.542Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 67,
+      "ruleScore": 67,
+      "eventId": "ev-244764425a"
+    },
+    {
+      "id": "7da88fffb74dc988",
+      "title": "宫百万主人连夜回国，被曝签协议放弃白虎认领权",
+      "originalTitle": null,
+      "summary": "近日，网红“宫百万”的白虎被扣事件持续发酵。有爆料指出，该博主在事件中对粉丝隐瞒实情：一边向国内粉丝声称“证件齐全、合法饲养”，但乌克兰官方回函显示，其饲养地址并未登记野生动物饲养经营主体，查不到白虎的合法饲养许可及来源记录。\n 此外，该博主曾表示“没有刑事指控、获准离境”，摆出清白姿态。但乌方动保负责人透露，其实际是自愿移交白虎、放弃认领权，才换来撤案。如今博主已连夜飞回成都，白虎则仍被扣押在乌克兰野生动物救助中心。其“两套说辞”的做法引发网友强烈不满。",
+      "url": "https://bbs.hupu.com/644805706.html",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-21T21:14:25.542Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 54,
+      "ruleScore": 54,
+      "eventId": "ev-8dd333ec95"
+    },
+    {
+      "id": "7d2e321221dfea8f",
+      "title": "鲁默·威利斯声称前夫在监护权争夺战中失血过多",
+      "originalTitle": "Rumer Willis Claims Ex-Husband is Bleeding Her Dry In Custody Battle",
+      "summary": "鲁默·威利斯 (Rumer Willis) 敦促法官在她的孩子监护权之争中控制住她的前男友德里克·托马斯 (Derek Thomas)，她说他不必要地让她损失了数十万美元……TMZ 获悉。",
+      "url": "https://www.tmz.com/2026/12/21/rumer-willis-custody-battle-financial-issues/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-21T20:30:42.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
+      "score": 2,
+      "ruleScore": 2,
+      "eventId": "ev-64123e9232"
+    },
+    {
+      "id": "bdd548da3d8e7b30",
+      "title": "迪伦·斯普罗斯回忆起阿姆的“残酷”互动，这让他和弟弟科尔都感到羞辱：“我们被压垮了”",
+      "originalTitle": "Dylan Sprouse recalls ‘brutal’ Eminem interaction that left him, brother Cole humiliated: ‘We were crushed’",
+      "summary": "迪伦表示，他被20年前发生在《小查与科迪的顶级生活》片场的这件事“毁了”。",
+      "url": "https://pagesix.com/2026/12/21/celebrity-news/dylan-sprouse-recalls-brutal-eminem-interaction-that-left-him-brother-cole-humiliated/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-youtube-com-watch-v-152851355.jpg",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-21T21:11:03.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-f90ec21040"
+    }
+  ]
+}
