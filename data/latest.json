@@ -1,13 +1,13 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T02:23:53.080Z",
+  "generatedAt": "2026-12-21T12:09:32.741Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 286,
-    "afterFilter": 54,
-    "selected": 9,
-    "domesticSelected": 6,
-    "domesticRatio": 67,
+    "totalCollected": 297,
+    "afterFilter": 46,
+    "selected": 10,
+    "domesticSelected": 7,
+    "domesticRatio": 70,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 2542
+        "ms": 1363
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 672
+        "ms": 938
       },
       {
         "id": "weibo",
@@ -37,7 +37,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 838
+        "ms": 819
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 8,
         "error": null,
         "httpStatus": 200,
-        "ms": 396
+        "ms": 431
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 474
+        "ms": 580
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 811
+        "ms": 865
       },
       {
         "id": "bilibili-hot",
@@ -77,17 +77,17 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 793
+        "ms": 817
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 19,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 650
+        "ms": 794
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 835
+        "ms": 797
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1194
+        "ms": 1342
       }
     ],
     "ai": {
@@ -119,28 +119,29 @@
   },
   "mustEat": [
     "013a38c4a0e24676",
-    "42ce4b793b7919f8",
-    "6fdf44f679d8dc5a"
+    "cf841c884844c4fb",
+    "9a3fccdd527e3278"
   ],
   "sections": {
     "life": [
-      "9c416cc90bc7f3d9"
+      "cf841c884844c4fb",
+      "322bb25cda3aaa4f"
     ],
     "romance": [
-      "42ce4b793b7919f8",
       "faef084aabb299dc"
     ],
     "oddity": [
-      "11aed8818fec2310"
+      "d94b05bdd93506eb"
     ],
     "twist": [],
     "entertainment": [
-      "15f111a08d9a4150"
+      "7da88fffb74dc988",
+      "36835d9383d327a1"
     ],
     "overseas": [
-      "6fdf44f679d8dc5a",
-      "7f0d6474fb67be06",
-      "b8a2e5663e918d1b"
+      "9a3fccdd527e3278",
+      "d562b16fc1f96261",
+      "b579b2ee5621e81f"
     ]
   },
   "events": [],
@@ -155,7 +156,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "story",
-      "publishedAt": "2026-12-21T02:23:45.321Z",
+      "publishedAt": "2026-12-21T12:09:27.186Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -180,94 +181,94 @@
       "eventId": "ev-62754ab73f"
     },
     {
-      "id": "42ce4b793b7919f8",
-      "title": "老爸长期出轨，有点让我不敢相信",
+      "id": "cf841c884844c4fb",
+      "title": "闲置园所“变身”聚人气 漳州龙文探索民生服务综合体新“玩”法",
       "originalTitle": null,
-      "summary": "不记得具体什么时候了，应该是高二的时候，我坐我老爸车上看到我老爸手机屏幕，他当时在跟人聊天那个聊天记录，当时我看着就挺怀疑的，但我觉得我爸应该不是那种人，也就没有多想。\n 然后从大概几个月之前，我老爸老妈就开始吵架，然后我妈在陪读期间也经常一个人到厨房关上门一直在那说什么情绪很激动，但后来他们两个一起在我面前出现的时候还挺和气的。知道有一次我中午睡觉门没有关严实，我妈房间门也没关，我听到他拿语音输入说什么早上吃完早饭就去那个⌚️子的那个地方混啥的我才确定了。",
-      "url": "https://bbs.hupu.com/644747029.html",
+      "summary": "中新网漳州12月21日电 (彭莉芳 张金川 陈悦 )自11月底华昌上郡好客邻里中心试运营以来，家住漳州龙文区景山小区的63岁居民林全宝发现，这个离家几分钟步程的新去处，带动社区周边人气旺了不少。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752419.shtml",
       "image": "",
-      "category": "romance",
-      "topicClass": "romance",
+      "category": "family",
+      "topicClass": "family",
       "contentLevel": "story",
-      "publishedAt": "2026-12-21T02:23:45.321Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 83,
-      "ruleScore": 83,
-      "eventId": "ev-b9d3e06b75"
-    },
-    {
-      "id": "6fdf44f679d8dc5a",
-      "title": "Rep. Thomas Massie Doubles Down on Melania Trump Claims When Asked If He’ll Apologize",
-      "originalTitle": null,
-      "summary": "Rep. Thomas Massie has doubled down on his claims that Melania Trump may be embarrassed by what unredacted Epstein files may contain.",
-      "url": "https://www.tmz.com/2026/12/20/thomas-massie-doubles-down-on-melania-trump-claims/",
-      "image": "",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-20T20:18:26.000Z",
+      "publishedAt": "2026-12-21T08:47:14.000Z",
       "timeBasis": "source",
       "heat": 0,
-      "sourceId": "tmz",
-      "sourceName": "TMZ",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://www.tmz.com/",
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
       "fact": {
         "platformCount": 0,
         "platformSources": [],
         "mediaCount": 1,
         "mediaDomains": [
-          "tmz.com"
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 79,
+      "ruleScore": 79,
+      "eventId": "ev-a783166f51"
+    },
+    {
+      "id": "9a3fccdd527e3278",
+      "title": "Former Playboy model Karissa Shannon leaves Hollywood spotlight for sobriety, motherhood in Michigan",
+      "originalTitle": null,
+      "summary": "The former 'Girls Next Door' star is expecting her first child and pursuing a real estate license after reality TV fame.",
+      "url": "https://pagesix.com/2026/12/21/entertainment/former-playboy-model-karissa-shannon-leaves-hollywood-spotlight-for-sobriety-motherhood-in-michigan/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fformer-girls-next-door-star-152813123.jpg",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-21T06:34:28.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
         ],
         "key": "tabloid",
         "label": "单源爆料",
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
-      "reversal": true,
+      "reversal": false,
       "translated": false,
-      "score": 3,
-      "ruleScore": 3,
-      "eventId": "ev-6930df5599"
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-1a7fdb3a8b"
     },
     {
-      "id": "9c416cc90bc7f3d9",
-      "title": "各位球友都在什么意想不到的地方打过球",
+      "id": "322bb25cda3aaa4f",
+      "title": "小区物业半夜敲门催缴物业费",
       "originalTitle": null,
-      "summary": "楼主先说\n 大学的时候跟当时的女朋友去爬山 在山崖边上\n 各位呢",
-      "url": "https://bbs.hupu.com/644749571.html",
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E5%B0%8F%E5%8C%BA%E7%89%A9%E4%B8%9A%E5%8D%8A%E5%A4%9C%E6%95%B2%E9%97%A8%E5%82%AC%E7%BC%B4%E7%89%A9%E4%B8%9A%E8%B4%B9&sa=fyb_news",
       "image": "",
       "category": "family",
       "topicClass": "family",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-21T02:23:45.321Z",
+      "publishedAt": "2026-12-21T12:09:27.729Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "hupu"
+          "baidu"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -277,9 +278,9 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 68,
-      "ruleScore": 68,
-      "eventId": "ev-cbae9703c5"
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-ec21e66b65"
     },
     {
       "id": "faef084aabb299dc",
@@ -291,7 +292,7 @@
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-21T02:23:45.321Z",
+      "publishedAt": "2026-12-21T12:09:27.186Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -316,26 +317,26 @@
       "eventId": "ev-4cd83f4baa"
     },
     {
-      "id": "11aed8818fec2310",
-      "title": "女子买苹果18pm被强卖配件当场摔新机",
+      "id": "d94b05bdd93506eb",
+      "title": "荒诞的”换妻活动”涉嫌聚众淫乱罪！",
       "originalTitle": null,
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%90%E4%B9%B0%E8%8B%B9%E6%9E%9C18pm%E8%A2%AB%E5%BC%BA%E5%8D%96%E9%85%8D%E4%BB%B6%E5%BD%93%E5%9C%BA%E6%91%94%E6%96%B0%E6%9C%BA&sa=fyb_news",
+      "url": "https://bbs.hupu.com/644785446.html",
       "image": "",
       "category": "oddity",
-      "topicClass": "scene",
+      "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-21T02:23:47.177Z",
+      "publishedAt": "2026-12-21T12:09:27.186Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "baidu"
+          "hupu"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -347,53 +348,121 @@
       "translated": false,
       "score": 67,
       "ruleScore": 67,
-      "eventId": "ev-2ea55affd9"
+      "eventId": "ev-244764425a"
     },
     {
-      "id": "15f111a08d9a4150",
-      "title": "“素人探店”免费吃却被诱导充值游戏账号 揭秘背后骗局",
+      "id": "7da88fffb74dc988",
+      "title": "宫百万主人连夜回国，被曝签协议放弃白虎认领权",
       "originalTitle": null,
-      "summary": "不需要是网络达人，也没有粉丝数量要求，只要到网红餐厅就餐时拍几张照片，在自己的社交平台上发篇笔记就能享受免单待遇，您会心动吗？近年来，不少商家通过招募“素人”，也就是普通网友探店的方式进行宣传推广，是一种引流的方式。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752219.shtml",
+      "summary": "近日，网红“宫百万”的白虎被扣事件持续发酵。有爆料指出，该博主在事件中对粉丝隐瞒实情：一边向国内粉丝声称“证件齐全、合法饲养”，但乌克兰官方回函显示，其饲养地址并未登记野生动物饲养经营主体，查不到白虎的合法饲养许可及来源记录。\n 此外，该博主曾表示“没有刑事指控、获准离境”，摆出清白姿态。但乌方动保负责人透露，其实际是自愿移交白虎、放弃认领权，才换来撤案。如今博主已连夜飞回成都，白虎则仍被扣押在乌克兰野生动物救助中心。其“两套说辞”的做法引发网友强烈不满。",
+      "url": "https://bbs.hupu.com/644805706.html",
       "image": "",
       "category": "entertainment",
       "topicClass": "entertainment",
       "contentLevel": "story",
-      "publishedAt": "2026-12-21T01:55:22.000Z",
+      "publishedAt": "2026-12-21T12:09:27.186Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 54,
+      "ruleScore": 54,
+      "eventId": "ev-8dd333ec95"
+    },
+    {
+      "id": "36835d9383d327a1",
+      "title": "事已至此，qz开心吗",
+      "originalTitle": null,
+      "summary": "看综艺本来还挺喜欢qz的，小孩挺真诚有担当的，奈何dw风皮啊，qz你连dw都不管教，历史又一次重演，综艺人设翻车，失望，和这么多人都闹掰，你真的开心吗",
+      "url": "https://bbs.hupu.com/644816198.html",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-21T12:09:27.186Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 40,
+      "ruleScore": 40,
+      "eventId": "ev-e3f2f9fdc7"
+    },
+    {
+      "id": "d562b16fc1f96261",
+      "title": "‘Gilded Age’ Season 4 finale introduces shocking celeb love interest for Aunt Agnes",
+      "originalTitle": null,
+      "summary": "“A new man on a new day offers infinite possibilities.” (Heck yeah, Agnes!)",
+      "url": "https://decider.com/2026/12/20/gilded-age-season-4-finale-introduces-peter-gallagher-as-james-willoughby/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fgilded-age-agnes-willougby.jpg?quality%3D90%26strip%3Dall",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-21T03:00:00.000Z",
       "timeBasis": "source",
       "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
       "fact": {
         "platformCount": 0,
         "platformSources": [],
         "mediaCount": 1,
         "mediaDomains": [
-          "chinanews.com.cn"
+          "decider.com"
         ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
       "translated": false,
-      "score": 41,
-      "ruleScore": 41,
-      "eventId": "ev-ebce2a2782"
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-b518275aee"
     },
     {
-      "id": "7f0d6474fb67be06",
-      "title": "Decembeards -- Better Scruff Or Smooth?!",
+      "id": "b579b2ee5621e81f",
+      "title": "'Love & Hip Hop' Star Bobby Lytes Arrested in Miami",
       "originalTitle": null,
-      "summary": "No Shave November was a vibe, but December is comin' in hot with beards from Hollywood's hottest like Michael B. Jordan and more handsome whiskers than Santa's workshop!",
-      "url": "https://www.tmz.com/2026/12/20/decembears-beards-or-smooth/",
+      "summary": "Bobby Lytes is in trouble with the law again ... the \"Love & Hip Hop: Miami\" star was arrested in South Florida, TMZ has learned.",
+      "url": "https://www.tmz.com/2026/12/20/bobby-lytes-arrested/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-20T20:00:49.000Z",
+      "publishedAt": "2026-12-21T03:07:23.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -413,43 +482,9 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 3,
-      "ruleScore": 3,
-      "eventId": "ev-117b2384f5"
-    },
-    {
-      "id": "b8a2e5663e918d1b",
-      "title": "Former Hollywood pastor to the stars Carl Lentz admits ‘I lied to God, I lied to myself’ while preaching during affair",
-      "originalTitle": null,
-      "summary": "The former Justin Bieber pastor Carl Lentz and his wife forgave and rebuilt their marriage after his 2020 firing",
-      "url": "https://pagesix.com/2026/12/20/celebrity-news/former-hollywood-pastor-to-the-stars-carl-lentz-admits-i-lied-to-god-i-lied-to-myself-while-preaching-during-affair/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fsunday-features-carl-lentz-pastor-21972651.jpg?w%3D1024",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-21T01:52:32.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": true,
-      "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-c2b044cc78"
+      "eventId": "ev-9de3077f0b"
     }
   ]
 }
