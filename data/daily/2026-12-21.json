@@ -1,13 +1,13 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-20T17:27:34.558Z",
+  "generatedAt": "2026-12-21T02:23:53.080Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 280,
-    "afterFilter": 59,
-    "selected": 8,
-    "domesticSelected": 5,
-    "domesticRatio": 63,
+    "totalCollected": 286,
+    "afterFilter": 54,
+    "selected": 9,
+    "domesticSelected": 6,
+    "domesticRatio": 67,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1415
+        "ms": 2542
       },
       {
         "id": "toutiao",
@@ -27,27 +27,27 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 508
+        "ms": 672
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 25,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 460
+        "ms": 838
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 10,
+        "count": 8,
         "error": null,
         "httpStatus": 200,
-        "ms": 241
+        "ms": 396
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 299
+        "ms": 474
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 564
+        "ms": 811
       },
       {
         "id": "bilibili-hot",
@@ -77,17 +77,17 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 563
+        "ms": 793
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 18,
+        "count": 19,
         "error": null,
         "httpStatus": 200,
-        "ms": 586
+        "ms": 650
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 545
+        "ms": 835
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 660
+        "ms": 1194
       }
     ],
     "ai": {
@@ -120,7 +120,7 @@
   "mustEat": [
     "013a38c4a0e24676",
     "42ce4b793b7919f8",
-    "2ce6c28c9863c620"
+    "6fdf44f679d8dc5a"
   ],
   "sections": {
     "life": [
@@ -128,17 +128,19 @@
     ],
     "romance": [
       "42ce4b793b7919f8",
-      "1bcc4dae00526fc4"
+      "faef084aabb299dc"
     ],
     "oddity": [
       "11aed8818fec2310"
     ],
     "twist": [],
-    "entertainment": [],
+    "entertainment": [
+      "15f111a08d9a4150"
+    ],
     "overseas": [
-      "2ce6c28c9863c620",
-      "2196d4ad02fc3b9f",
-      "8f47f4275cc728f5"
+      "6fdf44f679d8dc5a",
+      "7f0d6474fb67be06",
+      "b8a2e5663e918d1b"
     ]
   },
   "events": [],
@@ -153,7 +155,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "story",
-      "publishedAt": "2026-12-20T17:27:28.544Z",
+      "publishedAt": "2026-12-21T02:23:45.321Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -187,7 +189,7 @@
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "story",
-      "publishedAt": "2026-12-20T17:27:28.544Z",
+      "publishedAt": "2026-12-21T02:23:45.321Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -212,16 +214,16 @@
       "eventId": "ev-b9d3e06b75"
     },
     {
-      "id": "2ce6c28c9863c620",
-      "title": "Charlie Sheen Says He Wants Out of Los Angeles for Good",
+      "id": "6fdf44f679d8dc5a",
+      "title": "Rep. Thomas Massie Doubles Down on Melania Trump Claims When Asked If He’ll Apologize",
       "originalTitle": null,
-      "summary": "Charlie Sheen has a dream and it's to leave California in the dust. Last week, Charlie sat down with fellow actors David Spade and Dana Carvey on the \"Fly on the Wall\" podcast and, at one point during their convo, Charli…",
-      "url": "https://www.tmz.com/2026/12/20/charlie-sheen-wants-to-leave-los-angeles/",
+      "summary": "Rep. Thomas Massie has doubled down on his claims that Melania Trump may be embarrassed by what unredacted Epstein files may contain.",
+      "url": "https://www.tmz.com/2026/12/20/thomas-massie-doubles-down-on-melania-trump-claims/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-20T13:44:22.000Z",
+      "publishedAt": "2026-12-20T20:18:26.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -239,11 +241,11 @@
         "label": "单源爆料",
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
-      "reversal": false,
+      "reversal": true,
       "translated": false,
-      "score": 4,
-      "ruleScore": 4,
-      "eventId": "ev-300c5b406c"
+      "score": 3,
+      "ruleScore": 3,
+      "eventId": "ev-6930df5599"
     },
     {
       "id": "9c416cc90bc7f3d9",
@@ -255,7 +257,7 @@
       "category": "family",
       "topicClass": "family",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-20T17:27:28.544Z",
+      "publishedAt": "2026-12-21T02:23:45.321Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -280,16 +282,16 @@
       "eventId": "ev-cbae9703c5"
     },
     {
-      "id": "1bcc4dae00526fc4",
-      "title": "“你爸妈知道你要结婚，就该把房子准备好”",
+      "id": "faef084aabb299dc",
+      "title": "《求助》老婆和别人拍的 兄弟们看看给我带绿帽了吗？",
       "originalTitle": null,
       "summary": "",
-      "url": "https://bbs.hupu.com/644741218.html",
+      "url": "https://bbs.hupu.com/644804404.html",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-20T17:27:28.544Z",
+      "publishedAt": "2026-12-21T02:23:45.321Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -309,9 +311,9 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 73,
-      "ruleScore": 73,
-      "eventId": "ev-7150f481c4"
+      "score": 77,
+      "ruleScore": 77,
+      "eventId": "ev-4cd83f4baa"
     },
     {
       "id": "11aed8818fec2310",
@@ -323,7 +325,7 @@
       "category": "oddity",
       "topicClass": "scene",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-20T17:27:29.328Z",
+      "publishedAt": "2026-12-21T02:23:47.177Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "baidu",
@@ -348,16 +350,50 @@
       "eventId": "ev-2ea55affd9"
     },
     {
-      "id": "2196d4ad02fc3b9f",
-      "title": "Chainsmokers' Drew Taggart Hit in the Head by Drone at Festival",
+      "id": "15f111a08d9a4150",
+      "title": "“素人探店”免费吃却被诱导充值游戏账号 揭秘背后骗局",
       "originalTitle": null,
-      "summary": "This is the moment a drone smashed into The Chainsmokers singer Drew Taggart's head mid-concert. Taggart was in the middle of singing \"Sick Boy\" at the Indian Sneaker Festival last night in Gurugram, India ...",
-      "url": "https://www.tmz.com/2026/12/20/drew-taggart-hit-by-drone-head-at-concert/",
+      "summary": "不需要是网络达人，也没有粉丝数量要求，只要到网红餐厅就餐时拍几张照片，在自己的社交平台上发篇笔记就能享受免单待遇，您会心动吗？近年来，不少商家通过招募“素人”，也就是普通网友探店的方式进行宣传推广，是一种引流的方式。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752219.shtml",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-21T01:55:22.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 41,
+      "ruleScore": 41,
+      "eventId": "ev-ebce2a2782"
+    },
+    {
+      "id": "7f0d6474fb67be06",
+      "title": "Decembeards -- Better Scruff Or Smooth?!",
+      "originalTitle": null,
+      "summary": "No Shave November was a vibe, but December is comin' in hot with beards from Hollywood's hottest like Michael B. Jordan and more handsome whiskers than Santa's workshop!",
+      "url": "https://www.tmz.com/2026/12/20/decembears-beards-or-smooth/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-20T15:42:45.000Z",
+      "publishedAt": "2026-12-20T20:00:49.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -379,19 +415,19 @@
       "translated": false,
       "score": 3,
       "ruleScore": 3,
-      "eventId": "ev-398d88437c"
+      "eventId": "ev-117b2384f5"
     },
     {
-      "id": "8f47f4275cc728f5",
-      "title": "Jennifer Lopez’s ex Casper Smart arrested for alleged felony domestic violence",
+      "id": "b8a2e5663e918d1b",
+      "title": "Former Hollywood pastor to the stars Carl Lentz admits ‘I lied to God, I lied to myself’ while preaching during affair",
       "originalTitle": null,
-      "summary": "Smart dated Lopez on and off for several years from 2011 to 2016.",
-      "url": "https://pagesix.com/2026/12/20/celebrity-news/jennifer-lopezs-ex-casper-smart-arrested-for-alleged-felony-domestic-violence/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Flos-angeles-ca-celebrities-attend-150540234.jpg",
+      "summary": "The former Justin Bieber pastor Carl Lentz and his wife forgave and rebuilt their marriage after his 2020 firing",
+      "url": "https://pagesix.com/2026/12/20/celebrity-news/former-hollywood-pastor-to-the-stars-carl-lentz-admits-i-lied-to-god-i-lied-to-myself-while-preaching-during-affair/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fsunday-features-carl-lentz-pastor-21972651.jpg?w%3D1024",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-20T16:48:35.000Z",
+      "publishedAt": "2026-12-21T01:52:32.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -409,11 +445,11 @@
         "label": "单源爆料",
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
-      "reversal": false,
+      "reversal": true,
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-a86844af55"
+      "eventId": "ev-c2b044cc78"
     }
   ]
 }
