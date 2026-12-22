@@ -1,23 +1,23 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-21T21:14:31.790Z",
+  "generatedAt": "2026-12-22T03:59:45.948Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 290,
-    "afterFilter": 43,
-    "selected": 7,
-    "domesticSelected": 4,
-    "domesticRatio": 57,
+    "totalCollected": 294,
+    "afterFilter": 39,
+    "selected": 8,
+    "domesticSelected": 5,
+    "domesticRatio": 63,
     "sources": [
       {
         "id": "baidu",
         "name": "百度热搜",
         "group": "cn",
         "ok": true,
-        "count": 51,
+        "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 1557
+        "ms": 2039
       },
       {
         "id": "toutiao",
@@ -27,27 +27,27 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 834
+        "ms": 1006
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 28,
         "error": null,
         "httpStatus": 200,
-        "ms": 803
+        "ms": 878
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 10,
+        "count": 9,
         "error": null,
         "httpStatus": 200,
-        "ms": 496
+        "ms": 652
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 611
+        "ms": 735
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 935
+        "ms": 1069
       },
       {
         "id": "bilibili-hot",
@@ -77,17 +77,17 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1077
+        "ms": 1062
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 20,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 977
+        "ms": 1058
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 943
+        "ms": 1098
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1496
+        "ms": 1148
       }
     ],
     "ai": {
@@ -118,40 +118,43 @@
     "totalSources": 10
   },
   "mustEat": [
-    "013a38c4a0e24676",
-    "0b35c4252f893576"
+    "0c7a3f26b3056347",
+    "c6198459e213044b",
+    "2c136b2f481b1e60"
   ],
   "sections": {
-    "life": [],
+    "life": [
+      "b96df39b3a3f90f9"
+    ],
     "romance": [
-      "faef084aabb299dc"
+      "c6198459e213044b"
     ],
     "oddity": [
-      "d94b05bdd93506eb"
+      "2c136b2f481b1e60"
     ],
     "twist": [],
     "entertainment": [
       "7da88fffb74dc988"
     ],
     "overseas": [
-      "0b35c4252f893576",
-      "7d2e321221dfea8f",
-      "bdd548da3d8e7b30"
+      "7ce73f13492d12d4",
+      "d662e0d9fe2f7b77",
+      "d02bfc6c439eb17d"
     ]
   },
   "events": [],
   "items": [
     {
-      "id": "013a38c4a0e24676",
-      "title": "街上吹牛自己高收入的人怎么这么多，年收入500w穿安踏？",
+      "id": "0c7a3f26b3056347",
+      "title": "被我驳斥的不能自圆其说，哈哈哈哈",
       "originalTitle": null,
-      "summary": "蚌埠住了，一个人发帖吹自己年收入500w，深圳两套房，穿李宁很好，西餐厅200感觉不实惠。。。。给我看呆了。\n 然后一查历史发帖记录，他想买宝马3系。。。。这个3系就是给没钱人满足虚荣心用的。 属于小宝马。 服了。\n 你相信这个人年入500万吗？",
-      "url": "https://bbs.hupu.com/644785504.html",
+      "summary": "实锤一名自称博士jr的学历，最终出结果了。\n 开始是我俩说急眼了比学历，他自称博士学历，中午扬言晚上6点下班了要拿证据。\n 晚上他发来来一张马塞达特茅斯分校的博士毕业证书，我开始说这是马塞达特茅斯分校的证书，他开始不承认，自称一直在加州上学。\n 后面拿出证据，他改口了，称自己是在UMass Global上申请的马塞博士学历，说自己学校有这个点。然而这证书也不是UMass Global的证书阿，就是马赛大学达特茅斯分校毕业证（类似于说自己辽宁大学毕业，拿出个证书是吉林大学），我继续质疑，他又改口自己在UMass Global只是申请的博士，然后在达特茅斯毕业……，到此，先前一直在加州求学的你，是梦游从马塞诛州的学校毕业的么？？",
+      "url": "https://bbs.hupu.com/644826303.html",
       "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
+      "category": "twist",
+      "topicClass": "twist",
       "contentLevel": "story",
-      "publishedAt": "2026-12-21T21:14:25.542Z",
+      "publishedAt": "2026-12-22T03:59:38.959Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -171,65 +174,31 @@
       },
       "reversal": true,
       "translated": false,
-      "score": 91,
-      "ruleScore": 91,
-      "eventId": "ev-62754ab73f"
+      "score": 85,
+      "ruleScore": 85,
+      "eventId": "ev-bbbb18cb01"
     },
     {
-      "id": "0b35c4252f893576",
-      "title": "Guess The Hot Stars In Sexy Robes",
-      "originalTitle": null,
-      "summary": "Baby, it's cold outside ... but there's good news ... this Maxim model is heating up in a black bikini and a white-hot robe ... can you guess who she is???",
-      "url": "https://www.tmz.com/2026/12/21/hannah-palmer-cute-robe-picture/",
-      "image": "",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-21T19:00:21.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "tmz",
-      "sourceName": "TMZ",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://www.tmz.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "tmz.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 3,
-      "ruleScore": 3,
-      "eventId": "ev-ce339119fe"
-    },
-    {
-      "id": "faef084aabb299dc",
-      "title": "《求助》老婆和别人拍的 兄弟们看看给我带绿帽了吗？",
+      "id": "c6198459e213044b",
+      "title": "男子花50多万相亲被骗",
       "originalTitle": null,
       "summary": "",
-      "url": "https://bbs.hupu.com/644804404.html",
+      "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E8%8A%B150%E5%A4%9A%E4%B8%87%E7%9B%B8%E4%BA%B2%E8%A2%AB%E9%AA%97&sa=fyb_news",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-21T21:14:25.542Z",
+      "publishedAt": "2026-12-22T03:59:39.895Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "hupu"
+          "baidu"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -239,31 +208,31 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 77,
-      "ruleScore": 77,
-      "eventId": "ev-4cd83f4baa"
+      "score": 68,
+      "ruleScore": 68,
+      "eventId": "ev-83e9812884"
     },
     {
-      "id": "d94b05bdd93506eb",
-      "title": "荒诞的”换妻活动”涉嫌聚众淫乱罪！",
+      "id": "2c136b2f481b1e60",
+      "title": "男子2年滴50多瓶眼药水确诊罕见病",
       "originalTitle": null,
       "summary": "",
-      "url": "https://bbs.hupu.com/644785446.html",
+      "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%902%E5%B9%B4%E6%BB%B450%E5%A4%9A%E7%93%B6%E7%9C%BC%E8%8D%AF%E6%B0%B4%E7%A1%AE%E8%AF%8A%E7%BD%95%E8%A7%81%E7%97%85&sa=fyb_news",
       "image": "",
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-21T21:14:25.542Z",
+      "publishedAt": "2026-12-22T03:59:39.895Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "hupu"
+          "baidu"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -273,9 +242,43 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 67,
-      "ruleScore": 67,
-      "eventId": "ev-244764425a"
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-a1bd8838e9"
+    },
+    {
+      "id": "b96df39b3a3f90f9",
+      "title": "杜特尔特家族在2028大选还有机会吗",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7721930652497183283/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721930652497183283%22%2C%22hot_board_impr_id%22%3A%2220261222115938B2206ED6E4131C7B70B0%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9D%9C%E7%89%B9%E5%B0%94%E7%89%B9%E5%AE%B6%E6%97%8F%E5%9C%A82028%E5%A4%A7%E9%80%89%E8%BF%98%E6%9C%89%E6%9C%BA%E4%BC%9A%E5%90%97%22%7D&rank=&style_id=40132&topic_id=7721930652497183283",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/938c93edc70e4744a91ef8c69576dde8~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800489600&x-signature=4a9M9NwQmzoJWRziwqLxbkTsDg8%3D",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-22T03:59:38.899Z",
+      "timeBasis": "fetch",
+      "heat": 5344861,
+      "sourceId": "toutiao",
+      "sourceName": "今日头条·热榜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.toutiao.com/",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "toutiao"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-e776e1d816"
     },
     {
       "id": "7da88fffb74dc988",
@@ -287,7 +290,7 @@
       "category": "entertainment",
       "topicClass": "entertainment",
       "contentLevel": "story",
-      "publishedAt": "2026-12-21T21:14:25.542Z",
+      "publishedAt": "2026-12-22T03:59:38.959Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -312,16 +315,50 @@
       "eventId": "ev-8dd333ec95"
     },
     {
-      "id": "7d2e321221dfea8f",
-      "title": "鲁默·威利斯声称前夫在监护权争夺战中失血过多",
-      "originalTitle": "Rumer Willis Claims Ex-Husband is Bleeding Her Dry In Custody Battle",
-      "summary": "鲁默·威利斯 (Rumer Willis) 敦促法官在她的孩子监护权之争中控制住她的前男友德里克·托马斯 (Derek Thomas)，她说他不必要地让她损失了数十万美元……TMZ 获悉。",
-      "url": "https://www.tmz.com/2026/12/21/rumer-willis-custody-battle-financial-issues/",
+      "id": "7ce73f13492d12d4",
+      "title": "Ruby Franke Denied Parole After Kids' Impassioned Plea to Keep Her Locked Up",
+      "originalTitle": null,
+      "summary": "Ruby Franke and Jodi Hildebrandt are spending at least a few more years behind bars because their parole has been denied ... after Ruby's kids begged the board not to let her out.",
+      "url": "https://www.tmz.com/2026/12/21/ruby-franke-denied-parole/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-21T20:30:42.000Z",
+      "publishedAt": "2026-12-22T01:07:32.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": true,
+      "translated": false,
+      "score": 7,
+      "ruleScore": 7,
+      "eventId": "ev-d4584e23e6"
+    },
+    {
+      "id": "d662e0d9fe2f7b77",
+      "title": "Amanda Bynes Seemingly Spotted with Nitrous Oxide Canister on L.A. Sidewalk",
+      "originalTitle": null,
+      "summary": "Amanda Bynes seems to be going through a tough time ... because photogs spotted her with what appears to be a can of Nitrous Oxide on the curb in Los Angeles. The former child star was seen in L.A.",
+      "url": "https://www.tmz.com/2026/12/21/amanda-bynes-seen-with-nitrous-oxide-canister/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-21T23:10:59.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -340,22 +377,22 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": true,
+      "translated": false,
       "score": 2,
       "ruleScore": 2,
-      "eventId": "ev-64123e9232"
+      "eventId": "ev-848b5f3c8d"
     },
     {
-      "id": "bdd548da3d8e7b30",
-      "title": "迪伦·斯普罗斯回忆起阿姆的“残酷”互动，这让他和弟弟科尔都感到羞辱：“我们被压垮了”",
-      "originalTitle": "Dylan Sprouse recalls ‘brutal’ Eminem interaction that left him, brother Cole humiliated: ‘We were crushed’",
-      "summary": "迪伦表示，他被20年前发生在《小查与科迪的顶级生活》片场的这件事“毁了”。",
-      "url": "https://pagesix.com/2026/12/21/celebrity-news/dylan-sprouse-recalls-brutal-eminem-interaction-that-left-him-brother-cole-humiliated/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-youtube-com-watch-v-152851355.jpg",
+      "id": "d02bfc6c439eb17d",
+      "title": "James Kennedy welcomes first baby with fiancée Jordan Meyers",
+      "originalTitle": null,
+      "summary": "The \"Vanderpump Rules\" alum went public with his and Meyers' relationship in June. Kennedy popped the question later that same month.",
+      "url": "https://pagesix.com/2026/12/21/parents/james-kennedy-welcomes-first-baby-with-fiancee-jordan-meyers/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F08%2Fjames-kennedy-jordan-reyes-show-137193191.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-21T21:11:03.000Z",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-22T02:41:03.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -374,10 +411,10 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": true,
+      "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-f90ec21040"
+      "eventId": "ev-2be14e2096"
     }
   ]
 }
