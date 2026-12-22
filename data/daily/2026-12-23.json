@@ -1,0 +1,419 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-22T19:33:12.696Z",
+  "timezone": "Asia/Shanghai",
+  "meta": {
+    "totalCollected": 289,
+    "afterFilter": 45,
+    "selected": 8,
+    "domesticSelected": 5,
+    "domesticRatio": 63,
+    "sources": [
+      {
+        "id": "baidu",
+        "name": "百度热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 51,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1655
+      },
+      {
+        "id": "toutiao",
+        "name": "今日头条·热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 50,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1271
+      },
+      {
+        "id": "weibo",
+        "name": "微博热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 28,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1397
+      },
+      {
+        "id": "pagesix",
+        "name": "Page Six",
+        "group": "overseas",
+        "ok": true,
+        "count": 10,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 853
+      },
+      {
+        "id": "tmz",
+        "name": "TMZ",
+        "group": "overseas",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 952
+      },
+      {
+        "id": "zhihu",
+        "name": "知乎热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1622
+      },
+      {
+        "id": "bilibili-hot",
+        "name": "B站热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1590
+      },
+      {
+        "id": "hupu",
+        "name": "虎扑热帖",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1095
+      },
+      {
+        "id": "douyin",
+        "name": "抖音热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1128
+      },
+      {
+        "id": "chinanews-society",
+        "name": "中国新闻网·社会",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1483
+      }
+    ],
+    "ai": {
+      "applied": false,
+      "reason": "disabled(no DEEPSEEK_API_KEY)"
+    },
+    "okSources": 10,
+    "totalSources": 10
+  },
+  "mustEat": [
+    "140f76804d9102e5",
+    "50593f3841c9fd04"
+  ],
+  "sections": {
+    "life": [
+      "6c9a4aa68b9fbff2"
+    ],
+    "romance": [
+      "b2d1c3df2f332220"
+    ],
+    "oddity": [
+      "d8ca3319e312c647"
+    ],
+    "twist": [],
+    "entertainment": [
+      "b35a1557be64d1d0"
+    ],
+    "overseas": [
+      "50593f3841c9fd04",
+      "7fb58fd8b5c592d8",
+      "ff7d6baa1fd6cb57"
+    ]
+  },
+  "events": [],
+  "items": [
+    {
+      "id": "140f76804d9102e5",
+      "title": "想知道兄弟们当时装修都花了多少个?",
+      "originalTitle": null,
+      "summary": "装修落地，99平精装修局改，封窗，把岛台全换了，打通了两个卧室，做了40几投影面积的柜子，用的兔宝宝\n 其他添置了沙发、窗帘和床等，不包含大电器\n 零零碎碎花了18个，算便宜吗？",
+      "url": "https://bbs.hupu.com/644843981.html",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-22T19:33:06.265Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 81,
+      "ruleScore": 81,
+      "eventId": "ev-3861e5bbdc"
+    },
+    {
+      "id": "50593f3841c9fd04",
+      "title": "Belle-A Walker 在菲律宾沐浴阳光",
+      "originalTitle": "Belle-A Walker Soaks Up The Sun in the Philippines",
+      "summary": "假期结束看起来有点像这样……“爱情岛”重磅炸弹 Belle-A 已经降落在菲律宾，她正在过着她绝对最好的岛屿生活。",
+      "url": "https://www.tmz.com/2026/12/22/belle-a-walker-cute-beach-pictures/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-22T19:00:43.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
+      "score": 6,
+      "ruleScore": 6,
+      "eventId": "ev-47ac423942"
+    },
+    {
+      "id": "6c9a4aa68b9fbff2",
+      "title": "卢拉喊话男性：起来帮老婆干活",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E5%8D%A2%E6%8B%89%E5%96%8A%E8%AF%9D%E7%94%B7%E6%80%A7%EF%BC%9A%E8%B5%B7%E6%9D%A5%E5%B8%AE%E8%80%81%E5%A9%86%E5%B9%B2%E6%B4%BB&sa=fyb_news",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-22T19:33:06.765Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-c97232d309"
+    },
+    {
+      "id": "b2d1c3df2f332220",
+      "title": "男子称结婚17年 分居长达14年",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E7%A7%B0%E7%BB%93%E5%A9%9A17%E5%B9%B4+%E5%88%86%E5%B1%85%E9%95%BF%E8%BE%BE14%E5%B9%B4&sa=fyb_news",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-22T19:33:06.765Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 68,
+      "ruleScore": 68,
+      "eventId": "ev-25a6c9941e"
+    },
+    {
+      "id": "d8ca3319e312c647",
+      "title": "养母拉扯纸箱女婴30年 临终前告知身世",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7722004088863375882/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722004088863375882%22%2C%22hot_board_impr_id%22%3A%2220261223033306D065D88F51E8CAD6C967%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%85%BB%E6%AF%8D%E6%8B%89%E6%89%AF%E7%BA%B8%E7%AE%B1%E5%A5%B3%E5%A9%B430%E5%B9%B4+%E4%B8%B4%E7%BB%88%E5%89%8D%E5%91%8A%E7%9F%A5%E8%BA%AB%E4%B8%96%22%7D&rank=&style_id=40132&topic_id=7722004088863375882",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/2964eac886014b749815e64c6a4a0a80~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800489600&x-signature=2GIeLfxjl6YOvSXYy%2BUykGsj13Q%3D",
+      "category": "oddity",
+      "topicClass": "scene",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-22T19:33:06.433Z",
+      "timeBasis": "fetch",
+      "heat": 459824,
+      "sourceId": "toutiao",
+      "sourceName": "今日头条·热榜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.toutiao.com/",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "toutiao"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 59,
+      "ruleScore": 59,
+      "eventId": "ev-46d61d278e"
+    },
+    {
+      "id": "b35a1557be64d1d0",
+      "title": "我是家乡代言人丨李秋玩：花甲“拍客”日更古城故事",
+      "originalTitle": null,
+      "summary": "清晨的正定南城门下，67岁的李秋玩架起手机。镜头里，古城墙、广惠寺华塔和来往行人一同入画。“每天早晨我都要到南门这儿来拍一段。” 他说。李秋玩是土生土长的正定南楼村人，当过8年记者。如今，他用短视频讲家乡。记者随他走访，从南城门到隆兴寺，从古塔到街角的口袋公园，一路记录这座古城的前世与日常。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753218.shtml",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-22T15:58:32.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 42,
+      "ruleScore": 42,
+      "eventId": "ev-bce07d0679"
+    },
+    {
+      "id": "7fb58fd8b5c592d8",
+      "title": "丑闻发生后，金·卡戴珊仍与艾玛·格雷德一起骑行",
+      "originalTitle": "Kim Kardashian Still Rides With Emma Grede After Scandal",
+      "summary": "太平洋时间上午 11:06——一位与 Kim 关系密切的消息人士告诉 TMZ……Kim 没有对 Good American 诉讼采取立场，任何暗示其他情况的报道都具有误导性——她与 Emma 的关系仍然是专业的，因为它是……",
+      "url": "https://www.tmz.com/2026/12/22/kim-kardashian-sticking-by-emma-grede/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-22T16:16:22.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
+      "score": 4,
+      "ruleScore": 4,
+      "eventId": "ev-54e9d6ba0d"
+    },
+    {
+      "id": "ff7d6baa1fd6cb57",
+      "title": "艾玛·斯通罕见地承认生下女儿：“非常奇怪的时刻”",
+      "originalTitle": "Emma Stone makes rare confession about giving birth to daughter: ‘Very weird moment’",
+      "summary": "这位女演员和她的丈夫戴夫·麦卡里 (Dave McCary) 于 2021 年 3 月悄然迎来了他们的女儿。",
+      "url": "https://pagesix.com/2026/12/22/parents/emma-stone-makes-rare-confession-about-giving-birth-to-daughter/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F152910580.jpg?w%3D1024",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-22T19:23:14.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-52b71bbae0"
+    }
+  ]
+}
