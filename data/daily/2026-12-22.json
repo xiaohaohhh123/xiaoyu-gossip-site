@@ -1,10 +1,10 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T03:59:45.948Z",
+  "generatedAt": "2026-12-22T11:55:28.576Z",
   "timezone": "Asia/Shanghai",
   "meta": {
     "totalCollected": 294,
-    "afterFilter": 39,
+    "afterFilter": 44,
     "selected": 8,
     "domesticSelected": 5,
     "domesticRatio": 63,
@@ -14,10 +14,10 @@
         "name": "百度热搜",
         "group": "cn",
         "ok": true,
-        "count": 50,
+        "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 2039
+        "ms": 1689
       },
       {
         "id": "toutiao",
@@ -27,17 +27,17 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 1006
+        "ms": 792
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 28,
+        "count": 27,
         "error": null,
         "httpStatus": 200,
-        "ms": 878
+        "ms": 754
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 9,
         "error": null,
         "httpStatus": 200,
-        "ms": 652
+        "ms": 470
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 735
+        "ms": 590
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 1069
+        "ms": 848
       },
       {
         "id": "bilibili-hot",
@@ -77,7 +77,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1062
+        "ms": 846
       },
       {
         "id": "hupu",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1058
+        "ms": 844
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1098
+        "ms": 814
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1148
+        "ms": 1192
       }
     ],
     "ai": {
@@ -118,53 +118,51 @@
     "totalSources": 10
   },
   "mustEat": [
-    "0c7a3f26b3056347",
-    "c6198459e213044b",
-    "2c136b2f481b1e60"
+    "1b1ed91689855f55",
+    "b2d1c3df2f332220",
+    "ad9198cb97642012"
   ],
   "sections": {
     "life": [
-      "b96df39b3a3f90f9"
+      "91dd8868960fa979"
     ],
     "romance": [
-      "c6198459e213044b"
+      "b2d1c3df2f332220"
     ],
     "oddity": [
-      "2c136b2f481b1e60"
+      "f1aee0769a6d585d"
     ],
     "twist": [],
-    "entertainment": [
-      "7da88fffb74dc988"
-    ],
+    "entertainment": [],
     "overseas": [
+      "5ed5aa60cdf44ce0",
       "7ce73f13492d12d4",
-      "d662e0d9fe2f7b77",
       "d02bfc6c439eb17d"
     ]
   },
   "events": [],
   "items": [
     {
-      "id": "0c7a3f26b3056347",
-      "title": "被我驳斥的不能自圆其说，哈哈哈哈",
+      "id": "1b1ed91689855f55",
+      "title": "试管婴儿被退婚 哪些隐私不该瞒伴侣",
       "originalTitle": null,
-      "summary": "实锤一名自称博士jr的学历，最终出结果了。\n 开始是我俩说急眼了比学历，他自称博士学历，中午扬言晚上6点下班了要拿证据。\n 晚上他发来来一张马塞达特茅斯分校的博士毕业证书，我开始说这是马塞达特茅斯分校的证书，他开始不承认，自称一直在加州上学。\n 后面拿出证据，他改口了，称自己是在UMass Global上申请的马塞博士学历，说自己学校有这个点。然而这证书也不是UMass Global的证书阿，就是马赛大学达特茅斯分校毕业证（类似于说自己辽宁大学毕业，拿出个证书是吉林大学），我继续质疑，他又改口自己在UMass Global只是申请的博士，然后在达特茅斯毕业……，到此，先前一直在加州求学的你，是梦游从马塞诛州的学校毕业的么？？",
-      "url": "https://bbs.hupu.com/644826303.html",
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E8%A2%AB%E9%80%80%E5%A9%9A+%E5%93%AA%E4%BA%9B%E9%9A%90%E7%A7%81%E4%B8%8D%E8%AF%A5%E7%9E%92%E4%BC%B4%E4%BE%A3&sa=fyb_news",
       "image": "",
-      "category": "twist",
-      "topicClass": "twist",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-22T03:59:38.959Z",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-22T11:55:22.169Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "hupu"
+          "baidu"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -172,23 +170,23 @@
         "label": "平台热榜",
         "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
       },
-      "reversal": true,
+      "reversal": false,
       "translated": false,
-      "score": 85,
-      "ruleScore": 85,
-      "eventId": "ev-bbbb18cb01"
+      "score": 72,
+      "ruleScore": 72,
+      "eventId": "ev-75ae2f7101"
     },
     {
-      "id": "c6198459e213044b",
-      "title": "男子花50多万相亲被骗",
+      "id": "b2d1c3df2f332220",
+      "title": "男子称结婚17年 分居长达14年",
       "originalTitle": null,
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E8%8A%B150%E5%A4%9A%E4%B8%87%E7%9B%B8%E4%BA%B2%E8%A2%AB%E9%AA%97&sa=fyb_news",
+      "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E7%A7%B0%E7%BB%93%E5%A9%9A17%E5%B9%B4+%E5%88%86%E5%B1%85%E9%95%BF%E8%BE%BE14%E5%B9%B4&sa=fyb_news",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-22T03:59:39.895Z",
+      "publishedAt": "2026-12-22T11:55:22.169Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "baidu",
@@ -210,55 +208,21 @@
       "translated": false,
       "score": 68,
       "ruleScore": 68,
-      "eventId": "ev-83e9812884"
+      "eventId": "ev-25a6c9941e"
     },
     {
-      "id": "2c136b2f481b1e60",
-      "title": "男子2年滴50多瓶眼药水确诊罕见病",
+      "id": "ad9198cb97642012",
+      "title": "认识9天就订婚的新娘已婚欠债",
       "originalTitle": null,
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%902%E5%B9%B4%E6%BB%B450%E5%A4%9A%E7%93%B6%E7%9C%BC%E8%8D%AF%E6%B0%B4%E7%A1%AE%E8%AF%8A%E7%BD%95%E8%A7%81%E7%97%85&sa=fyb_news",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
+      "url": "https://www.toutiao.com/trending/7721967882729521691/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721967882729521691%22%2C%22hot_board_impr_id%22%3A%22202612221955216DE2AC1E5535F590780F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%AE%A4%E8%AF%869%E5%A4%A9%E5%B0%B1%E8%AE%A2%E5%A9%9A%E7%9A%84%E6%96%B0%E5%A8%98%E5%B7%B2%E5%A9%9A%E6%AC%A0%E5%80%BA%22%7D&rank=&style_id=40132&topic_id=7721967882729521691",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/f36d7bb294124cad85dd7ae8ee01a8b3~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800489600&x-signature=ERwRFTjeHuizWk8rkgYIkjruVXw%3D",
+      "category": "romance",
+      "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-22T03:59:39.895Z",
+      "publishedAt": "2026-12-22T11:55:21.309Z",
       "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "baidu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 63,
-      "ruleScore": 63,
-      "eventId": "ev-a1bd8838e9"
-    },
-    {
-      "id": "b96df39b3a3f90f9",
-      "title": "杜特尔特家族在2028大选还有机会吗",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7721930652497183283/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721930652497183283%22%2C%22hot_board_impr_id%22%3A%2220261222115938B2206ED6E4131C7B70B0%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9D%9C%E7%89%B9%E5%B0%94%E7%89%B9%E5%AE%B6%E6%97%8F%E5%9C%A82028%E5%A4%A7%E9%80%89%E8%BF%98%E6%9C%89%E6%9C%BA%E4%BC%9A%E5%90%97%22%7D&rank=&style_id=40132&topic_id=7721930652497183283",
-      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/938c93edc70e4744a91ef8c69576dde8~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800489600&x-signature=4a9M9NwQmzoJWRziwqLxbkTsDg8%3D",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-22T03:59:38.899Z",
-      "timeBasis": "fetch",
-      "heat": 5344861,
+      "heat": 304578,
       "sourceId": "toutiao",
       "sourceName": "今日头条·热榜",
       "sourceGroup": "cn",
@@ -276,21 +240,55 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 61,
-      "ruleScore": 61,
-      "eventId": "ev-e776e1d816"
+      "score": 68,
+      "ruleScore": 68,
+      "eventId": "ev-69aaf0a3ac"
     },
     {
-      "id": "7da88fffb74dc988",
-      "title": "宫百万主人连夜回国，被曝签协议放弃白虎认领权",
+      "id": "91dd8868960fa979",
+      "title": "TF家族真四代同堂了",
       "originalTitle": null,
-      "summary": "近日，网红“宫百万”的白虎被扣事件持续发酵。有爆料指出，该博主在事件中对粉丝隐瞒实情：一边向国内粉丝声称“证件齐全、合法饲养”，但乌克兰官方回函显示，其饲养地址并未登记野生动物饲养经营主体，查不到白虎的合法饲养许可及来源记录。\n 此外，该博主曾表示“没有刑事指控、获准离境”，摆出清白姿态。但乌方动保负责人透露，其实际是自愿移交白虎、放弃认领权，才换来撤案。如今博主已连夜飞回成都，白虎则仍被扣押在乌克兰野生动物救助中心。其“两套说辞”的做法引发网友强烈不满。",
-      "url": "https://bbs.hupu.com/644805706.html",
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%23TF%E5%AE%B6%E6%97%8F%E7%9C%9F%E5%9B%9B%E4%BB%A3%E5%90%8C%E5%A0%82%E4%BA%86%23&t=31&band_rank=16&Refer=top",
       "image": "",
-      "category": "entertainment",
-      "topicClass": "entertainment",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-22T03:59:38.959Z",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-22T11:55:21.272Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "weibo"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-5e5faa3e91"
+    },
+    {
+      "id": "f1aee0769a6d585d",
+      "title": "我不怕鱼死网破！外卖大哥去PC后，找借口跑单不付钱，被女子挂网上和准备去报警",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644818092.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "scene",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-22T11:55:21.367Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -310,15 +308,49 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 54,
-      "ruleScore": 54,
-      "eventId": "ev-8dd333ec95"
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-686098cbcd"
+    },
+    {
+      "id": "5ed5aa60cdf44ce0",
+      "title": "Latto 的热门镜头为她 28 岁生日拉开序幕",
+      "originalTitle": "Latto's Hot Shots To Kick Off Her 28th Birthday",
+      "summary": "通过 Latto 28 岁生日时最性感的照片来感受一下她的 28 岁生日——从低胸泳衣到舞台上的合身，她的外表、曲线和自信都与之相配……还有所有的浮华！",
+      "url": "https://www.tmz.com/2026/12/22/latto-hot-pictures-for-her-birthday/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-22T08:45:03.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
+      "score": 5,
+      "ruleScore": 5,
+      "eventId": "ev-d3bba4b3be"
     },
     {
       "id": "7ce73f13492d12d4",
-      "title": "Ruby Franke Denied Parole After Kids' Impassioned Plea to Keep Her Locked Up",
-      "originalTitle": null,
-      "summary": "Ruby Franke and Jodi Hildebrandt are spending at least a few more years behind bars because their parole has been denied ... after Ruby's kids begged the board not to let her out.",
+      "title": "孩子们热情恳求鲁比·弗兰克将她关起来，但她的假释被拒绝",
+      "originalTitle": "Ruby Franke Denied Parole After Kids' Impassioned Plea to Keep Her Locked Up",
+      "summary": "鲁比·弗兰克 (Ruby Franke) 和乔迪·希尔德布兰特 (Jodi Hildebrandt) 至少还要在监狱里待几年，因为他们的假释被拒绝……在鲁比的孩子们恳求董事会不要让她出狱之后。",
       "url": "https://www.tmz.com/2026/12/21/ruby-franke-denied-parole/",
       "image": "",
       "category": "overseas-ent",
@@ -343,50 +375,16 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": true,
-      "translated": false,
-      "score": 7,
-      "ruleScore": 7,
+      "translated": true,
+      "score": 4,
+      "ruleScore": 4,
       "eventId": "ev-d4584e23e6"
     },
     {
-      "id": "d662e0d9fe2f7b77",
-      "title": "Amanda Bynes Seemingly Spotted with Nitrous Oxide Canister on L.A. Sidewalk",
-      "originalTitle": null,
-      "summary": "Amanda Bynes seems to be going through a tough time ... because photogs spotted her with what appears to be a can of Nitrous Oxide on the curb in Los Angeles. The former child star was seen in L.A.",
-      "url": "https://www.tmz.com/2026/12/21/amanda-bynes-seen-with-nitrous-oxide-canister/",
-      "image": "",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-21T23:10:59.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "tmz",
-      "sourceName": "TMZ",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://www.tmz.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "tmz.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 2,
-      "ruleScore": 2,
-      "eventId": "ev-848b5f3c8d"
-    },
-    {
       "id": "d02bfc6c439eb17d",
-      "title": "James Kennedy welcomes first baby with fiancée Jordan Meyers",
-      "originalTitle": null,
-      "summary": "The \"Vanderpump Rules\" alum went public with his and Meyers' relationship in June. Kennedy popped the question later that same month.",
+      "title": "詹姆斯·肯尼迪与未婚妻乔丹·迈耶斯迎来第一个孩子",
+      "originalTitle": "James Kennedy welcomes first baby with fiancée Jordan Meyers",
+      "summary": "这位《范德庞普规则》的主演在六月公开了他和迈耶斯的关系。同月晚些时候，肯尼迪提出了这个问题。",
       "url": "https://pagesix.com/2026/12/21/parents/james-kennedy-welcomes-first-baby-with-fiancee-jordan-meyers/",
       "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F08%2Fjames-kennedy-jordan-reyes-show-137193191.jpg",
       "category": "overseas-ent",
@@ -411,7 +409,7 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": false,
+      "translated": true,
       "score": 1,
       "ruleScore": 1,
       "eventId": "ev-2be14e2096"
