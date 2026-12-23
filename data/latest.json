@@ -1,13 +1,13 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T03:27:19.151Z",
+  "generatedAt": "2026-12-23T11:43:44.307Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 298,
-    "afterFilter": 46,
-    "selected": 11,
-    "domesticSelected": 8,
-    "domesticRatio": 73,
+    "totalCollected": 299,
+    "afterFilter": 49,
+    "selected": 10,
+    "domesticSelected": 7,
+    "domesticRatio": 70,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1758
+        "ms": 2209
       },
       {
         "id": "toutiao",
@@ -27,17 +27,17 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 911
+        "ms": 1252
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 865
+        "ms": 803
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 576
+        "ms": 783
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 660
+        "ms": 866
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 972
+        "ms": 988
       },
       {
         "id": "bilibili-hot",
@@ -77,7 +77,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 992
+        "ms": 990
       },
       {
         "id": "hupu",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1003
+        "ms": 968
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1009
+        "ms": 994
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1918
+        "ms": 1596
       }
     ],
     "ai": {
@@ -118,81 +118,113 @@
     "totalSources": 10
   },
   "mustEat": [
-    "4a50742ba82997ea",
-    "82e488a626d46b1e",
-    "140f76804d9102e5",
-    "8209f2ff56d14690"
+    "fda36962f941614b",
+    "d8e15483f51a1f57",
+    "ec66510ff3ec2fec",
+    "140f76804d9102e5"
   ],
   "sections": {
     "life": [
       "140f76804d9102e5",
-      "53f11c2db6b45946"
+      "5729ba9ad4ec1331"
     ],
     "romance": [
-      "ad9198cb97642012"
+      "d8e15483f51a1f57",
+      "ec66510ff3ec2fec",
+      "625be0afbb5fd4bb"
     ],
     "oddity": [
-      "82e488a626d46b1e",
-      "8209f2ff56d14690",
-      "f1aee0769a6d585d"
+      "fef5bb97588230e9"
     ],
     "twist": [],
-    "entertainment": [
-      "5f7a1c206a5e9490"
-    ],
+    "entertainment": [],
     "overseas": [
-      "40717abe46762fa3",
-      "00e6bc8bc4cc8188",
-      "4dbf2c4aff80a229"
+      "71bcfd629ceecc82",
+      "dd50b4471793b352",
+      "6d6026104cb61bb2"
     ]
   },
   "events": [],
   "items": [
     {
-      "id": "4a50742ba82997ea",
-      "title": "医保局直播间骂人事件：一次失言，多重警示",
+      "id": "fda36962f941614b",
+      "title": "体制内想跑路",
       "originalTitle": null,
-      "summary": "“济南市医保局官方直播间工作人员辱骂咨询网友”一事，迎来最新进展。12月21日，当事人向媒体记者反映，其就涉事工作人员的辱骂行为报警后，警方作出不予立案决定，并且说明：“经调查，被控告人没有公然侮辱的主观故意，行为属于私下评论，不符合公然侮辱违法行为的构成要件，不属于公安机关管辖范围”。当事人表示，将继续追究涉事工作人员的法律责任。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753263.shtml",
+      "summary": "好久没逛虎扑了，距离上次发帖还是三年前。那时候刚毕业，一直没找到工作，直到24年上岸广州某单位。我以为我这辈子就待在这里了，没想到入职后忙得要死，一天年假未休，周末节假日经常要加班值班，而且我们所在部门资金支付较多，以后是巡察审计的重点。这样的日子真让我感到很难受，时时刻刻战战兢兢，加上我本人确实比较粗线条，而体制内的工作要求很细，我经常犯些细节性错误，挨领导批评，这样的日子让我萌生了跑路的想法，我们部门的领导也因为我们部门压力太大申请去其他部门了，我入职两年来白头发都多了好多。但是跑路我也有很多顾忌，我一直听说外面风雨很大，就业困难，我很担心跑路后的收入问题。",
+      "url": "https://bbs.hupu.com/644861633.html",
       "image": "",
       "category": "oddity",
-      "topicClass": "scene",
+      "topicClass": "oddity",
       "contentLevel": "story",
-      "publishedAt": "2026-12-23T00:56:32.000Z",
-      "timeBasis": "source",
+      "publishedAt": "2026-12-23T11:43:37.934Z",
+      "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
       "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
         ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
       },
       "reversal": false,
       "translated": false,
-      "score": 83,
-      "ruleScore": 83,
-      "eventId": "ev-c9e445e0dc"
+      "score": 95,
+      "ruleScore": 95,
+      "eventId": "ev-45ddf1e2da"
     },
     {
-      "id": "82e488a626d46b1e",
-      "title": "低价“机动车商业电子单”非保险 发生事故车主仍需自行担责",
+      "id": "d8e15483f51a1f57",
+      "title": "说说2026我的故事",
       "originalTitle": null,
-      "summary": "2026年11月，《法治日报》记者获悉，江西省赣州市南康区人民法院审结一起保险人代位求偿权纠纷案。车主王某被一份“长得像保险”的“机动车商业电子单”吸引，未核实资质便付费投保，自认为已经购买了机动车“商业保险”。发生全责事故后，法院认定，该电子单所涉“交通安全保障合同”并不是保险合同，王某仍须向为其垫付维修费的乙保险公司赔付26800元。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753259.shtml",
+      "summary": "今年是开心的一年，房子装修好了，漂泊多年终于可以在新房过新年了。在31岁将要来临的时候，完成了婚姻大事，和恋爱五年的女朋友领了证。老婆在今年买了一辆星愿，恭喜她拥有一辆自己喜欢的车。也在抖音上努力了一把，希望自己能好好的做自媒体。希望每一年都能在虎扑和各位jr分享喜事",
+      "url": "https://bbs.hupu.com/644845505.html",
       "image": "",
-      "category": "oddity",
-      "topicClass": "scene",
+      "category": "romance",
+      "topicClass": "romance",
       "contentLevel": "story",
-      "publishedAt": "2026-12-23T00:43:39.000Z",
+      "publishedAt": "2026-12-23T11:43:37.934Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 92,
+      "ruleScore": 92,
+      "eventId": "ev-b16c20dcc3"
+    },
+    {
+      "id": "ec66510ff3ec2fec",
+      "title": "宁夏乡村婚俗新风起 多地逐渐告别高额彩礼",
+      "originalTitle": null,
+      "summary": "中新网银川12月23日电 (杨迪 李琪梁)曾几何时，高额彩礼、人情攀比是宁夏、特别是乡村地区民众的重负，不少家庭因此负债。2024年，宁夏在全区范围开展农村高额彩礼专项治理，如今，婚俗新风正逐渐在当地兴起。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753526.shtml",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-23T08:12:10.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "chinanews-society",
@@ -212,9 +244,9 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 83,
-      "ruleScore": 83,
-      "eventId": "ev-85e0127c48"
+      "score": 87,
+      "ruleScore": 87,
+      "eventId": "ev-158afec50f"
     },
     {
       "id": "140f76804d9102e5",
@@ -226,7 +258,7 @@
       "category": "family",
       "topicClass": "family",
       "contentLevel": "story",
-      "publishedAt": "2026-12-23T03:27:12.629Z",
+      "publishedAt": "2026-12-23T11:43:37.934Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -251,50 +283,16 @@
       "eventId": "ev-3861e5bbdc"
     },
     {
-      "id": "8209f2ff56d14690",
-      "title": "辞职并非“说走就走” 涉及商业秘密还要过“脱密关”",
-      "originalTitle": null,
-      "summary": "我以为交了辞职报告之后，只要满30天就能走人。没想到，一份《履行脱密期通知书》把我‘扣’了下来。”时隔数月，提起自己的离职经历，小美(化名)仍十分感慨。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753252.shtml",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-23T00:26:06.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 80,
-      "ruleScore": 80,
-      "eventId": "ev-41fbc2c48c"
-    },
-    {
-      "id": "53f11c2db6b45946",
-      "title": "女子靠邻居地暖过冬家里17度",
+      "id": "5729ba9ad4ec1331",
+      "title": "母亲不知道女儿在戒瘾机构挨打",
       "originalTitle": null,
       "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E9%9D%A0%E9%82%BB%E5%B1%85%E5%9C%B0%E6%9A%96%E8%BF%87%E5%86%AC%E5%AE%B6%E9%87%8C17%E5%BA%A6%23&t=31&band_rank=12&Refer=top",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%AF%8D%E4%BA%B2%E4%B8%8D%E7%9F%A5%E9%81%93%E5%A5%B3%E5%84%BF%E5%9C%A8%E6%88%92%E7%98%BE%E6%9C%BA%E6%9E%84%E6%8C%A8%E6%89%93%23&t=31&band_rank=27&Refer=top",
       "image": "",
       "category": "family",
       "topicClass": "family",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-23T03:27:12.484Z",
+      "publishedAt": "2026-12-23T11:43:37.764Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "weibo",
@@ -316,21 +314,55 @@
       "translated": false,
       "score": 63,
       "ruleScore": 63,
-      "eventId": "ev-2314616721"
+      "eventId": "ev-4462b2040e"
     },
     {
-      "id": "ad9198cb97642012",
-      "title": "认识9天就订婚的新娘已婚欠债",
+      "id": "625be0afbb5fd4bb",
+      "title": "白小纯穿得像是去结婚的",
       "originalTitle": null,
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7721967882729521691/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721967882729521691%22%2C%22hot_board_impr_id%22%3A%2220261223112712773E4AAE29DA6873698A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%AE%A4%E8%AF%869%E5%A4%A9%E5%B0%B1%E8%AE%A2%E5%A9%9A%E7%9A%84%E6%96%B0%E5%A8%98%E5%B7%B2%E5%A9%9A%E6%AC%A0%E5%80%BA%22%7D&rank=&style_id=40132&topic_id=7721967882729521691",
-      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/f36d7bb294124cad85dd7ae8ee01a8b3~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800576000&x-signature=KFUaVSIbVUJblIctMcDUCzhNOSw%3D",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%A9%BF%E5%BE%97%E5%83%8F%E6%98%AF%E5%8E%BB%E7%BB%93%E5%A9%9A%E7%9A%84%23&t=31&band_rank=17&Refer=top",
+      "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-23T03:27:12.529Z",
+      "publishedAt": "2026-12-23T11:43:37.764Z",
       "timeBasis": "fetch",
-      "heat": 302682,
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "weibo"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 71,
+      "ruleScore": 71,
+      "eventId": "ev-c359ed7940"
+    },
+    {
+      "id": "fef5bb97588230e9",
+      "title": "美对华封锁究竟荒诞到什么程度",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7722444366865777203/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722444366865777203%22%2C%22hot_board_impr_id%22%3A%2220261223194337F2000A7DD2DDAA3D709B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E5%AF%B9%E5%8D%8E%E5%B0%81%E9%94%81%E7%A9%B6%E7%AB%9F%E8%8D%92%E8%AF%9E%E5%88%B0%E4%BB%80%E4%B9%88%E7%A8%8B%E5%BA%A6%22%7D&rank=&style_id=40132&topic_id=7722444366865777203",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/c158624fa95f4b71abedf9340c3ad8ca~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800576000&x-signature=cVgkrEO0CJboM%2FBrLJz3DieDono%3D",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-23T11:43:38.212Z",
+      "timeBasis": "fetch",
+      "heat": 809620,
       "sourceId": "toutiao",
       "sourceName": "今日头条·热榜",
       "sourceGroup": "cn",
@@ -348,89 +380,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 68,
-      "ruleScore": 68,
-      "eventId": "ev-69aaf0a3ac"
-    },
-    {
-      "id": "f1aee0769a6d585d",
-      "title": "我不怕鱼死网破！外卖大哥去PC后，找借口跑单不付钱，被女子挂网上和准备去报警",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://bbs.hupu.com/644818092.html",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "scene",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-23T03:27:12.629Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
       "score": 63,
       "ruleScore": 63,
-      "eventId": "ev-686098cbcd"
+      "eventId": "ev-c7bf91207c"
     },
     {
-      "id": "5f7a1c206a5e9490",
-      "title": "当“AI生成”遇上“手搓” 年轻人乐享“小需求的春天”",
-      "originalTitle": null,
-      "summary": "中新网合肥12月23日电 (江婉琪)“手扶着布，沿着线往前走。”在安徽合肥一家服装工作室里，缝纫机声断断续续。“90后”郭怡卓跟着裁艺老师李香学习缝纫。“第一次‘手搓’一件成品，特别有成就感。”",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753360.shtml",
-      "image": "",
-      "category": "entertainment",
-      "topicClass": "entertainment",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-23T03:04:54.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 40,
-      "ruleScore": 40,
-      "eventId": "ev-75d6382767"
-    },
-    {
-      "id": "40717abe46762fa3",
-      "title": "Bobby Lytes Denies Threatening to Shoot Security Guard, Claims He Was Injured During Arrest",
-      "originalTitle": null,
-      "summary": "Bobby Lytes is firing back at allegations that he threatened to shoot a security guard ... with his attorney claiming the reality star was injured during what they say was an unlawful arrest.",
-      "url": "https://www.tmz.com/2026/12/22/bobby-lytes-denies-threatening-to-shoot-security-guard/",
+      "id": "71bcfd629ceecc82",
+      "title": "Grinchy Stars——以时尚的方式偷走圣诞节！",
+      "originalTitle": "Grinchy Stars -- Stealing Christmas In Style!",
+      "summary": "格伦·鲍威尔和科勒·卡戴珊今年将与圣诞怪杰展开竞争！虽然莱克西·亨斯勒（Lexi Hensler）太可爱了，无法将她的“适合”换成绿色的家伙，但这并没有阻止她带来一点“Whoville-wor”......",
+      "url": "https://www.tmz.com/2026/12/23/celebrities-in-grinch-costumes/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-22T21:30:07.000Z",
+      "publishedAt": "2026-12-23T08:45:43.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -448,57 +412,57 @@
         "label": "单源爆料",
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
-      "reversal": true,
-      "translated": false,
+      "reversal": false,
+      "translated": true,
+      "score": 8,
+      "ruleScore": 8,
+      "eventId": "ev-c08790ca45"
+    },
+    {
+      "id": "dd50b4471793b352",
+      "title": "《虎胆龙威 2》中的记者 Sam Coleman “Memba Her？！”",
+      "originalTitle": "Reporter Sam Coleman in 'Die Hard 2' 'Memba Her?!",
+      "summary": "加拿大女演员兼歌手希拉·麦卡锡 (Sheila McCarthy) 30 多岁，在 1990 年的动作/惊悚圣诞电影《虎胆龙威 2》中与布鲁斯·威利斯 (Bruce Willis) 演对手戏，饰演咄咄逼人、机会主义的记者萨姆·科尔曼 (Sam Coleman)。你猜怎么着……",
+      "url": "https://www.tmz.com/2026/12/23/sheila-mccarthy-as-sam-coleman-in-die-hard-2/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-23T08:01:39.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
       "score": 7,
       "ruleScore": 7,
-      "eventId": "ev-1346f6f651"
+      "eventId": "ev-0c7d5d2b7f"
     },
     {
-      "id": "00e6bc8bc4cc8188",
-      "title": "'Selling The City' Star Allegedly Attacked in NYC While 8 Months Pregnant",
-      "originalTitle": null,
-      "summary": "Jade Chan -- a real estate agent who has appeared on the Netflix show \"Selling the City\" -- says she was attacked in New York City on Monday by a woman who was arrested for a different alleged altercation later that day.…",
-      "url": "https://www.tmz.com/2026/12/22/jade-chan-allegedly-attacked-in-new-york-while-pregnant/",
-      "image": "",
+      "id": "6d6026104cb61bb2",
+      "title": "如何观看克林特·伊斯特伍德纪念已故演员的“肮脏哈利”系列",
+      "originalTitle": "How to watch Clint Eastwood’s ‘Dirty Harry’ series in the late actor’s honor",
+      "summary": "伊斯特伍德于 12 月 22 日星期二去世，享年 96 岁。",
+      "url": "https://decider.com/2026/12/22/clint-eastwood-how-to-watch-dirty-harry/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2FDirtyHarry_ClintEastwood2.jpg?quality%3D90%26strip%3Dall",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-23T03:00:18.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "tmz",
-      "sourceName": "TMZ",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://www.tmz.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "tmz.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 5,
-      "ruleScore": 5,
-      "eventId": "ev-df4770a510"
-    },
-    {
-      "id": "4dbf2c4aff80a229",
-      "title": "Fashion mogul Tory Burch scores major victory after battle over the future of NYC’s iconic Pierre",
-      "originalTitle": null,
-      "summary": "Her victory comes after a year of strife involving a high-powered set of owners and a $2 billion potential sale.",
-      "url": "https://pagesix.com/2026/12/22/society/fashion-mogul-tory-burch-scores-major-victory-after-battle-over-the-future-of-nycs-iconic-pierre/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F2026-met-gala-celebrating-costume-152918792.jpg?w%3D683",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-23T01:11:43.000Z",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-23T03:56:06.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -510,17 +474,17 @@
         "platformSources": [],
         "mediaCount": 1,
         "mediaDomains": [
-          "pagesix.com"
+          "decider.com"
         ],
         "key": "tabloid",
         "label": "单源爆料",
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": false,
+      "translated": true,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-52132eb5ed"
+      "eventId": "ev-ed1685116c"
     }
   ]
 }
