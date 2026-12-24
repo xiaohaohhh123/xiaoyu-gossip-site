@@ -1,23 +1,23 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T03:31:38.327Z",
+  "generatedAt": "2026-12-24T11:49:06.818Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 298,
-    "afterFilter": 51,
-    "selected": 9,
-    "domesticSelected": 6,
-    "domesticRatio": 67,
+    "totalCollected": 246,
+    "afterFilter": 41,
+    "selected": 7,
+    "domesticSelected": 4,
+    "domesticRatio": 57,
     "sources": [
       {
         "id": "baidu",
         "name": "百度热搜",
         "group": "cn",
-        "ok": true,
-        "count": 51,
-        "error": null,
-        "httpStatus": 200,
-        "ms": 1685
+        "ok": false,
+        "count": 0,
+        "error": "fetch failed",
+        "httpStatus": 0,
+        "ms": 33311
       },
       {
         "id": "toutiao",
@@ -27,17 +27,17 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 580
+        "ms": 804
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 29,
+        "count": 28,
         "error": null,
         "httpStatus": 200,
-        "ms": 562
+        "ms": 529
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 395
+        "ms": 294
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 533
+        "ms": 366
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 782
+        "ms": 630
       },
       {
         "id": "bilibili-hot",
@@ -77,7 +77,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 755
+        "ms": 650
       },
       {
         "id": "hupu",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 734
+        "ms": 627
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 741
+        "ms": 600
       },
       {
         "id": "chinanews-society",
@@ -107,190 +107,85 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1324
+        "ms": 805
       }
     ],
     "ai": {
       "applied": false,
       "reason": "disabled(no DEEPSEEK_API_KEY)"
     },
-    "okSources": 10,
+    "okSources": 9,
     "totalSources": 10
   },
   "mustEat": [
-    "c9e894d4b706cfb1",
-    "78ebe1467088f7c4",
-    "140f76804d9102e5",
-    "64273a0f830f2933"
+    "ba8e536476526c5e",
+    "7bdd93b01c60aea4"
   ],
   "sections": {
     "life": [
-      "140f76804d9102e5",
-      "104a631918c15135"
+      "15d1b5adb8cc503a"
     ],
     "romance": [
-      "78ebe1467088f7c4",
-      "80155be7b6a5b8d9"
+      "5e0d8361f69f193a"
     ],
     "oddity": [
-      "043ed0220015c923"
+      "677daba61091fd67"
     ],
     "twist": [],
     "entertainment": [],
     "overseas": [
-      "64273a0f830f2933",
-      "71bcfd629ceecc82",
-      "33fcda8991b161b3"
+      "7bdd93b01c60aea4",
+      "0c7cd4f4cea64e76",
+      "00c5565c243d0297"
     ]
   },
-  "events": [
-    {
-      "id": "ev-d0b1959282",
-      "title": "11年前农村结婚照因新娘太美走红",
-      "sources": [
-        "weibo",
-        "baidu"
-      ],
-      "fact": {
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
-        "mediaCount": 0,
-        "platformCount": 2
-      },
-      "timeline": [
-        {
-          "at": "2026-12-24T03:31:31.363Z",
-          "title": "11年前农村结婚照因新娘太美走红",
-          "source": "微博热搜",
-          "url": "https://s.weibo.com/weibo?q=%2311%E5%B9%B4%E5%89%8D%E5%86%9C%E6%9D%91%E7%BB%93%E5%A9%9A%E7%85%A7%E5%9B%A0%E6%96%B0%E5%A8%98%E5%A4%AA%E7%BE%8E%E8%B5%B0%E7%BA%A2%23&t=31&band_rank=19&Refer=top",
-          "kind": "platform"
-        },
-        {
-          "at": "2026-12-24T03:31:32.431Z",
-          "title": "女子11年前农村结婚照走红",
-          "source": "百度热搜",
-          "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%9011%E5%B9%B4%E5%89%8D%E5%86%9C%E6%9D%91%E7%BB%93%E5%A9%9A%E7%85%A7%E8%B5%B0%E7%BA%A2&sa=fyb_news",
-          "kind": "platform"
-        }
-      ],
-      "itemId": "80155be7b6a5b8d9"
-    }
-  ],
+  "events": [],
   "items": [
     {
-      "id": "c9e894d4b706cfb1",
-      "title": "你身边遇到过最离谱的事情是什么？",
+      "id": "ba8e536476526c5e",
+      "title": "漳州最大农村拆迁安置小区：民生服务综合体重塑回迁社区生活",
       "originalTitle": null,
-      "summary": "在每天日常生活里，或多或少会碰到或者听闻一些离谱的事情。\n 比如：\n 朋友在坐地铁的时候手机掉到了站台缝隙中；\n 在二手平台上看到了自己丢失已久的物品；\n 在一次线下活动中无意中见到了畅聊已久的网友…\n \n 你有没有遇到过什么离谱的事情？\n 来回帖区和JRs分享一下吧！",
-      "url": "https://bbs.hupu.com/644866258.html",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-24T03:31:31.542Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 91,
-      "ruleScore": 91,
-      "eventId": "ev-f46cb637b4"
-    },
-    {
-      "id": "78ebe1467088f7c4",
-      "title": "没想到还是加入破街了….",
-      "originalTitle": null,
-      "summary": "小弟24年11月领证 25年10月婚礼 26年12月发现老婆出轨\n 事情的缘由其实就是老婆今年4月进了新公司，最近几个月以来开始逐渐出现了各种反常的情况，x生活也越来越少，于是起了疑心。\n 尤其是最近发现总是提及她的某个同事，疑心之下，今天趁着她早睡，看了她的手机，聊天记录是从10.1开始的，前面的应该已经都删除了。 这两个多月的聊天记录看下来，应该是已经有了除了最后一步之外的所有接触，包括k，伸进去摸等等（打这些字的时候一阵恶心）。",
-      "url": "https://bbs.hupu.com/644853899.html",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-24T03:31:31.542Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 87,
-      "ruleScore": 87,
-      "eventId": "ev-a689faf05d"
-    },
-    {
-      "id": "140f76804d9102e5",
-      "title": "想知道兄弟们当时装修都花了多少个?",
-      "originalTitle": null,
-      "summary": "装修落地，99平精装修局改，封窗，把岛台全换了，打通了两个卧室，做了40几投影面积的柜子，用的兔宝宝\n 其他添置了沙发、窗帘和床等，不包含大电器\n 零零碎碎花了18个，算便宜吗？",
-      "url": "https://bbs.hupu.com/644843981.html",
+      "summary": "中新网漳州12月24日电 (彭莉芳 陈悦 张金川)自今年5月漳州高新区龙江新苑“好客邻里中心”民生服务综合体投用以来，社区居民蔡阿姨常带着孙辈到此休憩：“以前偏僻冷清，连个歇脚聊天的地方都没有，现在干净热闹，老人小孩都有去处。”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754233.shtml",
       "image": "",
       "category": "family",
       "topicClass": "family",
       "contentLevel": "story",
-      "publishedAt": "2026-12-24T03:31:31.542Z",
-      "timeBasis": "fetch",
+      "publishedAt": "2026-12-24T10:52:59.000Z",
+      "timeBasis": "source",
       "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
       "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
         ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
       },
       "reversal": false,
       "translated": false,
       "score": 81,
       "ruleScore": 81,
-      "eventId": "ev-3861e5bbdc"
+      "eventId": "ev-f607bd8761"
     },
     {
-      "id": "64273a0f830f2933",
-      "title": "'RHOBH' PK Kemsley Claims Dorit Won't Sign Deal Allowing Kids to Travel With Him",
-      "originalTitle": null,
-      "summary": "PK Kemsley wants Dorit Kemsley to make good on a divorce deal that includes whisking their kids off to England for the holidays ... and he's asking a judge to make her pay for allegedly refusing to sign it.",
-      "url": "https://www.tmz.com/2026/12/23/dorit-kemsley-and-pk-dispute-travel-deal/",
+      "id": "7bdd93b01c60aea4",
+      "title": "明星与圣诞老人：谁上榜了？",
+      "originalTitle": "Stars With Santa: Who Made the Nice List?",
+      "summary": "圣诞节前一天晚上，克里斯·詹纳 (Kris Jenner) 和金·卡戴珊 (Kim Kardashian) 盛装打扮，给克劳斯先生留下深刻印象，瑞茜·威瑟斯彭 (Reese Witherspoon) 确保圣诞老人具有一点南方魅力，西德尼·斯威尼 (Sydney Sweeney) 裹得严严实实，与圣诞老人一起乘坐雪橇……",
+      "url": "https://www.tmz.com/2026/12/24/celebrities-with-santa-claus/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-24T00:30:35.000Z",
+      "publishedAt": "2026-12-24T08:45:46.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -309,22 +204,22 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": false,
-      "score": 3,
-      "ruleScore": 3,
-      "eventId": "ev-6576635c9c"
+      "translated": true,
+      "score": 8,
+      "ruleScore": 8,
+      "eventId": "ev-d3262f9b7f"
     },
     {
-      "id": "104a631918c15135",
-      "title": "刘国梁 16 岁女儿刘宇婕获女子欧巡全卡，她的高尔夫实力大概是什么水平，未来可能打职业吗？",
+      "id": "15d1b5adb8cc503a",
+      "title": "《名侦探柯南》M6《贝克街的亡灵》批判日本家族继承制度，但现在原作剧情也走向家族继承了，大家怎么看？",
       "originalTitle": null,
       "summary": "",
-      "url": "https://www.zhihu.com/question/2118715350120526329",
+      "url": "https://www.zhihu.com/question/8950582943",
       "image": "",
       "category": "family",
       "topicClass": "family",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-24T03:31:31.587Z",
+      "publishedAt": "2026-12-24T11:48:31.706Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "zhihu",
@@ -346,56 +241,21 @@
       "translated": false,
       "score": 61,
       "ruleScore": 61,
-      "eventId": "ev-c7e9a98dc5"
+      "eventId": "ev-7983827f0c"
     },
     {
-      "id": "80155be7b6a5b8d9",
-      "title": "11年前农村结婚照因新娘太美走红",
+      "id": "5e0d8361f69f193a",
+      "title": "婆婆不听劝用洗衣机烘酸菜",
       "originalTitle": null,
       "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%2311%E5%B9%B4%E5%89%8D%E5%86%9C%E6%9D%91%E7%BB%93%E5%A9%9A%E7%85%A7%E5%9B%A0%E6%96%B0%E5%A8%98%E5%A4%AA%E7%BE%8E%E8%B5%B0%E7%BA%A2%23&t=31&band_rank=19&Refer=top",
-      "image": "",
+      "url": "https://www.toutiao.com/trending/7722616770321711667/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722616770321711667%22%2C%22hot_board_impr_id%22%3A%2220261224194831DDBB37775FABEA483EEB%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A9%86%E5%A9%86%E4%B8%8D%E5%90%AC%E5%8A%9D%E7%94%A8%E6%B4%97%E8%A1%A3%E6%9C%BA%E7%83%98%E9%85%B8%E8%8F%9C%22%7D&rank=&style_id=40132&topic_id=7722616770321711667",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/4cd84bb5d0924dbd889a4ae0d3bcae5b~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800662400&x-signature=NVlXmBF01fGW68BOhlYLHXQTAN4%3D",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-24T03:31:31.363Z",
+      "publishedAt": "2026-12-24T11:48:31.876Z",
       "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "weibo",
-      "sourceName": "微博热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://s.weibo.com/top/summary",
-      "fact": {
-        "platformCount": 2,
-        "platformSources": [
-          "weibo",
-          "baidu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 74,
-      "ruleScore": 74,
-      "eventId": "ev-d0b1959282"
-    },
-    {
-      "id": "043ed0220015c923",
-      "title": "雷军：中国手机市场竞争太离谱",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7722433060973675034/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2216%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722433060973675034%22%2C%22hot_board_impr_id%22%3A%2220261224113131634BBC1118E400E4FA09%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%9B%B7%E5%86%9B%EF%BC%9A%E4%B8%AD%E5%9B%BD%E6%89%8B%E6%9C%BA%E5%B8%82%E5%9C%BA%E7%AB%9E%E4%BA%89%E5%A4%AA%E7%A6%BB%E8%B0%B1%22%7D&rank=&style_id=40132&topic_id=7722433060973675034",
-      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/6e1c2c50dea1467bac8dec2c5b020812~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800662400&x-signature=6SWxarNZJ6cPPZikIc2fcmvA7vs%3D",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-24T03:31:31.379Z",
-      "timeBasis": "fetch",
-      "heat": 5124001,
+      "heat": 577964,
       "sourceId": "toutiao",
       "sourceName": "今日头条·热榜",
       "sourceGroup": "cn",
@@ -413,55 +273,55 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 67,
-      "ruleScore": 67,
-      "eventId": "ev-796851cdb1"
+      "score": 68,
+      "ruleScore": 68,
+      "eventId": "ev-0aee581203"
     },
     {
-      "id": "71bcfd629ceecc82",
-      "title": "Grinchy Stars -- Stealing Christmas In Style!",
+      "id": "677daba61091fd67",
+      "title": "崔培军公开发钱避税真相，荒唐一幕出现，原来他和于东来处境一样",
       "originalTitle": null,
-      "summary": "Glen Powell and Khloé Kardashian are giving the Grinch a run for his money this year! And while Lexi Hensler is too sweet to swap her 'fit for the for the green guy, it didn't stop her from bringing a little Whoville-wor…",
-      "url": "https://www.tmz.com/2026/12/23/celebrities-in-grinch-costumes/",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644857578.html",
       "image": "",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-23T08:45:43.000Z",
-      "timeBasis": "source",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-24T11:48:31.703Z",
+      "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "tmz",
-      "sourceName": "TMZ",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://www.tmz.com/",
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
       "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "tmz.com"
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
         ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
       },
-      "reversal": false,
+      "reversal": true,
       "translated": false,
-      "score": 3,
-      "ruleScore": 3,
-      "eventId": "ev-c08790ca45"
+      "score": 73,
+      "ruleScore": 73,
+      "eventId": "ev-3706d16583"
     },
     {
-      "id": "33fcda8991b161b3",
-      "title": "This ‘perfect’ 1-carat diamond necklace is just $158 at Macy’s",
-      "originalTitle": null,
-      "summary": "You've bought all the gifts; now it's time for a little something for yourself.",
-      "url": "https://pagesix.com/2026/12/23/style/macys-perfect-1-carat-diamond-necklace-is-just-158/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fmacysdiamonds.jpg?quality%3D90%26strip%3Dall%261798044934%261798044934",
+      "id": "0c7cd4f4cea64e76",
+      "title": "莉佐在指责“不负责任”的造型师导致脱发后接受了头发移植",
+      "originalTitle": "Lizzo undergoes hair transplant after blaming ‘irresponsible’ stylist for hair loss",
+      "summary": "这位 38 岁的“Truth Hurts”歌手透露，她接受了治疗牵引性脱发的手术。",
+      "url": "https://pagesix.com/2026/12/24/celebrity-news/lizzo-undergoes-hair-transplant-after-blaming-irresponsible-stylist-for-giving-her-traction-alopecia/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Flizzo-undergoes-hair-transplant-struggles-153005701.png?w%3D576",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-23T23:18:13.000Z",
+      "publishedAt": "2026-12-24T10:20:21.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -480,10 +340,44 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": false,
+      "translated": true,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-64d07f9689"
+      "eventId": "ev-e09ae3cce6"
+    },
+    {
+      "id": "00c5565c243d0297",
+      "title": "泰勒·谢里丹在詹妮弗·劳伦斯17 岁上完一堂表演课后给她退款",
+      "originalTitle": "Taylor Sheridan refunded Jennifer Lawrence after one acting lesson when she was 17",
+      "summary": "“永远不要参加表演课。不要这样做。你是完美的，”谢里登回忆道告诉劳伦斯。",
+      "url": "https://pagesix.com/2026/12/24/celebrity-news/taylor-sheridan-refunded-jennifer-lawrence-after-one-acting-lesson-when-she-was-17/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Factress-jennifer-lawrence-attends-premiere-30682010.jpg?w%3D746",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-24T07:40:33.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-1b0bd60634"
     }
   ]
 }
