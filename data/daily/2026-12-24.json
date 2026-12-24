@@ -1,13 +1,13 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-23T19:14:08.352Z",
+  "generatedAt": "2026-12-24T03:31:38.327Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 291,
-    "afterFilter": 50,
-    "selected": 10,
-    "domesticSelected": 7,
-    "domesticRatio": 70,
+    "totalCollected": 298,
+    "afterFilter": 51,
+    "selected": 9,
+    "domesticSelected": 6,
+    "domesticRatio": 67,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1734
+        "ms": 1685
       },
       {
         "id": "toutiao",
@@ -27,17 +27,17 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 770
+        "ms": 580
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 727
+        "ms": 562
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 481
+        "ms": 395
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 562
+        "ms": 533
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 871
+        "ms": 782
       },
       {
         "id": "bilibili-hot",
@@ -77,17 +77,17 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 843
+        "ms": 755
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 20,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 779
+        "ms": 734
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 834
+        "ms": 741
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 753
+        "ms": 1324
       }
     ],
     "ai": {
@@ -121,30 +121,62 @@
     "c9e894d4b706cfb1",
     "78ebe1467088f7c4",
     "140f76804d9102e5",
-    "a8082720adbea0b6"
+    "64273a0f830f2933"
   ],
   "sections": {
     "life": [
       "140f76804d9102e5",
-      "b9ac32ff9f4e5eaa"
+      "104a631918c15135"
     ],
     "romance": [
       "78ebe1467088f7c4",
-      "716c646d72dd9ded"
+      "80155be7b6a5b8d9"
     ],
     "oddity": [
-      "a8082720adbea0b6",
-      "fc0a4467936d7cfb"
+      "043ed0220015c923"
     ],
     "twist": [],
     "entertainment": [],
     "overseas": [
-      "229efff8dfc0d210",
-      "0e26fbb8386902f3",
-      "eab765f8e788163d"
+      "64273a0f830f2933",
+      "71bcfd629ceecc82",
+      "33fcda8991b161b3"
     ]
   },
-  "events": [],
+  "events": [
+    {
+      "id": "ev-d0b1959282",
+      "title": "11年前农村结婚照因新娘太美走红",
+      "sources": [
+        "weibo",
+        "baidu"
+      ],
+      "fact": {
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
+        "mediaCount": 0,
+        "platformCount": 2
+      },
+      "timeline": [
+        {
+          "at": "2026-12-24T03:31:31.363Z",
+          "title": "11年前农村结婚照因新娘太美走红",
+          "source": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%2311%E5%B9%B4%E5%89%8D%E5%86%9C%E6%9D%91%E7%BB%93%E5%A9%9A%E7%85%A7%E5%9B%A0%E6%96%B0%E5%A8%98%E5%A4%AA%E7%BE%8E%E8%B5%B0%E7%BA%A2%23&t=31&band_rank=19&Refer=top",
+          "kind": "platform"
+        },
+        {
+          "at": "2026-12-24T03:31:32.431Z",
+          "title": "女子11年前农村结婚照走红",
+          "source": "百度热搜",
+          "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%9011%E5%B9%B4%E5%89%8D%E5%86%9C%E6%9D%91%E7%BB%93%E5%A9%9A%E7%85%A7%E8%B5%B0%E7%BA%A2&sa=fyb_news",
+          "kind": "platform"
+        }
+      ],
+      "itemId": "80155be7b6a5b8d9"
+    }
+  ],
   "items": [
     {
       "id": "c9e894d4b706cfb1",
@@ -156,7 +188,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "story",
-      "publishedAt": "2026-12-23T19:14:01.739Z",
+      "publishedAt": "2026-12-24T03:31:31.542Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -190,7 +222,7 @@
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "story",
-      "publishedAt": "2026-12-23T19:14:01.739Z",
+      "publishedAt": "2026-12-24T03:31:31.542Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -224,7 +256,7 @@
       "category": "family",
       "topicClass": "family",
       "contentLevel": "story",
-      "publishedAt": "2026-12-23T19:14:01.739Z",
+      "publishedAt": "2026-12-24T03:31:31.542Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -249,52 +281,121 @@
       "eventId": "ev-3861e5bbdc"
     },
     {
-      "id": "a8082720adbea0b6",
-      "title": "上海金融法院发布报告：数字金融纠纷超七成涉跨省市当事人",
+      "id": "64273a0f830f2933",
+      "title": "'RHOBH' PK Kemsley Claims Dorit Won't Sign Deal Allowing Kids to Travel With Him",
       "originalTitle": null,
-      "summary": "中新网上海12月23日电(记者 李姝徵)上海金融法院23日发布《数字金融纠纷法律风险防范报告》(以下简称《报告》)。《报告》显示，2020年至2025年，上海金融法院及其辖区法院共受理涉数字金融纠纷民商事案件137363件，其中73%的案件出现当事人跨省市情形。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753689.shtml",
+      "summary": "PK Kemsley wants Dorit Kemsley to make good on a divorce deal that includes whisking their kids off to England for the holidays ... and he's asking a judge to make her pay for allegedly refusing to sign it.",
+      "url": "https://www.tmz.com/2026/12/23/dorit-kemsley-and-pk-dispute-travel-deal/",
       "image": "",
-      "category": "oddity",
-      "topicClass": "scene",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-23T13:52:41.000Z",
+      "publishedAt": "2026-12-24T00:30:35.000Z",
       "timeBasis": "source",
       "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
       "fact": {
         "platformCount": 0,
         "platformSources": [],
         "mediaCount": 1,
         "mediaDomains": [
-          "chinanews.com.cn"
+          "tmz.com"
         ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
       "translated": false,
-      "score": 79,
-      "ruleScore": 79,
-      "eventId": "ev-96955dc5d9"
+      "score": 3,
+      "ruleScore": 3,
+      "eventId": "ev-6576635c9c"
     },
     {
-      "id": "b9ac32ff9f4e5eaa",
-      "title": "胡衡华被双开：搞家族式腐败",
+      "id": "104a631918c15135",
+      "title": "刘国梁 16 岁女儿刘宇婕获女子欧巡全卡，她的高尔夫实力大概是什么水平，未来可能打职业吗？",
       "originalTitle": null,
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7722437134095613994/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722437134095613994%22%2C%22hot_board_impr_id%22%3A%2220261224031401EEA4A86253D0CBE7177A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%83%A1%E8%A1%A1%E5%8D%8E%E8%A2%AB%E5%8F%8C%E5%BC%80%EF%BC%9A%E6%90%9E%E5%AE%B6%E6%97%8F%E5%BC%8F%E8%85%90%E8%B4%A5%22%7D&rank=&style_id=40132&topic_id=7722437134095613994",
-      "image": "https://p3-sign.toutiaoimg.com/top-static-files-outer/breaknews/82a00b85-2534-404d-ba14-2691870764b5~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800576000&x-signature=Vp57huIWHBEPB6hLs%2BNaiRKyToE%3D",
+      "url": "https://www.zhihu.com/question/2118715350120526329",
+      "image": "",
       "category": "family",
       "topicClass": "family",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-23T19:14:01.724Z",
+      "publishedAt": "2026-12-24T03:31:31.587Z",
       "timeBasis": "fetch",
-      "heat": 9259362,
+      "heat": 0,
+      "sourceId": "zhihu",
+      "sourceName": "知乎热榜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.zhihu.com/hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "zhihu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-c7e9a98dc5"
+    },
+    {
+      "id": "80155be7b6a5b8d9",
+      "title": "11年前农村结婚照因新娘太美走红",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%2311%E5%B9%B4%E5%89%8D%E5%86%9C%E6%9D%91%E7%BB%93%E5%A9%9A%E7%85%A7%E5%9B%A0%E6%96%B0%E5%A8%98%E5%A4%AA%E7%BE%8E%E8%B5%B0%E7%BA%A2%23&t=31&band_rank=19&Refer=top",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-24T03:31:31.363Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 2,
+        "platformSources": [
+          "weibo",
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 74,
+      "ruleScore": 74,
+      "eventId": "ev-d0b1959282"
+    },
+    {
+      "id": "043ed0220015c923",
+      "title": "雷军：中国手机市场竞争太离谱",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7722433060973675034/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2216%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722433060973675034%22%2C%22hot_board_impr_id%22%3A%2220261224113131634BBC1118E400E4FA09%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%9B%B7%E5%86%9B%EF%BC%9A%E4%B8%AD%E5%9B%BD%E6%89%8B%E6%9C%BA%E5%B8%82%E5%9C%BA%E7%AB%9E%E4%BA%89%E5%A4%AA%E7%A6%BB%E8%B0%B1%22%7D&rank=&style_id=40132&topic_id=7722433060973675034",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/6e1c2c50dea1467bac8dec2c5b020812~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800662400&x-signature=6SWxarNZJ6cPPZikIc2fcmvA7vs%3D",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-24T03:31:31.379Z",
+      "timeBasis": "fetch",
+      "heat": 5124001,
       "sourceId": "toutiao",
       "sourceName": "今日头条·热榜",
       "sourceGroup": "cn",
@@ -312,123 +413,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 61,
-      "ruleScore": 61,
-      "eventId": "ev-99a6b63e25"
+      "score": 67,
+      "ruleScore": 67,
+      "eventId": "ev-796851cdb1"
     },
     {
-      "id": "716c646d72dd9ded",
-      "title": "丈夫裸辞半年妻子想离婚却离不起",
+      "id": "71bcfd629ceecc82",
+      "title": "Grinchy Stars -- Stealing Christmas In Style!",
       "originalTitle": null,
-      "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%E4%B8%88%E5%A4%AB%E8%A3%B8%E8%BE%9E%E5%8D%8A%E5%B9%B4%E5%A6%BB%E5%AD%90%E6%83%B3%E7%A6%BB%E5%A9%9A%E5%8D%B4%E7%A6%BB%E4%B8%8D%E8%B5%B7&t=31&band_rank=11&Refer=top",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-23T19:14:01.682Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "weibo",
-      "sourceName": "微博热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://s.weibo.com/top/summary",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "weibo"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 71,
-      "ruleScore": 71,
-      "eventId": "ev-14cfb006dc"
-    },
-    {
-      "id": "fc0a4467936d7cfb",
-      "title": "复联5正反派居然联手了",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E6%AD%A3%E5%8F%8D%E6%B4%BE%E5%B1%85%E7%84%B6%E8%81%94%E6%89%8B%E4%BA%86",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-23T19:14:01.802Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "bilibili-hot",
-      "sourceName": "B站热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.bilibili.com/v/popular/rank/all",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "bilibili-hot"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 60,
-      "ruleScore": 60,
-      "eventId": "ev-86f6436875"
-    },
-    {
-      "id": "229efff8dfc0d210",
-      "title": "Amanda Bynes Denies Nitrous Oxide Use, Claims Canister Contained Diet Coke",
-      "originalTitle": null,
-      "summary": "Amanda Bynes says that apparent nitrous oxide canister she's been carrying around isn't what it looks like ... insisting she was simply sipping on some Diet Coke.",
-      "url": "https://www.tmz.com/2026/12/23/amanda-bynes-denies-nitrous-oxide-use/",
+      "summary": "Glen Powell and Khloé Kardashian are giving the Grinch a run for his money this year! And while Lexi Hensler is too sweet to swap her 'fit for the for the green guy, it didn't stop her from bringing a little Whoville-wor…",
+      "url": "https://www.tmz.com/2026/12/23/celebrities-in-grinch-costumes/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-23T16:46:20.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "tmz",
-      "sourceName": "TMZ",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://www.tmz.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "tmz.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": true,
-      "translated": false,
-      "score": 6,
-      "ruleScore": 6,
-      "eventId": "ev-a4f7634e7d"
-    },
-    {
-      "id": "0e26fbb8386902f3",
-      "title": "Jonathan Majors Plans to See 'Avengers: Doomsday' Despite Marvel Firing",
-      "originalTitle": null,
-      "summary": "Jonathan Majors may have been banished from the Marvel Cinematic Universe ... but he's not boycotting the box office, saying he's planning to see \"Avengers: Doomsday.\" Jonathan and his wife, Meagan Good, were spotted at…",
-      "url": "https://www.tmz.com/2026/12/23/jonathan-majors-supports-avengers-doomsday/",
-      "image": "",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-23T18:57:22.000Z",
+      "publishedAt": "2026-12-23T08:45:43.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -448,21 +447,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 5,
-      "ruleScore": 5,
-      "eventId": "ev-77eb412501"
+      "score": 3,
+      "ruleScore": 3,
+      "eventId": "ev-c08790ca45"
     },
     {
-      "id": "eab765f8e788163d",
-      "title": "‘The Golden Life’ finale recap: Ramona Singer and Luann de Lesseps face off at cabaret star’s birthday party",
+      "id": "33fcda8991b161b3",
+      "title": "This ‘perfect’ 1-carat diamond necklace is just $158 at Macy’s",
       "originalTitle": null,
-      "summary": "Life is a cabaret! Well, it seems to be for “The Golden Life” stars. The season finale was filled to the brims with drama — so much tea, that it would have spilled out of the shotski Luann de Lesseps had to broker world…",
-      "url": "https://pagesix.com/video/the-golden-life-finale-recap-ramona-singer-and-luann-de-lesseps-face-off-at-cabaret-stars-birthday-party/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2FGOLDEN-LIFE-WP-12-23.png",
+      "summary": "You've bought all the gifts; now it's time for a little something for yourself.",
+      "url": "https://pagesix.com/2026/12/23/style/macys-perfect-1-carat-diamond-necklace-is-just-158/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fmacysdiamonds.jpg?quality%3D90%26strip%3Dall%261798044934%261798044934",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-23T18:30:00.000Z",
+      "publishedAt": "2026-12-23T23:18:13.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -482,9 +481,9 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 4,
-      "ruleScore": 4,
-      "eventId": "ev-c8dc1d19d0"
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-64d07f9689"
     }
   ]
 }
