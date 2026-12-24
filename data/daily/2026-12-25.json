@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-24T19:06:42.067Z",
+  "timezone": "Asia/Shanghai",
+  "meta": {
+    "totalCollected": 300,
+    "afterFilter": 47,
+    "selected": 7,
+    "domesticSelected": 4,
+    "domesticRatio": 57,
+    "sources": [
+      {
+        "id": "baidu",
+        "name": "百度热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 51,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1581
+      },
+      {
+        "id": "toutiao",
+        "name": "今日头条·热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 50,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 3565
+      },
+      {
+        "id": "weibo",
+        "name": "微博热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 29,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 619
+      },
+      {
+        "id": "pagesix",
+        "name": "Page Six",
+        "group": "overseas",
+        "ok": true,
+        "count": 10,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 354
+      },
+      {
+        "id": "tmz",
+        "name": "TMZ",
+        "group": "overseas",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 492
+      },
+      {
+        "id": "zhihu",
+        "name": "知乎热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 706
+      },
+      {
+        "id": "bilibili-hot",
+        "name": "B站热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 703
+      },
+      {
+        "id": "hupu",
+        "name": "虎扑热帖",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 686
+      },
+      {
+        "id": "douyin",
+        "name": "抖音热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 659
+      },
+      {
+        "id": "chinanews-society",
+        "name": "中国新闻网·社会",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1366
+      }
+    ],
+    "ai": {
+      "applied": false,
+      "reason": "disabled(no DEEPSEEK_API_KEY)"
+    },
+    "okSources": 10,
+    "totalSources": 10
+  },
+  "mustEat": [
+    "140f76804d9102e5",
+    "7bdd93b01c60aea4"
+  ],
+  "sections": {
+    "life": [],
+    "romance": [
+      "dd0260e8460bf852"
+    ],
+    "oddity": [
+      "14a3ad5440f49270"
+    ],
+    "twist": [],
+    "entertainment": [
+      "93ac4e147a7775f5"
+    ],
+    "overseas": [
+      "7bdd93b01c60aea4",
+      "7158858331f42168",
+      "e96a335bc6b379cb"
+    ]
+  },
+  "events": [],
+  "items": [
+    {
+      "id": "140f76804d9102e5",
+      "title": "想知道兄弟们当时装修都花了多少个?",
+      "originalTitle": null,
+      "summary": "装修落地，99平精装修局改，封窗，把岛台全换了，打通了两个卧室，做了40几投影面积的柜子，用的兔宝宝\n 其他添置了沙发、窗帘和床等，不包含大电器\n 零零碎碎花了18个，算便宜吗？",
+      "url": "https://bbs.hupu.com/644843981.html",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-24T19:06:33.535Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 81,
+      "ruleScore": 81,
+      "eventId": "ev-3861e5bbdc"
+    },
+    {
+      "id": "7bdd93b01c60aea4",
+      "title": "Stars With Santa: Who Made the Nice List?",
+      "originalTitle": null,
+      "summary": "'Twas the night before Christmas and Kris Jenner and Kim Kardashian dressed to the 9s to impress Mr. Claus, Reese Witherspoon made sure Santa got a little southern charm, and Sydney Sweeney bundled up and sleighed with S…",
+      "url": "https://www.tmz.com/2026/12/24/celebrities-with-santa-claus/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-24T08:45:46.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 5,
+      "ruleScore": 5,
+      "eventId": "ev-d3262f9b7f"
+    },
+    {
+      "id": "dd0260e8460bf852",
+      "title": "OpenAI的AI婚礼现场是中式仙侠风",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=OpenAI%E7%9A%84AI%E5%A9%9A%E7%A4%BC%E7%8E%B0%E5%9C%BA%E6%98%AF%E4%B8%AD%E5%BC%8F%E4%BB%99%E4%BE%A0%E9%A3%8E&sa=fyb_news",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-24T19:06:34.387Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 68,
+      "ruleScore": 68,
+      "eventId": "ev-8ccc081f07"
+    },
+    {
+      "id": "14a3ad5440f49270",
+      "title": "【潘石屹夫妇有多少家底？】之前京沪卖楼，纽约买楼，现在潘石屹老婆潘张欣居然不接税务局电话！或最高补税70亿！在国内避税，在国外大额捐款，支持追缴！不过她人在国外，国内没有财产，要如何追缴？",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644876386.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-24T19:06:33.535Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 68,
+      "ruleScore": 68,
+      "eventId": "ev-351442d19a"
+    },
+    {
+      "id": "93ac4e147a7775f5",
+      "title": "我是家乡代言人丨一城藏山海 一眼越千年",
+      "originalTitle": null,
+      "summary": "当雄关入海，当山海相拥，秦皇岛便在这一幅画卷中徐徐展开。这里有“天下第一关”的巍峨雄浑，也有巨龙入海的壮阔波澜；有秦始皇东临碣石的千古遗风，也有现代建筑的时尚律动。祥云缭绕间，飞鹤与瑞龙共舞；碧波荡漾处，昌黎的葡萄美酒正飘香。来秦皇岛，赴一场跨越千年的山海之约。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754464.shtml",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-24T15:24:08.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 41,
+      "ruleScore": 41,
+      "eventId": "ev-67adfe6acd"
+    },
+    {
+      "id": "7158858331f42168",
+      "title": "Josh Allen Gifts Bills' Offensive Linemen Off-Road Rides for Christmas",
+      "originalTitle": null,
+      "summary": "Josh Allen’s offensive linemen are getting a chance to do some driving of their own this Christmas ... ’cause the Bills quarterback surprised the guys who protect him with brand-new off-road vehicles!",
+      "url": "https://www.tmz.com/2026/12/24/josh-allen-gifts-offensive-linemen-off-road-vehicles/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-24T16:28:09.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 2,
+      "ruleScore": 2,
+      "eventId": "ev-dd2cb5da30"
+    },
+    {
+      "id": "e96a335bc6b379cb",
+      "title": "‘Selling Sunset’ real estate agency sued after freak accident at West Hollywood office",
+      "originalTitle": null,
+      "summary": "The alleged incident happened in January 2025 as Los Angeles dealt with high winds.",
+      "url": "https://pagesix.com/2026/12/24/celebrity-news/selling-sunset-west-hollywood-real-estate-office-sued-over-freak-accident/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fexterior-view-oppenheim-group-real-153021626.jpg?w%3D1024",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-24T18:19:04.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-8c1f2872dd"
+    }
+  ]
+}
