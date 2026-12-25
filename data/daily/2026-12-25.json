@@ -1,13 +1,13 @@
 {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T03:15:03.871Z",
+  "generatedAt": "2026-12-25T11:42:38.396Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 295,
-    "afterFilter": 54,
-    "selected": 10,
-    "domesticSelected": 7,
-    "domesticRatio": 70,
+    "totalCollected": 297,
+    "afterFilter": 53,
+    "selected": 8,
+    "domesticSelected": 5,
+    "domesticRatio": 63,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1363
+        "ms": 1596
       },
       {
         "id": "toutiao",
@@ -27,17 +27,17 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 1121
+        "ms": 842
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 29,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 710
+        "ms": 857
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 9,
         "error": null,
         "httpStatus": 200,
-        "ms": 612
+        "ms": 681
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 687
+        "ms": 834
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 828
+        "ms": 1006
       },
       {
         "id": "bilibili-hot",
@@ -77,7 +77,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 784
+        "ms": 994
       },
       {
         "id": "hupu",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 796
+        "ms": 998
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 775
+        "ms": 988
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1303
+        "ms": 1527
       }
     ],
     "ai": {
@@ -118,86 +118,142 @@
     "totalSources": 10
   },
   "mustEat": [
-    "7794b65ccfdb53b7",
-    "5e0d8361f69f193a",
-    "0646593b401550f9"
+    "cab53f276307a376",
+    "576ce51f4926f9cc"
   ],
   "sections": {
-    "life": [
-      "f0ad7018f6b0de28"
-    ],
+    "life": [],
     "romance": [
-      "5e0d8361f69f193a"
+      "826d664ba06c504d"
     ],
     "oddity": [
-      "14a3ad5440f49270"
+      "eab9452ff0e80b9f"
     ],
-    "twist": [
-      "9be513e3eae98d60"
-    ],
+    "twist": [],
     "entertainment": [
-      "93ac4e147a7775f5"
+      "70eb68e797bdfc67",
+      "b547d7ded00d4396"
     ],
     "overseas": [
-      "2802d0aa780d6d77",
-      "7bdd93b01c60aea4",
-      "a8f81fc68f713a93"
+      "576ce51f4926f9cc",
+      "a38bf7711332af86",
+      "63b192c269d49a41"
     ]
   },
   "events": [
     {
-      "id": "ev-b5d4c80b8a",
-      "title": "村支书被举报出轨生子当地连夜通报",
+      "id": "ev-9f16563139",
+      "title": "马天宇张萌居然没和好",
       "sources": [
-        "weibo",
         "toutiao",
-        "baidu"
+        "douyin"
       ],
       "fact": {
         "key": "platform",
         "label": "平台热榜",
         "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
         "mediaCount": 0,
-        "platformCount": 3
+        "platformCount": 2
       },
       "timeline": [
         {
-          "at": "2026-12-25T03:14:58.114Z",
-          "title": "村支书被举报出轨生子当地连夜通报",
-          "source": "微博热搜",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%91%E6%94%AF%E4%B9%A6%E8%A2%AB%E4%B8%BE%E6%8A%A5%E5%87%BA%E8%BD%A8%E7%94%9F%E5%AD%90%E5%BD%93%E5%9C%B0%E8%BF%9E%E5%A4%9C%E9%80%9A%E6%8A%A5%23&t=31&band_rank=30&Refer=top",
-          "kind": "platform"
-        },
-        {
-          "at": "2026-12-25T03:14:58.524Z",
-          "title": "当地通报村支书被举报出轨生三胞胎",
+          "at": "2026-12-25T11:42:31.996Z",
+          "title": "马天宇张萌居然没和好",
           "source": "今日头条·热榜",
-          "url": "https://www.toutiao.com/trending/7723010772116180534/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723010772116180534%22%2C%22hot_board_impr_id%22%3A%2220261225111458E51DCE2BC57769FD2436%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%BD%93%E5%9C%B0%E9%80%9A%E6%8A%A5%E6%9D%91%E6%94%AF%E4%B9%A6%E8%A2%AB%E4%B8%BE%E6%8A%A5%E5%87%BA%E8%BD%A8%E7%94%9F%E4%B8%89%E8%83%9E%E8%83%8E%22%7D&rank=&style_id=40132&topic_id=7723010772116180534",
+          "url": "https://www.toutiao.com/trending/7716828592776367616/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716828592776367616%22%2C%22hot_board_impr_id%22%3A%22202612251942310171125541E40A81C934%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%BC%A0%E8%90%8C%E5%B1%85%E7%84%B6%E6%B2%A1%E5%92%8C%E5%A5%BD%22%7D&rank=&style_id=40132&topic_id=7716828592776367616",
           "kind": "platform"
         },
         {
-          "at": "2026-12-25T03:14:58.738Z",
-          "title": "村支书被情人举报出轨生三胞胎",
-          "source": "百度热搜",
-          "url": "https://m.baidu.com/s?word=%E6%9D%91%E6%94%AF%E4%B9%A6%E8%A2%AB%E6%83%85%E4%BA%BA%E4%B8%BE%E6%8A%A5%E5%87%BA%E8%BD%A8%E7%94%9F%E4%B8%89%E8%83%9E%E8%83%8E&sa=fyb_news",
+          "at": "2026-12-25T11:42:32.150Z",
+          "title": "马天宇张萌居然没和好",
+          "source": "抖音热搜",
+          "url": "https://www.douyin.com/hot/2833754",
           "kind": "platform"
         }
       ],
-      "itemId": "9be513e3eae98d60"
+      "itemId": "eab9452ff0e80b9f"
     }
   ],
   "items": [
     {
-      "id": "7794b65ccfdb53b7",
-      "title": "这彩礼花费什么水平？",
+      "id": "cab53f276307a376",
+      "title": "山东一新娘名为“主父洪静”，当事人：姓“主父”的全国仅3000来人",
+      "originalTitle": null,
+      "summary": "12月24日，山东临沂一场婚礼上，新娘名为“主父洪静”，姓名中罕见的复姓“主父”引发不少网友讨论。当天，新娘告诉极目新闻记者，她来自临沂市罗庄区，全国姓“主父”的人不少集中在此地。日常生活中，很多人都会好奇她的姓氏，婚礼这天，来吃喜宴的宾客看到拱门上的姓名也都很惊讶，都说没见过。\n \n \n 网友的关注源自短视频账号@兰陵发光彩虹门发布的一则视频。视频中，一排红色拱门横跨一段乡间水泥路。拱门上写着“贺新郎姜景磊、新娘主父洪静喜结良缘”。视频发出后，到24日17时，评论区已经有超过3000条留言。\n 大部分网友称，头一次听说“主父”也是姓，现实中没有见到过，感叹这个复姓“太稀有了”。",
+      "url": "https://bbs.hupu.com/644902066.html",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-25T11:42:32.159Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 99,
+      "ruleScore": 99,
+      "eventId": "ev-19f4aa3547"
+    },
+    {
+      "id": "576ce51f4926f9cc",
+      "title": "Sexy Celebrity Santas Guess Who!",
+      "originalTitle": null,
+      "summary": "HO HO HO -- catch these sexy Santas hangin' under the mistletoe, but before you greet them with your Christmas kisses and wishes, put your celeb skills to the test and see if you can name 'em!",
+      "url": "https://www.tmz.com/2026/12/25/hot-celebrities-dressed-as-santa/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-25T08:45:03.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 6,
+      "ruleScore": 6,
+      "eventId": "ev-a9cfea1383"
+    },
+    {
+      "id": "826d664ba06c504d",
+      "title": "为什么离婚要拉横幅庆祝？",
       "originalTitle": null,
       "summary": "",
-      "url": "https://bbs.hupu.com/644892525.html",
+      "url": "https://bbs.hupu.com/644857956.html",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-25T03:14:58.204Z",
+      "publishedAt": "2026-12-25T11:42:32.159Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -219,29 +275,30 @@
       "translated": false,
       "score": 73,
       "ruleScore": 73,
-      "eventId": "ev-0ae8d08f64"
+      "eventId": "ev-d87295cc6e"
     },
     {
-      "id": "5e0d8361f69f193a",
-      "title": "婆婆不听劝用洗衣机烘酸菜",
+      "id": "eab9452ff0e80b9f",
+      "title": "马天宇张萌居然没和好",
       "originalTitle": null,
       "summary": "",
-      "url": "https://www.toutiao.com/trending/7722616770321711667/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722616770321711667%22%2C%22hot_board_impr_id%22%3A%2220261225111458E51DCE2BC57769FD2436%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A9%86%E5%A9%86%E4%B8%8D%E5%90%AC%E5%8A%9D%E7%94%A8%E6%B4%97%E8%A1%A3%E6%9C%BA%E7%83%98%E9%85%B8%E8%8F%9C%22%7D&rank=&style_id=40132&topic_id=7722616770321711667",
-      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/4cd84bb5d0924dbd889a4ae0d3bcae5b~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800748800&x-signature=1RFHKbc4z7oeJ7VqOPOEeHpn0jg%3D",
-      "category": "romance",
-      "topicClass": "romance",
+      "url": "https://www.toutiao.com/trending/7716828592776367616/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716828592776367616%22%2C%22hot_board_impr_id%22%3A%22202612251942310171125541E40A81C934%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%BC%A0%E8%90%8C%E5%B1%85%E7%84%B6%E6%B2%A1%E5%92%8C%E5%A5%BD%22%7D&rank=&style_id=40132&topic_id=7716828592776367616",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/f849ed630037457a9353c257a1bea633~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800748800&x-signature=vW8iJoU19g7%2FUCRj276UWoObmQw%3D",
+      "category": "oddity",
+      "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-25T03:14:58.524Z",
+      "publishedAt": "2026-12-25T11:42:31.996Z",
       "timeBasis": "fetch",
-      "heat": 125204,
+      "heat": 1443653,
       "sourceId": "toutiao",
       "sourceName": "今日头条·热榜",
       "sourceGroup": "cn",
       "sourceHomepage": "https://www.toutiao.com/",
       "fact": {
-        "platformCount": 1,
+        "platformCount": 2,
         "platformSources": [
-          "toutiao"
+          "toutiao",
+          "douyin"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -251,89 +308,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 68,
-      "ruleScore": 68,
-      "eventId": "ev-0aee581203"
+      "score": 70,
+      "ruleScore": 70,
+      "eventId": "ev-9f16563139"
     },
     {
-      "id": "0646593b401550f9",
-      "title": "为什么现在几乎很少听到斜杠青年、交叉学科、复合型人才等话题？",
+      "id": "70eb68e797bdfc67",
+      "title": "这就是生理性喜欢吧",
       "originalTitle": null,
-      "summary": "",
-      "url": "https://www.zhihu.com/question/2117318878103597724",
+      "summary": "这就是生理性喜欢吧\n这段拍的也太欲了\n当时看剧的时候，我还特别吃这版曹丕的颜，感觉两人颜值好配啊！！！\n虽然杨洋也好看，但剧里太弟弟了，\n比较文弱，当时好希望他俩感情能好点，\n哪怕一点点也行啊，但没有，\n历史上甄宓喜不喜欢曹丕啊？",
+      "url": "https://bbs.hupu.com/644887587.html",
       "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-25T03:14:58.235Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "zhihu",
-      "sourceName": "知乎热榜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.zhihu.com/hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "zhihu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 68,
-      "ruleScore": 68,
-      "eventId": "ev-4609f650e2"
-    },
-    {
-      "id": "f0ad7018f6b0de28",
-      "title": "长租车位能不能安装充电桩？法院：无需经业主共同讨论通过",
-      "originalTitle": null,
-      "summary": "长租车位能不能安装充电桩？",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754557.shtml",
-      "image": "",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-25T01:38:50.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 65,
-      "ruleScore": 65,
-      "eventId": "ev-f7160d3c9d"
-    },
-    {
-      "id": "14a3ad5440f49270",
-      "title": "【潘石屹夫妇有多少家底？】之前京沪卖楼，纽约买楼，现在潘石屹老婆潘张欣居然不接税务局电话！或最高补税70亿！在国内避税，在国外大额捐款，支持追缴！不过她人在国外，国内没有财产，要如何追缴？",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://bbs.hupu.com/644876386.html",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-25T03:14:58.204Z",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-25T11:42:32.159Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -353,33 +342,31 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 68,
-      "ruleScore": 68,
-      "eventId": "ev-351442d19a"
+      "score": 42,
+      "ruleScore": 42,
+      "eventId": "ev-ba7592e909"
     },
     {
-      "id": "9be513e3eae98d60",
-      "title": "村支书被举报出轨生子当地连夜通报",
+      "id": "b547d7ded00d4396",
+      "title": "关晓彤长得毫无“性张力”！不管她穿得多性感，没人对她有邪念，小头小脸大长腿，气质太正，像学生干部。刘亦菲、周冬雨也没性张力，相反，许晴舒淇张雨绮倪妮都很有性张力。",
       "originalTitle": null,
-      "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%91%E6%94%AF%E4%B9%A6%E8%A2%AB%E4%B8%BE%E6%8A%A5%E5%87%BA%E8%BD%A8%E7%94%9F%E5%AD%90%E5%BD%93%E5%9C%B0%E8%BF%9E%E5%A4%9C%E9%80%9A%E6%8A%A5%23&t=31&band_rank=30&Refer=top",
+      "summary": "关晓彤腿太长，脸太乖，气质太正。172的身高，108的腿长，穿什么都像在展示零件。裙摆开衩再高，双腿也是紧绷的、防备的，像学生干部上台领奖。",
+      "url": "https://bbs.hupu.com/644876999.html",
       "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-25T03:14:58.114Z",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-25T11:42:32.159Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "weibo",
-      "sourceName": "微博热搜",
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
       "fact": {
-        "platformCount": 3,
+        "platformCount": 1,
         "platformSources": [
-          "weibo",
-          "toutiao",
-          "baidu"
+          "hupu"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -387,125 +374,23 @@
         "label": "平台热榜",
         "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
       },
-      "reversal": true,
-      "translated": false,
-      "score": 64,
-      "ruleScore": 64,
-      "eventId": "ev-b5d4c80b8a"
-    },
-    {
-      "id": "93ac4e147a7775f5",
-      "title": "我是家乡代言人丨一城藏山海 一眼越千年",
-      "originalTitle": null,
-      "summary": "当雄关入海，当山海相拥，秦皇岛便在这一幅画卷中徐徐展开。这里有“天下第一关”的巍峨雄浑，也有巨龙入海的壮阔波澜；有秦始皇东临碣石的千古遗风，也有现代建筑的时尚律动。祥云缭绕间，飞鹤与瑞龙共舞；碧波荡漾处，昌黎的葡萄美酒正飘香。来秦皇岛，赴一场跨越千年的山海之约。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754464.shtml",
-      "image": "",
-      "category": "entertainment",
-      "topicClass": "entertainment",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-24T15:24:08.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
       "reversal": false,
       "translated": false,
-      "score": 39,
-      "ruleScore": 39,
-      "eventId": "ev-67adfe6acd"
+      "score": 36,
+      "ruleScore": 36,
+      "eventId": "ev-6395ca7f17"
     },
     {
-      "id": "2802d0aa780d6d77",
-      "title": "Actress Jenifer Lewis Explains Getting Duped Out of $50K by Alleged Con Man",
+      "id": "a38bf7711332af86",
+      "title": "Prince William and Kate Middleton enjoy Christmas Day with royal family as Harry and Meghan return to US",
       "originalTitle": null,
-      "summary": "Jenifer Lewis says she was taken for a ride by a con man ... and the ride allegedly wasn't even that good in the bedroom! Towanda sat down with the actress to dive into her allegations against Antonio Wilson ...",
-      "url": "https://www.tmz.com/2026/12/24/jenifer-lewis-duped-50k-con-man/",
-      "image": "",
+      "summary": "The family stepped out to celebrate Christmas on Friday.",
+      "url": "https://pagesix.com/2026/12/25/royal-family/prince-william-kate-middleton-enjoy-christmas-with-royal-family-as-harry-meghan-return-to-us/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fbritains-king-charles-william-prince-153048257.jpg?w%3D1024",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-25T01:38:26.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "tmz",
-      "sourceName": "TMZ",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://www.tmz.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "tmz.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 4,
-      "ruleScore": 4,
-      "eventId": "ev-019361b43e"
-    },
-    {
-      "id": "7bdd93b01c60aea4",
-      "title": "Stars With Santa: Who Made the Nice List?",
-      "originalTitle": null,
-      "summary": "'Twas the night before Christmas and Kris Jenner and Kim Kardashian dressed to the 9s to impress Mr. Claus, Reese Witherspoon made sure Santa got a little southern charm, and Sydney Sweeney bundled up and sleighed with S…",
-      "url": "https://www.tmz.com/2026/12/24/celebrities-with-santa-claus/",
-      "image": "",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-24T08:45:46.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "tmz",
-      "sourceName": "TMZ",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://www.tmz.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "tmz.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 3,
-      "ruleScore": 3,
-      "eventId": "ev-d3262f9b7f"
-    },
-    {
-      "id": "a8f81fc68f713a93",
-      "title": "Khloe Kardashian glitters in a gold ball gown for the Kardashians-Jenners annual Christmas party",
-      "originalTitle": null,
-      "summary": "The Good American co-founder went all out in a sparkling gold gown for the family’s annual Christmas Eve celebration.",
-      "url": "https://pagesix.com/2026/12/24/style/khloe-kardashian-glitters-in-a-gold-gown-for-kardashians-jenners-christmas-party/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fkhloekardashian_1798164111_4059616646428958565_208560325-copy.jpg?w%3D768",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-25T03:06:43.000Z",
+      "publishedAt": "2026-12-25T11:34:03.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -527,7 +412,41 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-4c88878986"
+      "eventId": "ev-df90f286aa"
+    },
+    {
+      "id": "63b192c269d49a41",
+      "title": "‘Cherry Pie’ star Bobbie Jean Brown says people were ‘repulsed’ after she traded Hollywood excess for Jesus",
+      "originalTitle": null,
+      "summary": "Brown said she turned to God after years of \"snorting my personality\" to escape past trauma.",
+      "url": "https://pagesix.com/2026/12/25/celebrity-news/cherry-pie-star-bobbie-jean-brown-says-people-were-repulsed-after-she-traded-hollywood-excess-for-jesus/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fphoto-hollywood-star-max-gc-153034532.jpg?w%3D675",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-25T05:09:29.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-0bd370bdd6"
     }
   ]
 }
