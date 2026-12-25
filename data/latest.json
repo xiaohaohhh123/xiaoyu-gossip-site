@@ -1,13 +1,13 @@
 {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-24T19:06:42.067Z",
+  "generatedAt": "2026-12-25T03:15:03.871Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 300,
-    "afterFilter": 47,
-    "selected": 7,
-    "domesticSelected": 4,
-    "domesticRatio": 57,
+    "totalCollected": 295,
+    "afterFilter": 54,
+    "selected": 10,
+    "domesticSelected": 7,
+    "domesticRatio": 70,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1581
+        "ms": 1363
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 3565
+        "ms": 1121
       },
       {
         "id": "weibo",
@@ -37,17 +37,17 @@
         "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 619
+        "ms": 710
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 10,
+        "count": 9,
         "error": null,
         "httpStatus": 200,
-        "ms": 354
+        "ms": 612
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 492
+        "ms": 687
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 706
+        "ms": 828
       },
       {
         "id": "bilibili-hot",
@@ -77,7 +77,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 703
+        "ms": 784
       },
       {
         "id": "hupu",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 686
+        "ms": 796
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 659
+        "ms": 775
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1366
+        "ms": 1303
       }
     ],
     "ai": {
@@ -118,40 +118,86 @@
     "totalSources": 10
   },
   "mustEat": [
-    "140f76804d9102e5",
-    "7bdd93b01c60aea4"
+    "7794b65ccfdb53b7",
+    "5e0d8361f69f193a",
+    "0646593b401550f9"
   ],
   "sections": {
-    "life": [],
+    "life": [
+      "f0ad7018f6b0de28"
+    ],
     "romance": [
-      "dd0260e8460bf852"
+      "5e0d8361f69f193a"
     ],
     "oddity": [
       "14a3ad5440f49270"
     ],
-    "twist": [],
+    "twist": [
+      "9be513e3eae98d60"
+    ],
     "entertainment": [
       "93ac4e147a7775f5"
     ],
     "overseas": [
+      "2802d0aa780d6d77",
       "7bdd93b01c60aea4",
-      "7158858331f42168",
-      "e96a335bc6b379cb"
+      "a8f81fc68f713a93"
     ]
   },
-  "events": [],
+  "events": [
+    {
+      "id": "ev-b5d4c80b8a",
+      "title": "村支书被举报出轨生子当地连夜通报",
+      "sources": [
+        "weibo",
+        "toutiao",
+        "baidu"
+      ],
+      "fact": {
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
+        "mediaCount": 0,
+        "platformCount": 3
+      },
+      "timeline": [
+        {
+          "at": "2026-12-25T03:14:58.114Z",
+          "title": "村支书被举报出轨生子当地连夜通报",
+          "source": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%91%E6%94%AF%E4%B9%A6%E8%A2%AB%E4%B8%BE%E6%8A%A5%E5%87%BA%E8%BD%A8%E7%94%9F%E5%AD%90%E5%BD%93%E5%9C%B0%E8%BF%9E%E5%A4%9C%E9%80%9A%E6%8A%A5%23&t=31&band_rank=30&Refer=top",
+          "kind": "platform"
+        },
+        {
+          "at": "2026-12-25T03:14:58.524Z",
+          "title": "当地通报村支书被举报出轨生三胞胎",
+          "source": "今日头条·热榜",
+          "url": "https://www.toutiao.com/trending/7723010772116180534/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723010772116180534%22%2C%22hot_board_impr_id%22%3A%2220261225111458E51DCE2BC57769FD2436%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%BD%93%E5%9C%B0%E9%80%9A%E6%8A%A5%E6%9D%91%E6%94%AF%E4%B9%A6%E8%A2%AB%E4%B8%BE%E6%8A%A5%E5%87%BA%E8%BD%A8%E7%94%9F%E4%B8%89%E8%83%9E%E8%83%8E%22%7D&rank=&style_id=40132&topic_id=7723010772116180534",
+          "kind": "platform"
+        },
+        {
+          "at": "2026-12-25T03:14:58.738Z",
+          "title": "村支书被情人举报出轨生三胞胎",
+          "source": "百度热搜",
+          "url": "https://m.baidu.com/s?word=%E6%9D%91%E6%94%AF%E4%B9%A6%E8%A2%AB%E6%83%85%E4%BA%BA%E4%B8%BE%E6%8A%A5%E5%87%BA%E8%BD%A8%E7%94%9F%E4%B8%89%E8%83%9E%E8%83%8E&sa=fyb_news",
+          "kind": "platform"
+        }
+      ],
+      "itemId": "9be513e3eae98d60"
+    }
+  ],
   "items": [
     {
-      "id": "140f76804d9102e5",
-      "title": "想知道兄弟们当时装修都花了多少个?",
+      "id": "7794b65ccfdb53b7",
+      "title": "这彩礼花费什么水平？",
       "originalTitle": null,
-      "summary": "装修落地，99平精装修局改，封窗，把岛台全换了，打通了两个卧室，做了40几投影面积的柜子，用的兔宝宝\n 其他添置了沙发、窗帘和床等，不包含大电器\n 零零碎碎花了18个，算便宜吗？",
-      "url": "https://bbs.hupu.com/644843981.html",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644892525.html",
       "image": "",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-24T19:06:33.535Z",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-25T03:14:58.204Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -171,65 +217,31 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 81,
-      "ruleScore": 81,
-      "eventId": "ev-3861e5bbdc"
+      "score": 73,
+      "ruleScore": 73,
+      "eventId": "ev-0ae8d08f64"
     },
     {
-      "id": "7bdd93b01c60aea4",
-      "title": "Stars With Santa: Who Made the Nice List?",
-      "originalTitle": null,
-      "summary": "'Twas the night before Christmas and Kris Jenner and Kim Kardashian dressed to the 9s to impress Mr. Claus, Reese Witherspoon made sure Santa got a little southern charm, and Sydney Sweeney bundled up and sleighed with S…",
-      "url": "https://www.tmz.com/2026/12/24/celebrities-with-santa-claus/",
-      "image": "",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-24T08:45:46.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "tmz",
-      "sourceName": "TMZ",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://www.tmz.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "tmz.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 5,
-      "ruleScore": 5,
-      "eventId": "ev-d3262f9b7f"
-    },
-    {
-      "id": "dd0260e8460bf852",
-      "title": "OpenAI的AI婚礼现场是中式仙侠风",
+      "id": "5e0d8361f69f193a",
+      "title": "婆婆不听劝用洗衣机烘酸菜",
       "originalTitle": null,
       "summary": "",
-      "url": "https://m.baidu.com/s?word=OpenAI%E7%9A%84AI%E5%A9%9A%E7%A4%BC%E7%8E%B0%E5%9C%BA%E6%98%AF%E4%B8%AD%E5%BC%8F%E4%BB%99%E4%BE%A0%E9%A3%8E&sa=fyb_news",
-      "image": "",
+      "url": "https://www.toutiao.com/trending/7722616770321711667/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722616770321711667%22%2C%22hot_board_impr_id%22%3A%2220261225111458E51DCE2BC57769FD2436%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A9%86%E5%A9%86%E4%B8%8D%E5%90%AC%E5%8A%9D%E7%94%A8%E6%B4%97%E8%A1%A3%E6%9C%BA%E7%83%98%E9%85%B8%E8%8F%9C%22%7D&rank=&style_id=40132&topic_id=7722616770321711667",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/4cd84bb5d0924dbd889a4ae0d3bcae5b~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800748800&x-signature=1RFHKbc4z7oeJ7VqOPOEeHpn0jg%3D",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-24T19:06:34.387Z",
+      "publishedAt": "2026-12-25T03:14:58.524Z",
       "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
+      "heat": 125204,
+      "sourceId": "toutiao",
+      "sourceName": "今日头条·热榜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "sourceHomepage": "https://www.toutiao.com/",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "baidu"
+          "toutiao"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -241,7 +253,75 @@
       "translated": false,
       "score": 68,
       "ruleScore": 68,
-      "eventId": "ev-8ccc081f07"
+      "eventId": "ev-0aee581203"
+    },
+    {
+      "id": "0646593b401550f9",
+      "title": "为什么现在几乎很少听到斜杠青年、交叉学科、复合型人才等话题？",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://www.zhihu.com/question/2117318878103597724",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-25T03:14:58.235Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "zhihu",
+      "sourceName": "知乎热榜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.zhihu.com/hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "zhihu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 68,
+      "ruleScore": 68,
+      "eventId": "ev-4609f650e2"
+    },
+    {
+      "id": "f0ad7018f6b0de28",
+      "title": "长租车位能不能安装充电桩？法院：无需经业主共同讨论通过",
+      "originalTitle": null,
+      "summary": "长租车位能不能安装充电桩？",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754557.shtml",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-25T01:38:50.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 65,
+      "ruleScore": 65,
+      "eventId": "ev-f7160d3c9d"
     },
     {
       "id": "14a3ad5440f49270",
@@ -253,7 +333,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-24T19:06:33.535Z",
+      "publishedAt": "2026-12-25T03:14:58.204Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -276,6 +356,42 @@
       "score": 68,
       "ruleScore": 68,
       "eventId": "ev-351442d19a"
+    },
+    {
+      "id": "9be513e3eae98d60",
+      "title": "村支书被举报出轨生子当地连夜通报",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%91%E6%94%AF%E4%B9%A6%E8%A2%AB%E4%B8%BE%E6%8A%A5%E5%87%BA%E8%BD%A8%E7%94%9F%E5%AD%90%E5%BD%93%E5%9C%B0%E8%BF%9E%E5%A4%9C%E9%80%9A%E6%8A%A5%23&t=31&band_rank=30&Refer=top",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-25T03:14:58.114Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 3,
+        "platformSources": [
+          "weibo",
+          "toutiao",
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": true,
+      "translated": false,
+      "score": 64,
+      "ruleScore": 64,
+      "eventId": "ev-b5d4c80b8a"
     },
     {
       "id": "93ac4e147a7775f5",
@@ -307,21 +423,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 41,
-      "ruleScore": 41,
+      "score": 39,
+      "ruleScore": 39,
       "eventId": "ev-67adfe6acd"
     },
     {
-      "id": "7158858331f42168",
-      "title": "Josh Allen Gifts Bills' Offensive Linemen Off-Road Rides for Christmas",
+      "id": "2802d0aa780d6d77",
+      "title": "Actress Jenifer Lewis Explains Getting Duped Out of $50K by Alleged Con Man",
       "originalTitle": null,
-      "summary": "Josh Allen’s offensive linemen are getting a chance to do some driving of their own this Christmas ... ’cause the Bills quarterback surprised the guys who protect him with brand-new off-road vehicles!",
-      "url": "https://www.tmz.com/2026/12/24/josh-allen-gifts-offensive-linemen-off-road-vehicles/",
+      "summary": "Jenifer Lewis says she was taken for a ride by a con man ... and the ride allegedly wasn't even that good in the bedroom! Towanda sat down with the actress to dive into her allegations against Antonio Wilson ...",
+      "url": "https://www.tmz.com/2026/12/24/jenifer-lewis-duped-50k-con-man/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-24T16:28:09.000Z",
+      "publishedAt": "2026-12-25T01:38:26.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -341,21 +457,55 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 2,
-      "ruleScore": 2,
-      "eventId": "ev-dd2cb5da30"
+      "score": 4,
+      "ruleScore": 4,
+      "eventId": "ev-019361b43e"
     },
     {
-      "id": "e96a335bc6b379cb",
-      "title": "‘Selling Sunset’ real estate agency sued after freak accident at West Hollywood office",
+      "id": "7bdd93b01c60aea4",
+      "title": "Stars With Santa: Who Made the Nice List?",
       "originalTitle": null,
-      "summary": "The alleged incident happened in January 2025 as Los Angeles dealt with high winds.",
-      "url": "https://pagesix.com/2026/12/24/celebrity-news/selling-sunset-west-hollywood-real-estate-office-sued-over-freak-accident/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fexterior-view-oppenheim-group-real-153021626.jpg?w%3D1024",
+      "summary": "'Twas the night before Christmas and Kris Jenner and Kim Kardashian dressed to the 9s to impress Mr. Claus, Reese Witherspoon made sure Santa got a little southern charm, and Sydney Sweeney bundled up and sleighed with S…",
+      "url": "https://www.tmz.com/2026/12/24/celebrities-with-santa-claus/",
+      "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-24T18:19:04.000Z",
+      "publishedAt": "2026-12-24T08:45:46.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 3,
+      "ruleScore": 3,
+      "eventId": "ev-d3262f9b7f"
+    },
+    {
+      "id": "a8f81fc68f713a93",
+      "title": "Khloe Kardashian glitters in a gold ball gown for the Kardashians-Jenners annual Christmas party",
+      "originalTitle": null,
+      "summary": "The Good American co-founder went all out in a sparkling gold gown for the family’s annual Christmas Eve celebration.",
+      "url": "https://pagesix.com/2026/12/24/style/khloe-kardashian-glitters-in-a-gold-gown-for-kardashians-jenners-christmas-party/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fkhloekardashian_1798164111_4059616646428958565_208560325-copy.jpg?w%3D768",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-25T03:06:43.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -377,7 +527,7 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-8c1f2872dd"
+      "eventId": "ev-4c88878986"
     }
   ]
 }
