@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T11:42:38.396Z",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-25T18:55:30.479Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 297,
-    "afterFilter": 53,
-    "selected": 8,
-    "domesticSelected": 5,
-    "domesticRatio": 63,
+    "totalCollected": 287,
+    "afterFilter": 40,
+    "selected": 6,
+    "domesticSelected": 3,
+    "domesticRatio": 50,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1596
+        "ms": 1703
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 842
+        "ms": 923
       },
       {
         "id": "weibo",
@@ -37,17 +37,17 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 857
+        "ms": 751
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 9,
+        "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 681
+        "ms": 537
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 834
+        "ms": 618
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 1006
+        "ms": 939
       },
       {
         "id": "bilibili-hot",
@@ -77,17 +77,17 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 994
+        "ms": 871
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 998
+        "ms": 860
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 988
+        "ms": 893
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1527
+        "ms": 1381
       }
     ],
     "ai": {
@@ -119,61 +119,25 @@
   },
   "mustEat": [
     "cab53f276307a376",
-    "576ce51f4926f9cc"
+    "a69eaf4487eeec17",
+    "310f81ac20c18151"
   ],
   "sections": {
     "life": [],
-    "romance": [
-      "826d664ba06c504d"
-    ],
+    "romance": [],
     "oddity": [
-      "eab9452ff0e80b9f"
+      "a69eaf4487eeec17",
+      "61c6af3730dc249c"
     ],
     "twist": [],
-    "entertainment": [
-      "70eb68e797bdfc67",
-      "b547d7ded00d4396"
-    ],
+    "entertainment": [],
     "overseas": [
-      "576ce51f4926f9cc",
-      "a38bf7711332af86",
-      "63b192c269d49a41"
+      "310f81ac20c18151",
+      "831551d21e7fffef",
+      "3f9210a7c0dc1bfa"
     ]
   },
-  "events": [
-    {
-      "id": "ev-9f16563139",
-      "title": "马天宇张萌居然没和好",
-      "sources": [
-        "toutiao",
-        "douyin"
-      ],
-      "fact": {
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
-        "mediaCount": 0,
-        "platformCount": 2
-      },
-      "timeline": [
-        {
-          "at": "2026-12-25T11:42:31.996Z",
-          "title": "马天宇张萌居然没和好",
-          "source": "今日头条·热榜",
-          "url": "https://www.toutiao.com/trending/7716828592776367616/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716828592776367616%22%2C%22hot_board_impr_id%22%3A%22202612251942310171125541E40A81C934%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%BC%A0%E8%90%8C%E5%B1%85%E7%84%B6%E6%B2%A1%E5%92%8C%E5%A5%BD%22%7D&rank=&style_id=40132&topic_id=7716828592776367616",
-          "kind": "platform"
-        },
-        {
-          "at": "2026-12-25T11:42:32.150Z",
-          "title": "马天宇张萌居然没和好",
-          "source": "抖音热搜",
-          "url": "https://www.douyin.com/hot/2833754",
-          "kind": "platform"
-        }
-      ],
-      "itemId": "eab9452ff0e80b9f"
-    }
-  ],
+  "events": [],
   "items": [
     {
       "id": "cab53f276307a376",
@@ -185,7 +149,7 @@
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "story",
-      "publishedAt": "2026-12-25T11:42:32.159Z",
+      "publishedAt": "2026-12-25T18:55:23.672Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -210,16 +174,50 @@
       "eventId": "ev-19f4aa3547"
     },
     {
-      "id": "576ce51f4926f9cc",
-      "title": "Sexy Celebrity Santas Guess Who!",
+      "id": "a69eaf4487eeec17",
+      "title": "百万年薪夯先生搭了三道防线，结果栽在网吧43号机的一通报警电话",
       "originalTitle": null,
-      "summary": "HO HO HO -- catch these sexy Santas hangin' under the mistletoe, but before you greet them with your Christmas kisses and wishes, put your celeb skills to the test and see if you can name 'em!",
-      "url": "https://www.tmz.com/2026/12/25/hot-celebrities-dressed-as-santa/",
+      "summary": "年薪百万的外企高管，拉上留美绿卡学生和法企工程师搭起“三道防线”，竟栽在丽水网吧43号机的一通报警电话上。\n 2026年12月24日，X账号 @0 x023005发长帖扒“夯先生”王笑雷翻车始末（约16.5万阅读，273书签），评论区吵成一锅粥。前几天（12月21日）虎扑聊庭审的帖子冲到近93万浏览，楼却歪成低俗排名；这篇不扯那些，只对照丽水莲都区法院的（2018）浙1102刑初385号判决书和澎湃、都市快报报道复盘。\n 三人履历都挺唬人。",
+      "url": "https://bbs.hupu.com/644905148.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "scene",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-25T18:55:23.672Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 88,
+      "ruleScore": 88,
+      "eventId": "ev-dc5dc1ed21"
+    },
+    {
+      "id": "310f81ac20c18151",
+      "title": "联合航空空姐在副驾驶丧失能力后帮助飞机着陆",
+      "originalTitle": "United Airlines Flight Attendant Helps Land Plane After Co-Pilot Becomes Incapacitated",
+      "summary": "据当局称，在周三从马萨诸塞州飞往科罗拉多州的航班中，副驾驶失去能力后，联合航空的一名空乘人员立即采取行动，帮助一家商业航空公司安全着陆。",
+      "url": "https://www.tmz.com/2026/12/25/co-pilot-becomes-incapacitated-united-airlines-flight-attendant-helps-land-plane/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-25T08:45:03.000Z",
+      "publishedAt": "2026-12-25T16:27:28.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -238,91 +236,22 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": false,
-      "score": 6,
-      "ruleScore": 6,
-      "eventId": "ev-a9cfea1383"
+      "translated": true,
+      "score": 4,
+      "ruleScore": 4,
+      "eventId": "ev-579ac916f6"
     },
     {
-      "id": "826d664ba06c504d",
-      "title": "为什么离婚要拉横幅庆祝？",
+      "id": "61c6af3730dc249c",
+      "title": "网红了不起？居然拿球砸人！！",
       "originalTitle": null,
       "summary": "",
-      "url": "https://bbs.hupu.com/644857956.html",
+      "url": "https://bbs.hupu.com/644906524.html",
       "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-25T11:42:32.159Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 73,
-      "ruleScore": 73,
-      "eventId": "ev-d87295cc6e"
-    },
-    {
-      "id": "eab9452ff0e80b9f",
-      "title": "马天宇张萌居然没和好",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7716828592776367616/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716828592776367616%22%2C%22hot_board_impr_id%22%3A%22202612251942310171125541E40A81C934%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%BC%A0%E8%90%8C%E5%B1%85%E7%84%B6%E6%B2%A1%E5%92%8C%E5%A5%BD%22%7D&rank=&style_id=40132&topic_id=7716828592776367616",
-      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/f849ed630037457a9353c257a1bea633~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800748800&x-signature=vW8iJoU19g7%2FUCRj276UWoObmQw%3D",
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-25T11:42:31.996Z",
-      "timeBasis": "fetch",
-      "heat": 1443653,
-      "sourceId": "toutiao",
-      "sourceName": "今日头条·热榜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.toutiao.com/",
-      "fact": {
-        "platformCount": 2,
-        "platformSources": [
-          "toutiao",
-          "douyin"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 70,
-      "ruleScore": 70,
-      "eventId": "ev-9f16563139"
-    },
-    {
-      "id": "70eb68e797bdfc67",
-      "title": "这就是生理性喜欢吧",
-      "originalTitle": null,
-      "summary": "这就是生理性喜欢吧\n这段拍的也太欲了\n当时看剧的时候，我还特别吃这版曹丕的颜，感觉两人颜值好配啊！！！\n虽然杨洋也好看，但剧里太弟弟了，\n比较文弱，当时好希望他俩感情能好点，\n哪怕一点点也行啊，但没有，\n历史上甄宓喜不喜欢曹丕啊？",
-      "url": "https://bbs.hupu.com/644887587.html",
-      "image": "",
-      "category": "entertainment",
-      "topicClass": "entertainment",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-25T11:42:32.159Z",
+      "publishedAt": "2026-12-25T18:55:23.672Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -342,55 +271,55 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 42,
-      "ruleScore": 42,
-      "eventId": "ev-ba7592e909"
+      "score": 72,
+      "ruleScore": 72,
+      "eventId": "ev-73b0fdd70c"
     },
     {
-      "id": "b547d7ded00d4396",
-      "title": "关晓彤长得毫无“性张力”！不管她穿得多性感，没人对她有邪念，小头小脸大长腿，气质太正，像学生干部。刘亦菲、周冬雨也没性张力，相反，许晴舒淇张雨绮倪妮都很有性张力。",
-      "originalTitle": null,
-      "summary": "关晓彤腿太长，脸太乖，气质太正。172的身高，108的腿长，穿什么都像在展示零件。裙摆开衩再高，双腿也是紧绷的、防备的，像学生干部上台领奖。",
-      "url": "https://bbs.hupu.com/644876999.html",
+      "id": "831551d21e7fffef",
+      "title": "《小鬼当家》中的圣诞老人精灵“Memba Her？！”",
+      "originalTitle": "Santa's Elf In 'Home Alone' 'Memba Her?!",
+      "summary": "女演员桑德拉·马卡特 (Sandra Macat) 在 1990 年圣诞经典影片《小鬼当家》中扮演圣诞老人精灵时，才 20 多岁。桑德拉与麦考利·卡尔金、乔·佩西、丹尼尔·斯特恩和凯瑟琳·奥哈拉一起登上了大银幕。",
+      "url": "https://www.tmz.com/2026/12/25/sandra-macat-as-santas-elf-in-home-alone/",
       "image": "",
-      "category": "entertainment",
-      "topicClass": "entertainment",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-25T11:42:32.159Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 36,
-      "ruleScore": 36,
-      "eventId": "ev-6395ca7f17"
-    },
-    {
-      "id": "a38bf7711332af86",
-      "title": "Prince William and Kate Middleton enjoy Christmas Day with royal family as Harry and Meghan return to US",
-      "originalTitle": null,
-      "summary": "The family stepped out to celebrate Christmas on Friday.",
-      "url": "https://pagesix.com/2026/12/25/royal-family/prince-william-kate-middleton-enjoy-christmas-with-royal-family-as-harry-meghan-return-to-us/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fbritains-king-charles-william-prince-153048257.jpg?w%3D1024",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-25T11:34:03.000Z",
+      "publishedAt": "2026-12-25T08:01:29.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
+      "score": 4,
+      "ruleScore": 4,
+      "eventId": "ev-fe8080e0e9"
+    },
+    {
+      "id": "3f9210a7c0dc1bfa",
+      "title": "52 岁的怀孕希拉里·斯万克分享了双胞胎在第三个宝宝出生前庆祝圣诞节的罕见照片",
+      "originalTitle": "Pregnant Hilary Swank, 52, shares rare photo of twins celebrating Christmas ahead of baby No. 3’s arrival",
+      "summary": "今年圣诞节是她迎来第三个孩子之前全家人在一起度过的最后一个假期。",
+      "url": "https://pagesix.com/2026/12/25/celebrity-news/pregnant-hilary-swank-52-shares-rare-photo-of-twins-celebrating-christmas-ahead-of-baby-no-3s-arrival/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fhilary-swanks-twins-christmas-2026-153059562.jpg?w%3D576",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-25T18:36:53.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -409,44 +338,10 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": false,
+      "translated": true,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-df90f286aa"
-    },
-    {
-      "id": "63b192c269d49a41",
-      "title": "‘Cherry Pie’ star Bobbie Jean Brown says people were ‘repulsed’ after she traded Hollywood excess for Jesus",
-      "originalTitle": null,
-      "summary": "Brown said she turned to God after years of \"snorting my personality\" to escape past trauma.",
-      "url": "https://pagesix.com/2026/12/25/celebrity-news/cherry-pie-star-bobbie-jean-brown-says-people-were-repulsed-after-she-traded-hollywood-excess-for-jesus/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fphoto-hollywood-star-max-gc-153034532.jpg?w%3D675",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-25T05:09:29.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-0bd370bdd6"
+      "eventId": "ev-cdce89a628"
     }
   ]
 }

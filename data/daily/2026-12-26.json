@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-25T18:55:30.479Z",
+  "timezone": "Asia/Shanghai",
+  "meta": {
+    "totalCollected": 287,
+    "afterFilter": 40,
+    "selected": 6,
+    "domesticSelected": 3,
+    "domesticRatio": 50,
+    "sources": [
+      {
+        "id": "baidu",
+        "name": "百度热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 51,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1703
+      },
+      {
+        "id": "toutiao",
+        "name": "今日头条·热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 50,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 923
+      },
+      {
+        "id": "weibo",
+        "name": "微博热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 751
+      },
+      {
+        "id": "pagesix",
+        "name": "Page Six",
+        "group": "overseas",
+        "ok": true,
+        "count": 10,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 537
+      },
+      {
+        "id": "tmz",
+        "name": "TMZ",
+        "group": "overseas",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 618
+      },
+      {
+        "id": "zhihu",
+        "name": "知乎热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 939
+      },
+      {
+        "id": "bilibili-hot",
+        "name": "B站热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 871
+      },
+      {
+        "id": "hupu",
+        "name": "虎扑热帖",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 860
+      },
+      {
+        "id": "douyin",
+        "name": "抖音热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 893
+      },
+      {
+        "id": "chinanews-society",
+        "name": "中国新闻网·社会",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1381
+      }
+    ],
+    "ai": {
+      "applied": false,
+      "reason": "disabled(no DEEPSEEK_API_KEY)"
+    },
+    "okSources": 10,
+    "totalSources": 10
+  },
+  "mustEat": [
+    "cab53f276307a376",
+    "a69eaf4487eeec17",
+    "310f81ac20c18151"
+  ],
+  "sections": {
+    "life": [],
+    "romance": [],
+    "oddity": [
+      "a69eaf4487eeec17",
+      "61c6af3730dc249c"
+    ],
+    "twist": [],
+    "entertainment": [],
+    "overseas": [
+      "310f81ac20c18151",
+      "831551d21e7fffef",
+      "3f9210a7c0dc1bfa"
+    ]
+  },
+  "events": [],
+  "items": [
+    {
+      "id": "cab53f276307a376",
+      "title": "山东一新娘名为“主父洪静”，当事人：姓“主父”的全国仅3000来人",
+      "originalTitle": null,
+      "summary": "12月24日，山东临沂一场婚礼上，新娘名为“主父洪静”，姓名中罕见的复姓“主父”引发不少网友讨论。当天，新娘告诉极目新闻记者，她来自临沂市罗庄区，全国姓“主父”的人不少集中在此地。日常生活中，很多人都会好奇她的姓氏，婚礼这天，来吃喜宴的宾客看到拱门上的姓名也都很惊讶，都说没见过。\n \n \n 网友的关注源自短视频账号@兰陵发光彩虹门发布的一则视频。视频中，一排红色拱门横跨一段乡间水泥路。拱门上写着“贺新郎姜景磊、新娘主父洪静喜结良缘”。视频发出后，到24日17时，评论区已经有超过3000条留言。\n 大部分网友称，头一次听说“主父”也是姓，现实中没有见到过，感叹这个复姓“太稀有了”。",
+      "url": "https://bbs.hupu.com/644902066.html",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-25T18:55:23.672Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 99,
+      "ruleScore": 99,
+      "eventId": "ev-19f4aa3547"
+    },
+    {
+      "id": "a69eaf4487eeec17",
+      "title": "百万年薪夯先生搭了三道防线，结果栽在网吧43号机的一通报警电话",
+      "originalTitle": null,
+      "summary": "年薪百万的外企高管，拉上留美绿卡学生和法企工程师搭起“三道防线”，竟栽在丽水网吧43号机的一通报警电话上。\n 2026年12月24日，X账号 @0 x023005发长帖扒“夯先生”王笑雷翻车始末（约16.5万阅读，273书签），评论区吵成一锅粥。前几天（12月21日）虎扑聊庭审的帖子冲到近93万浏览，楼却歪成低俗排名；这篇不扯那些，只对照丽水莲都区法院的（2018）浙1102刑初385号判决书和澎湃、都市快报报道复盘。\n 三人履历都挺唬人。",
+      "url": "https://bbs.hupu.com/644905148.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "scene",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-25T18:55:23.672Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 88,
+      "ruleScore": 88,
+      "eventId": "ev-dc5dc1ed21"
+    },
+    {
+      "id": "310f81ac20c18151",
+      "title": "联合航空空姐在副驾驶丧失能力后帮助飞机着陆",
+      "originalTitle": "United Airlines Flight Attendant Helps Land Plane After Co-Pilot Becomes Incapacitated",
+      "summary": "据当局称，在周三从马萨诸塞州飞往科罗拉多州的航班中，副驾驶失去能力后，联合航空的一名空乘人员立即采取行动，帮助一家商业航空公司安全着陆。",
+      "url": "https://www.tmz.com/2026/12/25/co-pilot-becomes-incapacitated-united-airlines-flight-attendant-helps-land-plane/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-25T16:27:28.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
+      "score": 4,
+      "ruleScore": 4,
+      "eventId": "ev-579ac916f6"
+    },
+    {
+      "id": "61c6af3730dc249c",
+      "title": "网红了不起？居然拿球砸人！！",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644906524.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-25T18:55:23.672Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 72,
+      "ruleScore": 72,
+      "eventId": "ev-73b0fdd70c"
+    },
+    {
+      "id": "831551d21e7fffef",
+      "title": "《小鬼当家》中的圣诞老人精灵“Memba Her？！”",
+      "originalTitle": "Santa's Elf In 'Home Alone' 'Memba Her?!",
+      "summary": "女演员桑德拉·马卡特 (Sandra Macat) 在 1990 年圣诞经典影片《小鬼当家》中扮演圣诞老人精灵时，才 20 多岁。桑德拉与麦考利·卡尔金、乔·佩西、丹尼尔·斯特恩和凯瑟琳·奥哈拉一起登上了大银幕。",
+      "url": "https://www.tmz.com/2026/12/25/sandra-macat-as-santas-elf-in-home-alone/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-25T08:01:29.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
+      "score": 4,
+      "ruleScore": 4,
+      "eventId": "ev-fe8080e0e9"
+    },
+    {
+      "id": "3f9210a7c0dc1bfa",
+      "title": "52 岁的怀孕希拉里·斯万克分享了双胞胎在第三个宝宝出生前庆祝圣诞节的罕见照片",
+      "originalTitle": "Pregnant Hilary Swank, 52, shares rare photo of twins celebrating Christmas ahead of baby No. 3’s arrival",
+      "summary": "今年圣诞节是她迎来第三个孩子之前全家人在一起度过的最后一个假期。",
+      "url": "https://pagesix.com/2026/12/25/celebrity-news/pregnant-hilary-swank-52-shares-rare-photo-of-twins-celebrating-christmas-ahead-of-baby-no-3s-arrival/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fhilary-swanks-twins-christmas-2026-153059562.jpg?w%3D576",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-25T18:36:53.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-cdce89a628"
+    }
+  ]
+}
