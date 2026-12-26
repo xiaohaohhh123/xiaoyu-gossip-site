@@ -1,13 +1,13 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-25T18:55:30.479Z",
+  "generatedAt": "2026-12-26T03:11:17.785Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 287,
-    "afterFilter": 40,
-    "selected": 6,
-    "domesticSelected": 3,
-    "domesticRatio": 50,
+    "totalCollected": 286,
+    "afterFilter": 38,
+    "selected": 8,
+    "domesticSelected": 5,
+    "domesticRatio": 63,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1703
+        "ms": 3259
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 923
+        "ms": 769
       },
       {
         "id": "weibo",
@@ -37,7 +37,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 751
+        "ms": 575
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 537
+        "ms": 363
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 618
+        "ms": 438
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 939
+        "ms": 729
       },
       {
         "id": "bilibili-hot",
@@ -77,7 +77,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 871
+        "ms": 700
       },
       {
         "id": "hupu",
@@ -87,7 +87,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 860
+        "ms": 731
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 893
+        "ms": 720
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1381
+        "ms": 795
       }
     ],
     "ai": {
@@ -120,10 +120,12 @@
   "mustEat": [
     "cab53f276307a376",
     "a69eaf4487eeec17",
-    "310f81ac20c18151"
+    "82645b9382456a6d"
   ],
   "sections": {
-    "life": [],
+    "life": [
+      "c35da51aec1bf1fb"
+    ],
     "romance": [],
     "oddity": [
       "a69eaf4487eeec17",
@@ -132,12 +134,45 @@
     "twist": [],
     "entertainment": [],
     "overseas": [
-      "310f81ac20c18151",
-      "831551d21e7fffef",
-      "3f9210a7c0dc1bfa"
+      "82645b9382456a6d",
+      "088474741837043f",
+      "8371ba4dd4dc85a6"
     ]
   },
-  "events": [],
+  "events": [
+    {
+      "id": "ev-9f16563139",
+      "title": "马天宇张萌居然没和好",
+      "sources": [
+        "douyin",
+        "toutiao"
+      ],
+      "fact": {
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
+        "mediaCount": 0,
+        "platformCount": 2
+      },
+      "timeline": [
+        {
+          "at": "2026-12-25T11:42:31.996Z",
+          "title": "马天宇张萌居然没和好",
+          "source": "今日头条·热榜",
+          "url": "https://www.toutiao.com/trending/7716828592776367616/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716828592776367616%22%2C%22hot_board_impr_id%22%3A%22202612251942310171125541E40A81C934%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%BC%A0%E8%90%8C%E5%B1%85%E7%84%B6%E6%B2%A1%E5%92%8C%E5%A5%BD%22%7D&rank=&style_id=40132&topic_id=7716828592776367616",
+          "kind": "platform"
+        },
+        {
+          "at": "2026-12-25T11:42:32.150Z",
+          "title": "马天宇张萌居然没和好",
+          "source": "抖音热搜",
+          "url": "https://www.douyin.com/hot/2833754",
+          "kind": "platform"
+        }
+      ],
+      "itemId": "9cfc026f2638e6e8"
+    }
+  ],
   "items": [
     {
       "id": "cab53f276307a376",
@@ -149,7 +184,7 @@
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "story",
-      "publishedAt": "2026-12-25T18:55:23.672Z",
+      "publishedAt": "2026-12-26T03:11:10.080Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -183,7 +218,7 @@
       "category": "oddity",
       "topicClass": "scene",
       "contentLevel": "story",
-      "publishedAt": "2026-12-25T18:55:23.672Z",
+      "publishedAt": "2026-12-26T03:11:10.080Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -208,16 +243,16 @@
       "eventId": "ev-dc5dc1ed21"
     },
     {
-      "id": "310f81ac20c18151",
-      "title": "联合航空空姐在副驾驶丧失能力后帮助飞机着陆",
-      "originalTitle": "United Airlines Flight Attendant Helps Land Plane After Co-Pilot Becomes Incapacitated",
-      "summary": "据当局称，在周三从马萨诸塞州飞往科罗拉多州的航班中，副驾驶失去能力后，联合航空的一名空乘人员立即采取行动，帮助一家商业航空公司安全着陆。",
-      "url": "https://www.tmz.com/2026/12/25/co-pilot-becomes-incapacitated-united-airlines-flight-attendant-helps-land-plane/",
+      "id": "82645b9382456a6d",
+      "title": "Hilary Swank Gives Birth at 52",
+      "originalTitle": null,
+      "summary": "Hilary Swank has a special Christmas gift at home this year ... a newborn baby boy!!! The actress just shared the first photo of her son ... posting to Instagram on Christmas Day and showing off her bundle of joy.",
+      "url": "https://www.tmz.com/2026/12/25/hilary-swank-gives-birth/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-25T16:27:28.000Z",
+      "publishedAt": "2026-12-25T20:44:21.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -236,10 +271,44 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": true,
-      "score": 4,
-      "ruleScore": 4,
-      "eventId": "ev-579ac916f6"
+      "translated": false,
+      "score": 6,
+      "ruleScore": 6,
+      "eventId": "ev-4426cd9dba"
+    },
+    {
+      "id": "c35da51aec1bf1fb",
+      "title": "詹姆斯赛后鼓励布朗尼：打得不错儿子",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E8%A9%B9%E5%A7%86%E6%96%AF%E8%B5%9B%E5%90%8E%E9%BC%93%E5%8A%B1%E5%B8%83%E6%9C%97%E5%B0%BC%EF%BC%9A%E6%89%93%E5%BE%97%E4%B8%8D%E9%94%99%E5%84%BF%E5%AD%90&sa=fyb_news",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-26T03:11:12.565Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-0dda672373"
     },
     {
       "id": "61c6af3730dc249c",
@@ -251,7 +320,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-25T18:55:23.672Z",
+      "publishedAt": "2026-12-26T03:11:10.080Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -276,16 +345,16 @@
       "eventId": "ev-73b0fdd70c"
     },
     {
-      "id": "831551d21e7fffef",
-      "title": "《小鬼当家》中的圣诞老人精灵“Memba Her？！”",
-      "originalTitle": "Santa's Elf In 'Home Alone' 'Memba Her?!",
-      "summary": "女演员桑德拉·马卡特 (Sandra Macat) 在 1990 年圣诞经典影片《小鬼当家》中扮演圣诞老人精灵时，才 20 多岁。桑德拉与麦考利·卡尔金、乔·佩西、丹尼尔·斯特恩和凯瑟琳·奥哈拉一起登上了大银幕。",
-      "url": "https://www.tmz.com/2026/12/25/sandra-macat-as-santas-elf-in-home-alone/",
+      "id": "088474741837043f",
+      "title": "Chicago Church Adds Live Camel To Nativity Scene, on Video",
+      "originalTitle": null,
+      "summary": "A church outside Chicago is going viral for its super realistic nativity scene ... featuring a live camel!!! The viral footage is out of Trinity United Methodist Church in Wilmette, Illinois ... a Chicago suburb ...",
+      "url": "https://www.tmz.com/2026/12/25/chicago-church-nativity-scene-real-camel/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-25T08:01:29.000Z",
+      "publishedAt": "2026-12-25T20:30:14.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -304,22 +373,22 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": true,
-      "score": 4,
-      "ruleScore": 4,
-      "eventId": "ev-fe8080e0e9"
+      "translated": false,
+      "score": 2,
+      "ruleScore": 2,
+      "eventId": "ev-9b2561fbf1"
     },
     {
-      "id": "3f9210a7c0dc1bfa",
-      "title": "52 岁的怀孕希拉里·斯万克分享了双胞胎在第三个宝宝出生前庆祝圣诞节的罕见照片",
-      "originalTitle": "Pregnant Hilary Swank, 52, shares rare photo of twins celebrating Christmas ahead of baby No. 3’s arrival",
-      "summary": "今年圣诞节是她迎来第三个孩子之前全家人在一起度过的最后一个假期。",
-      "url": "https://pagesix.com/2026/12/25/celebrity-news/pregnant-hilary-swank-52-shares-rare-photo-of-twins-celebrating-christmas-ahead-of-baby-no-3s-arrival/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fhilary-swanks-twins-christmas-2026-153059562.jpg?w%3D576",
+      "id": "8371ba4dd4dc85a6",
+      "title": "Pink and estranged husband Carey Hart reunite to celebrate Christmas together with their kids",
+      "originalTitle": null,
+      "summary": "The singer posted the surprising reunion hours after uploading a cryptic message about finding \"peace.\"",
+      "url": "https://pagesix.com/2026/12/25/parents/pink-and-estranged-husband-carey-hart-celebrate-christmas-together/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fpink-estranged-husband-carey-hart-153073983.jpg?w%3D625",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-25T18:36:53.000Z",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-26T02:10:05.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -338,10 +407,45 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": true,
+      "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-cdce89a628"
+      "eventId": "ev-576167f09d"
+    },
+    {
+      "id": "9cfc026f2638e6e8",
+      "title": "马天宇张萌居然没和好",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://www.douyin.com/hot/2833754",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-26T03:11:10.070Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "douyin",
+      "sourceName": "抖音热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.douyin.com/hot",
+      "fact": {
+        "platformCount": 2,
+        "platformSources": [
+          "douyin",
+          "toutiao"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 70,
+      "ruleScore": 70,
+      "eventId": "ev-9f16563139"
     }
   ]
 }
