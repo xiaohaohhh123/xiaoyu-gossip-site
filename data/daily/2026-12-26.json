@@ -1,10 +1,10 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T03:11:17.785Z",
+  "generatedAt": "2026-12-26T11:11:43.988Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 286,
-    "afterFilter": 38,
+    "totalCollected": 283,
+    "afterFilter": 45,
     "selected": 8,
     "domesticSelected": 5,
     "domesticRatio": 63,
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 3259
+        "ms": 1844
       },
       {
         "id": "toutiao",
@@ -27,17 +27,17 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 769
+        "ms": 831
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 28,
         "error": null,
         "httpStatus": 200,
-        "ms": 575
+        "ms": 794
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 363
+        "ms": 577
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 438
+        "ms": 614
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 729
+        "ms": 860
       },
       {
         "id": "bilibili-hot",
@@ -77,7 +77,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 700
+        "ms": 893
       },
       {
         "id": "hupu",
@@ -87,7 +87,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 731
+        "ms": 847
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 720
+        "ms": 880
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 795
+        "ms": 1008
       }
     ],
     "ai": {
@@ -118,198 +118,32 @@
     "totalSources": 10
   },
   "mustEat": [
-    "cab53f276307a376",
-    "a69eaf4487eeec17",
-    "82645b9382456a6d"
+    "61c6af3730dc249c",
+    "301cb888594ecdac",
+    "8cd144212fec4287"
   ],
   "sections": {
     "life": [
-      "c35da51aec1bf1fb"
+      "9ee7232ebb37144b"
     ],
-    "romance": [],
+    "romance": [
+      "301cb888594ecdac"
+    ],
     "oddity": [
-      "a69eaf4487eeec17",
-      "61c6af3730dc249c"
+      "8cd144212fec4287"
     ],
     "twist": [],
-    "entertainment": [],
+    "entertainment": [
+      "553573a9c674a06b"
+    ],
     "overseas": [
-      "82645b9382456a6d",
-      "088474741837043f",
-      "8371ba4dd4dc85a6"
+      "4231de48acdcffa1",
+      "f4c2956d21fb5e17",
+      "f9fa91b614acd9b8"
     ]
   },
-  "events": [
-    {
-      "id": "ev-9f16563139",
-      "title": "马天宇张萌居然没和好",
-      "sources": [
-        "douyin",
-        "toutiao"
-      ],
-      "fact": {
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
-        "mediaCount": 0,
-        "platformCount": 2
-      },
-      "timeline": [
-        {
-          "at": "2026-12-25T11:42:31.996Z",
-          "title": "马天宇张萌居然没和好",
-          "source": "今日头条·热榜",
-          "url": "https://www.toutiao.com/trending/7716828592776367616/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716828592776367616%22%2C%22hot_board_impr_id%22%3A%22202612251942310171125541E40A81C934%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%BC%A0%E8%90%8C%E5%B1%85%E7%84%B6%E6%B2%A1%E5%92%8C%E5%A5%BD%22%7D&rank=&style_id=40132&topic_id=7716828592776367616",
-          "kind": "platform"
-        },
-        {
-          "at": "2026-12-25T11:42:32.150Z",
-          "title": "马天宇张萌居然没和好",
-          "source": "抖音热搜",
-          "url": "https://www.douyin.com/hot/2833754",
-          "kind": "platform"
-        }
-      ],
-      "itemId": "9cfc026f2638e6e8"
-    }
-  ],
+  "events": [],
   "items": [
-    {
-      "id": "cab53f276307a376",
-      "title": "山东一新娘名为“主父洪静”，当事人：姓“主父”的全国仅3000来人",
-      "originalTitle": null,
-      "summary": "12月24日，山东临沂一场婚礼上，新娘名为“主父洪静”，姓名中罕见的复姓“主父”引发不少网友讨论。当天，新娘告诉极目新闻记者，她来自临沂市罗庄区，全国姓“主父”的人不少集中在此地。日常生活中，很多人都会好奇她的姓氏，婚礼这天，来吃喜宴的宾客看到拱门上的姓名也都很惊讶，都说没见过。\n \n \n 网友的关注源自短视频账号@兰陵发光彩虹门发布的一则视频。视频中，一排红色拱门横跨一段乡间水泥路。拱门上写着“贺新郎姜景磊、新娘主父洪静喜结良缘”。视频发出后，到24日17时，评论区已经有超过3000条留言。\n 大部分网友称，头一次听说“主父”也是姓，现实中没有见到过，感叹这个复姓“太稀有了”。",
-      "url": "https://bbs.hupu.com/644902066.html",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-26T03:11:10.080Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 99,
-      "ruleScore": 99,
-      "eventId": "ev-19f4aa3547"
-    },
-    {
-      "id": "a69eaf4487eeec17",
-      "title": "百万年薪夯先生搭了三道防线，结果栽在网吧43号机的一通报警电话",
-      "originalTitle": null,
-      "summary": "年薪百万的外企高管，拉上留美绿卡学生和法企工程师搭起“三道防线”，竟栽在丽水网吧43号机的一通报警电话上。\n 2026年12月24日，X账号 @0 x023005发长帖扒“夯先生”王笑雷翻车始末（约16.5万阅读，273书签），评论区吵成一锅粥。前几天（12月21日）虎扑聊庭审的帖子冲到近93万浏览，楼却歪成低俗排名；这篇不扯那些，只对照丽水莲都区法院的（2018）浙1102刑初385号判决书和澎湃、都市快报报道复盘。\n 三人履历都挺唬人。",
-      "url": "https://bbs.hupu.com/644905148.html",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "scene",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-26T03:11:10.080Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 88,
-      "ruleScore": 88,
-      "eventId": "ev-dc5dc1ed21"
-    },
-    {
-      "id": "82645b9382456a6d",
-      "title": "Hilary Swank Gives Birth at 52",
-      "originalTitle": null,
-      "summary": "Hilary Swank has a special Christmas gift at home this year ... a newborn baby boy!!! The actress just shared the first photo of her son ... posting to Instagram on Christmas Day and showing off her bundle of joy.",
-      "url": "https://www.tmz.com/2026/12/25/hilary-swank-gives-birth/",
-      "image": "",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-25T20:44:21.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "tmz",
-      "sourceName": "TMZ",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://www.tmz.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "tmz.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 6,
-      "ruleScore": 6,
-      "eventId": "ev-4426cd9dba"
-    },
-    {
-      "id": "c35da51aec1bf1fb",
-      "title": "詹姆斯赛后鼓励布朗尼：打得不错儿子",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E8%A9%B9%E5%A7%86%E6%96%AF%E8%B5%9B%E5%90%8E%E9%BC%93%E5%8A%B1%E5%B8%83%E6%9C%97%E5%B0%BC%EF%BC%9A%E6%89%93%E5%BE%97%E4%B8%8D%E9%94%99%E5%84%BF%E5%AD%90&sa=fyb_news",
-      "image": "",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-26T03:11:12.565Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "baidu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 61,
-      "ruleScore": 61,
-      "eventId": "ev-0dda672373"
-    },
     {
       "id": "61c6af3730dc249c",
       "title": "网红了不起？居然拿球砸人！！",
@@ -320,7 +154,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-26T03:11:10.080Z",
+      "publishedAt": "2026-12-26T11:11:37.067Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -345,16 +179,152 @@
       "eventId": "ev-73b0fdd70c"
     },
     {
-      "id": "088474741837043f",
-      "title": "Chicago Church Adds Live Camel To Nativity Scene, on Video",
+      "id": "301cb888594ecdac",
+      "title": "5岁女孩当原告 求离婚爸爸来看自己",
       "originalTitle": null,
-      "summary": "A church outside Chicago is going viral for its super realistic nativity scene ... featuring a live camel!!! The viral footage is out of Trinity United Methodist Church in Wilmette, Illinois ... a Chicago suburb ...",
-      "url": "https://www.tmz.com/2026/12/25/chicago-church-nativity-scene-real-camel/",
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=5%E5%B2%81%E5%A5%B3%E5%AD%A9%E5%BD%93%E5%8E%9F%E5%91%8A+%E6%B1%82%E7%A6%BB%E5%A9%9A%E7%88%B8%E7%88%B8%E6%9D%A5%E7%9C%8B%E8%87%AA%E5%B7%B1&sa=fyb_news",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-26T11:11:38.030Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 68,
+      "ruleScore": 68,
+      "eventId": "ev-28b3a3bc5b"
+    },
+    {
+      "id": "8cd144212fec4287",
+      "title": "紫色大丽花母子对峙好抓马",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://www.douyin.com/hot/2836812",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-26T11:11:37.100Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "douyin",
+      "sourceName": "抖音热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.douyin.com/hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "douyin"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 67,
+      "ruleScore": 67,
+      "eventId": "ev-8fb071e7e9"
+    },
+    {
+      "id": "9ee7232ebb37144b",
+      "title": "男子潜入邻居家安摄像头窥探其生活",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E6%BD%9C%E5%85%A5%E9%82%BB%E5%B1%85%E5%AE%B6%E5%AE%89%E6%91%84%E5%83%8F%E5%A4%B4%E7%AA%A5%E6%8E%A2%E5%85%B6%E7%94%9F%E6%B4%BB&sa=fyb_news",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-26T11:11:38.030Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-b3b55440f2"
+    },
+    {
+      "id": "553573a9c674a06b",
+      "title": "从“评作品”到“育产品” 2026“白塔杯”百件佳作点亮西城创意",
+      "originalTitle": null,
+      "summary": "中新网北京12月26日电 (记者 应妮)2026第五届“白塔杯”文化创意大赛颁奖典礼日前在京举行。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755291.shtml",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-26T09:25:43.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 36,
+      "ruleScore": 36,
+      "eventId": "ev-002888841a"
+    },
+    {
+      "id": "4231de48acdcffa1",
+      "title": "Stars and Scars -- You Be the Judge",
+      "originalTitle": null,
+      "summary": "We lost a true Hollywood icon in Clint Eastwood, Britney Spears jumped to Justin Timberlake's defense, plus ... Jake Paul went down hard and the Avengers set box office records. So, we gotta ask ...",
+      "url": "https://www.tmz.com/2026/12/26/polls-you-be-the-judge/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-25T20:30:14.000Z",
+      "publishedAt": "2026-12-26T08:25:15.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -374,21 +344,55 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 2,
-      "ruleScore": 2,
-      "eventId": "ev-9b2561fbf1"
+      "score": 6,
+      "ruleScore": 6,
+      "eventId": "ev-c4b22b2ad3"
     },
     {
-      "id": "8371ba4dd4dc85a6",
-      "title": "Pink and estranged husband Carey Hart reunite to celebrate Christmas together with their kids",
+      "id": "f4c2956d21fb5e17",
+      "title": "'Members Only' Star Ro-Mina Ustayev Asking For More Child Support",
       "originalTitle": null,
-      "summary": "The singer posted the surprising reunion hours after uploading a cryptic message about finding \"peace.\"",
-      "url": "https://pagesix.com/2026/12/25/parents/pink-and-estranged-husband-carey-hart-celebrate-christmas-together/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fpink-estranged-husband-carey-hart-153073983.jpg?w%3D625",
+      "summary": "Ro-Mina Ustayev -- one of the stars of the Netflix reality show \"Members Only: Palm Beach\" -- says her estranged husband should fork over more dough for child support than usual ... because he's got money in the bank.",
+      "url": "https://www.tmz.com/2026/12/26/ro-mina-ustayev-wants-higher-than-average-child-support/",
+      "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-26T02:10:05.000Z",
+      "publishedAt": "2026-12-26T09:00:54.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 4,
+      "ruleScore": 4,
+      "eventId": "ev-b0f22b045f"
+    },
+    {
+      "id": "f9fa91b614acd9b8",
+      "title": "J.K. Rowling heaps praise on HBO’s new Harry Potter show, fiercely defends its most controversial casting",
+      "originalTitle": null,
+      "summary": "\"Harry Potter\" author J.K. Rowling also revealed how her family scored HBO's \"Harry Potter and the Philosopher’s Stone\"",
+      "url": "https://pagesix.com/2026/12/26/entertainment/j-k-rowling-praises-hbos-harry-potter-show-fiercely-defends-casting/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fjk-rowling-attends-fantastic-beasts-153079633.jpg?w%3D693",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-26T06:10:54.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -410,42 +414,7 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-576167f09d"
-    },
-    {
-      "id": "9cfc026f2638e6e8",
-      "title": "马天宇张萌居然没和好",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://www.douyin.com/hot/2833754",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-26T03:11:10.070Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "douyin",
-      "sourceName": "抖音热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.douyin.com/hot",
-      "fact": {
-        "platformCount": 2,
-        "platformSources": [
-          "douyin",
-          "toutiao"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 70,
-      "ruleScore": 70,
-      "eventId": "ev-9f16563139"
+      "eventId": "ev-f492381dfd"
     }
   ]
 }
