@@ -1,0 +1,418 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-27T18:11:44.916Z",
+  "timezone": "Asia/Shanghai",
+  "meta": {
+    "totalCollected": 285,
+    "afterFilter": 46,
+    "selected": 8,
+    "domesticSelected": 5,
+    "domesticRatio": 63,
+    "sources": [
+      {
+        "id": "baidu",
+        "name": "百度热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 51,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1415
+      },
+      {
+        "id": "toutiao",
+        "name": "今日头条·热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 50,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 386
+      },
+      {
+        "id": "weibo",
+        "name": "微博热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 28,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 548
+      },
+      {
+        "id": "pagesix",
+        "name": "Page Six",
+        "group": "overseas",
+        "ok": true,
+        "count": 10,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 294
+      },
+      {
+        "id": "tmz",
+        "name": "TMZ",
+        "group": "overseas",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 481
+      },
+      {
+        "id": "zhihu",
+        "name": "知乎热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 693
+      },
+      {
+        "id": "bilibili-hot",
+        "name": "B站热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 674
+      },
+      {
+        "id": "hupu",
+        "name": "虎扑热帖",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 667
+      },
+      {
+        "id": "douyin",
+        "name": "抖音热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 671
+      },
+      {
+        "id": "chinanews-society",
+        "name": "中国新闻网·社会",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 675
+      }
+    ],
+    "ai": {
+      "applied": false,
+      "reason": "disabled(no DEEPSEEK_API_KEY)"
+    },
+    "okSources": 10,
+    "totalSources": 10
+  },
+  "mustEat": [
+    "9cc605a17dec5147",
+    "1773291bfe159787"
+  ],
+  "sections": {
+    "life": [],
+    "romance": [
+      "1f3b22d91a398bbc"
+    ],
+    "oddity": [
+      "1ce932aef860bfe6"
+    ],
+    "twist": [],
+    "entertainment": [
+      "77940752fb02a91e",
+      "6c247e848ca65251"
+    ],
+    "overseas": [
+      "1773291bfe159787",
+      "0e36e16fca8dc360",
+      "8c4591765a27f6ca"
+    ]
+  },
+  "events": [],
+  "items": [
+    {
+      "id": "9cc605a17dec5147",
+      "title": "暖气不够热 能少交供暖费吗？法官详解用暖纠纷",
+      "originalTitle": null,
+      "summary": "正值供暖季，暖气不够热，找谁？温度不够不交费，行不行？暖气漏水家被泡了，应该谁来赔？一旦遇到这些烦心事，到底应该怎么处理？近日，北京市延庆区人民法院披露了相关案件的审理情况，法官回应了审理这类纠纷主要考量的因素。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755702.shtml",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "scene",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-27T13:45:44.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 78,
+      "ruleScore": 78,
+      "eventId": "ev-ac2960a156"
+    },
+    {
+      "id": "1773291bfe159787",
+      "title": "Timothée Chalamet 以最狂野的风格庆祝他的 31 岁生日！",
+      "originalTitle": "Timothée Chalamet's Wildest Styles To Celebrate His 31st Bday!",
+      "summary": "Timothée Chalamet 又迎来了阳光明媚的一年——今天他即将推出#31，所以我们看到了他多年来最狂野的风格……从迷彩工装短裤到钩针纽扣领上衣……",
+      "url": "https://www.tmz.com/2026/12/27/timothee-chalamet-31st-birthday/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-27T09:00:55.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
+      "score": 2,
+      "ruleScore": 2,
+      "eventId": "ev-801886e191"
+    },
+    {
+      "id": "1f3b22d91a398bbc",
+      "title": "大家怎么看待24号长津湖纪念日举办婚礼的人？",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644915415.html",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-27T18:11:38.289Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 73,
+      "ruleScore": 73,
+      "eventId": "ev-9f0754b599"
+    },
+    {
+      "id": "1ce932aef860bfe6",
+      "title": "有网友发现 2027 年日历和 2021 年一模一样，为啥会出现这种情况？有多罕见？",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://www.zhihu.com/question/2120417386193089719",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-27T18:11:38.313Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "zhihu",
+      "sourceName": "知乎热榜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.zhihu.com/hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "zhihu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-49451a6188"
+    },
+    {
+      "id": "77940752fb02a91e",
+      "title": "小10岁！网传吴宜泽与33岁演员孙怡聊天记录，后者是董子健前妻！",
+      "originalTitle": null,
+      "summary": "今日，23岁的斯诺克世界冠军吴宜泽与33岁演员孙怡传出绯闻，相关话题“吴宜泽 孙怡”登顶微博体育以及文娱热搜榜。\n \n 据新浪娱乐消息，有网友曝光疑似孙怡与吴宜泽的聊天记录。网传聊天记录显示，两人疑似于7月8日私下见面，吴宜泽还将手表落在了孙怡的房间。当天两人曾共同参加一场活动。聊天记录中孙怡的头像与此前马天宇曝光的头像一致。不过，同一时期还有疑似吴宜泽与其他女生的聊天记录流出。\n \n 目前，网传聊天记录的真实性尚未得到证实。\n \n 孙怡出生于1993年6月4日，现年33岁，比吴宜泽大10岁。2013年，孙怡正式以演员身份出道，代表作包括《十五年等待候鸟》《因为遇见你》《凉生，我们可不可以不忧伤》等。",
+      "url": "https://bbs.hupu.com/644953937.html",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-27T18:11:38.289Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 57,
+      "ruleScore": 57,
+      "eventId": "ev-22f0475d70"
+    },
+    {
+      "id": "6c247e848ca65251",
+      "title": "第四届高校缅甸语短视频大赛在昆明颁奖 新增AI创意赛道",
+      "originalTitle": null,
+      "summary": "中新网昆明12月27日电 (记者 陈静)“E-Light杯”第四届高校缅甸语短视频大赛颁奖仪式27日在云南大学举行，中缅两国嘉宾、高校师生代表齐聚一堂，以短视频为媒，共叙“胞波”情谊。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755683.shtml",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-27T12:54:29.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 38,
+      "ruleScore": 38,
+      "eventId": "ev-76850065c9"
+    },
+    {
+      "id": "0e36e16fca8dc360",
+      "title": "丽维·邓恩与美国职业棒球大联盟球星保罗·斯基内斯约会三年后订婚",
+      "originalTitle": "Livvy Dunne engaged to MLB star Paul Skenes after 3 years of dating",
+      "summary": "12 月 21 日，这位运动员在屋顶求婚时向《海滩救护队》明星提出了求婚。",
+      "url": "https://pagesix.com/2026/12/27/celebrity-news/livvy-dunne-engaged-to-mlb-star-paul-skenes/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-p-dhddeytdzxw-153148531.jpg?w%3D799",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-27T17:52:57.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-e0996792af"
+    },
+    {
+      "id": "8c4591765a27f6ca",
+      "title": "《王朝》明星麦克斯韦·考菲尔德透露与年长妻子 18 岁的年龄差距如何让他受益",
+      "originalTitle": "‘Dynasty’ star Maxwell Caulfield reveals how 18-year age gap with older wife benefited him",
+      "summary": "这位《油脂2》明星已与朱丽叶·米尔斯结婚 46 年。",
+      "url": "https://pagesix.com/2026/12/27/celebrity-news/maxwell-caulfield-reveals-how-18-year-age-gap-with-older-wife-benefited-him/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fmaxwell-caulfield-talks-wife-age-152916003.jpg",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-27T15:37:00.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-fe46f947bf"
+    }
+  ]
+}
