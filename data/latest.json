@@ -1,13 +1,13 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T02:41:28.225Z",
+  "generatedAt": "2026-12-27T11:20:25.009Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 297,
-    "afterFilter": 44,
-    "selected": 5,
-    "domesticSelected": 2,
-    "domesticRatio": 40,
+    "totalCollected": 295,
+    "afterFilter": 42,
+    "selected": 7,
+    "domesticSelected": 4,
+    "domesticRatio": 57,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1738
+        "ms": 4137
       },
       {
         "id": "toutiao",
@@ -27,17 +27,17 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 1229
+        "ms": 839
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 1066
+        "ms": 862
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 838
+        "ms": 683
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 936
+        "ms": 722
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 1130
+        "ms": 970
       },
       {
         "id": "bilibili-hot",
@@ -77,7 +77,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1214
+        "ms": 969
       },
       {
         "id": "hupu",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1098
+        "ms": 978
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1112
+        "ms": 953
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1308
+        "ms": 1430
       }
     ],
     "ai": {
@@ -118,113 +118,118 @@
     "totalSources": 10
   },
   "mustEat": [
-    "39d1515ea12cb358",
-    "dd78834825377f40"
+    "e8fe6201f5a5612a",
+    "39541fc345053547",
+    "61c6af3730dc249c"
   ],
   "sections": {
     "life": [
-      "9405a5ee2c2620f9"
+      "58a890ef5d9f11e1"
     ],
-    "romance": [],
-    "oddity": [],
+    "romance": [
+      "39541fc345053547"
+    ],
+    "oddity": [
+      "61c6af3730dc249c"
+    ],
     "twist": [],
     "entertainment": [],
     "overseas": [
-      "dd78834825377f40",
-      "0fb762bf8a89310b",
+      "1773291bfe159787",
+      "12f314f2e83e7ad0",
       "62b063b3f14a47c6"
     ]
   },
-  "events": [],
+  "events": [
+    {
+      "id": "ev-244baad683",
+      "title": "美国AI失控结婚生女",
+      "sources": [
+        "weibo",
+        "baidu"
+      ],
+      "fact": {
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
+        "mediaCount": 0,
+        "platformCount": 2
+      },
+      "timeline": [
+        {
+          "at": "2026-12-27T11:20:14.067Z",
+          "title": "美国AI失控结婚生女",
+          "source": "微博热搜",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BDAI%E5%A4%B1%E6%8E%A7%E7%BB%93%E5%A9%9A%E7%94%9F%E5%A5%B3%23&t=31&band_rank=1&Refer=top",
+          "kind": "platform"
+        },
+        {
+          "at": "2026-12-27T11:20:17.305Z",
+          "title": "美国AI失控结婚生女",
+          "source": "百度热搜",
+          "url": "https://m.baidu.com/s?word=%E7%BE%8E%E5%9B%BDAI%E5%A4%B1%E6%8E%A7%E7%BB%93%E5%A9%9A%E7%94%9F%E5%A5%B3&sa=fyb_news",
+          "kind": "platform"
+        }
+      ],
+      "itemId": "39541fc345053547"
+    }
+  ],
   "items": [
     {
-      "id": "39d1515ea12cb358",
-      "title": "新闻调查丨老人“去看病难” 陪诊行业需求大、订单少该如何破局？",
-      "originalTitle": null,
-      "summary": "老人行动不便，子女分身乏术，看病多靠亲友邻居，难免欠下人情。陪诊，正成为补上家庭照护缺口的新选择。2025年末，全国60岁及以上人口达到3.2338亿，占总人口的23%。与此同时，持证陪诊师却等不到稳定的订单。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755430.shtml",
-      "image": "",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-26T22:07:17.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "chinanews.com.cn"
-        ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 80,
-      "ruleScore": 80,
-      "eventId": "ev-fc7029cffb"
-    },
-    {
-      "id": "dd78834825377f40",
-      "title": "Ilhan Omar Investigation: Feds Issue 80 Subpoenas",
-      "originalTitle": null,
-      "summary": "A whopping total of at least 80 subpoenas have been issued by the DOJ and the Department of Homeland Security as part of their investigation into Rep. Ilhan Omar.",
-      "url": "https://www.tmz.com/2026/12/26/ilhan-omar-investigation-subpoenas/",
-      "image": "",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-26T21:45:47.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "tmz",
-      "sourceName": "TMZ",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://www.tmz.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "tmz.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 3,
-      "ruleScore": 3,
-      "eventId": "ev-4bd2b6c048"
-    },
-    {
-      "id": "9405a5ee2c2620f9",
-      "title": "楼上楼下因噪音纠纷3年报警250多次",
+      "id": "e8fe6201f5a5612a",
+      "title": "在白月光面前人前显贵是多少人的终极幻想？",
       "originalTitle": null,
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E6%A5%BC%E4%B8%8A%E6%A5%BC%E4%B8%8B%E5%9B%A0%E5%99%AA%E9%9F%B3%E7%BA%A0%E7%BA%B73%E5%B9%B4%E6%8A%A5%E8%AD%A6250%E5%A4%9A%E6%AC%A1&sa=fyb_news",
+      "url": "https://bbs.hupu.com/644926106.html",
       "image": "",
-      "category": "family",
-      "topicClass": "family",
+      "category": "romance",
+      "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-27T02:41:21.942Z",
+      "publishedAt": "2026-12-27T11:20:14.187Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
       "fact": {
         "platformCount": 1,
         "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 77,
+      "ruleScore": 77,
+      "eventId": "ev-beda0dd137"
+    },
+    {
+      "id": "39541fc345053547",
+      "title": "美国AI失控结婚生女",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BDAI%E5%A4%B1%E6%8E%A7%E7%BB%93%E5%A9%9A%E7%94%9F%E5%A5%B3%23&t=31&band_rank=1&Refer=top",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-27T11:20:14.067Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 2,
+        "platformSources": [
+          "weibo",
           "baidu"
         ],
         "mediaCount": 0,
@@ -235,21 +240,89 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 61,
-      "ruleScore": 61,
-      "eventId": "ev-42a3a68526"
+      "score": 74,
+      "ruleScore": 74,
+      "eventId": "ev-244baad683"
     },
     {
-      "id": "0fb762bf8a89310b",
-      "title": "Blueface's Ex Jaidyn Alexis Leaks Texts, Calls Him & His Mom 'Disgusting'",
+      "id": "61c6af3730dc249c",
+      "title": "网红了不起？居然拿球砸人！！",
       "originalTitle": null,
-      "summary": "12:50 PM PT -- In a follow-up post, Jaidyn Alexis claimed that Blueface's mom \"showed up [with] no warning and ruined her grandkids' day.\" Calling Blue \"mad disrespectful,\" Jaidyn said they were both \"terrible.\" Blueface…",
-      "url": "https://www.tmz.com/2026/12/26/jaidyn-alexis-slams-ex-blueface-and-his-mom-karlissa-after-fight/",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644906524.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-27T11:20:14.187Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 72,
+      "ruleScore": 72,
+      "eventId": "ev-73b0fdd70c"
+    },
+    {
+      "id": "58a890ef5d9f11e1",
+      "title": "沈阳保洁大叔正在直播包饺子，6万人同时在线。不卖东西不卖课，也不聊干货啥的，就拉拉家常，包包饺子，像个老邻居一样聊聊天，就把钱赚了。",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644951479.html",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-27T11:20:14.187Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 62,
+      "ruleScore": 62,
+      "eventId": "ev-ce03a71346"
+    },
+    {
+      "id": "1773291bfe159787",
+      "title": "Timothée Chalamet 以最狂野的风格庆祝他的 31 岁生日！",
+      "originalTitle": "Timothée Chalamet's Wildest Styles To Celebrate His 31st Bday!",
+      "summary": "Timothée Chalamet 又迎来了阳光明媚的一年——今天他即将推出#31，所以我们看到了他多年来最狂野的风格……从迷彩工装短裤到钩针纽扣领上衣……",
+      "url": "https://www.tmz.com/2026/12/27/timothee-chalamet-31st-birthday/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-26T18:26:44.000Z",
+      "publishedAt": "2026-12-27T09:00:55.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -268,21 +341,55 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": false,
-      "score": 2,
-      "ruleScore": 2,
-      "eventId": "ev-e53d510a70"
+      "translated": true,
+      "score": 4,
+      "ruleScore": 4,
+      "eventId": "ev-801886e191"
+    },
+    {
+      "id": "12f314f2e83e7ad0",
+      "title": "格温妮丝·帕特洛和克里斯·马丁的孩子 22 岁的苹果和 20 岁的摩西摆出罕见的兄弟姐妹合照",
+      "originalTitle": "Gwyneth Paltrow and Chris Martin’s kids Apple, 22, and Moses, 20, pose for rare sibling snapshot",
+      "summary": "帕特洛此前曾表示，兄弟姐妹在经历了一些“摩擦”后建立了“纽带”。",
+      "url": "https://pagesix.com/2026/12/26/celebrity-news/gwyneth-paltrow-chris-martins-kids-apple-moses-appear-in-sibling-snapshot/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fgwyneth-paltrow-chris-martins-kids-153105468.jpg",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-27T02:57:21.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": true,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-7e90d9ae21"
     },
     {
       "id": "62b063b3f14a47c6",
-      "title": "Demi Moore twins with her 3 daughters and granddaughter in heartwarming Christmas photos",
-      "originalTitle": null,
-      "summary": "The Golden Globe winner shares her three daughters with ex-husband Bruce Willis.",
+      "title": "黛米·摩尔双胞胎与她的 3 个女儿和孙女在温馨的圣诞照片中",
+      "originalTitle": "Demi Moore twins with her 3 daughters and granddaughter in heartwarming Christmas photos",
+      "summary": "这位金球奖得主与前夫布鲁斯·威利斯育有三个女儿。",
       "url": "https://pagesix.com/2026/12/26/parents/demi-moore-poses-with-her-3-daughters-granddaughter-for-christmas/",
       "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fdemi-moore-twins-3-daughters-153110442_e5b951.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
-      "contentLevel": "story",
+      "contentLevel": "headline",
       "publishedAt": "2026-12-27T00:57:22.000Z",
       "timeBasis": "source",
       "heat": 0,
@@ -302,7 +409,7 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": false,
+      "translated": true,
       "score": 1,
       "ruleScore": 1,
       "eventId": "ev-d633324611"
