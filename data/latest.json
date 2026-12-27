@@ -1,13 +1,13 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-26T17:48:07.739Z",
+  "generatedAt": "2026-12-27T02:41:28.225Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 282,
-    "afterFilter": 50,
-    "selected": 8,
-    "domesticSelected": 5,
-    "domesticRatio": 63,
+    "totalCollected": 297,
+    "afterFilter": 44,
+    "selected": 5,
+    "domesticSelected": 2,
+    "domesticRatio": 40,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 2483
+        "ms": 1738
       },
       {
         "id": "toutiao",
@@ -27,27 +27,27 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 792
+        "ms": 1229
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 29,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 795
+        "ms": 1066
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 9,
+        "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 543
+        "ms": 838
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 639
+        "ms": 936
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 928
+        "ms": 1130
       },
       {
         "id": "bilibili-hot",
@@ -77,17 +77,17 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 884
+        "ms": 1214
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 20,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 813
+        "ms": 1098
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 833
+        "ms": 1112
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 828
+        "ms": 1308
       }
     ],
     "ai": {
@@ -118,164 +118,92 @@
     "totalSources": 10
   },
   "mustEat": [
-    "e8fe6201f5a5612a",
-    "61c6af3730dc249c",
-    "81668800b0e81fda"
+    "39d1515ea12cb358",
+    "dd78834825377f40"
   ],
   "sections": {
     "life": [
       "9405a5ee2c2620f9"
     ],
-    "romance": [
-      "81668800b0e81fda"
-    ],
-    "oddity": [
-      "61c6af3730dc249c"
-    ],
+    "romance": [],
+    "oddity": [],
     "twist": [],
     "entertainment": [],
     "overseas": [
-      "419e8ff65a71514b",
-      "4231de48acdcffa1",
-      "987ae20b99c9cf2e"
+      "dd78834825377f40",
+      "0fb762bf8a89310b",
+      "62b063b3f14a47c6"
     ]
   },
-  "events": [
-    {
-      "id": "ev-685e22025a",
-      "title": "楼上楼下因噪音纠纷3年报警250多次",
-      "sources": [
-        "toutiao",
-        "baidu"
-      ],
-      "fact": {
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
-        "mediaCount": 0,
-        "platformCount": 2
-      },
-      "timeline": [
-        {
-          "at": "2026-12-26T17:47:59.841Z",
-          "title": "楼上楼下因噪音纠纷3年报警250多次",
-          "source": "今日头条·热榜",
-          "url": "https://www.toutiao.com/trending/7723523218557796914/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723523218557796914%22%2C%22hot_board_impr_id%22%3A%2220261227014759B8C78B0F1E05619B5BDE%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%A5%BC%E4%B8%8A%E6%A5%BC%E4%B8%8B%E5%9B%A0%E5%99%AA%E9%9F%B3%E7%BA%A0%E7%BA%B73%E5%B9%B4%E6%8A%A5%E8%AD%A6250%E5%A4%9A%E6%AC%A1%22%7D&rank=&style_id=40132&topic_id=7723523218557796914",
-          "kind": "platform"
-        },
-        {
-          "at": "2026-12-26T17:48:01.495Z",
-          "title": "楼上楼下因噪音纠纷3年报警250多次",
-          "source": "百度热搜",
-          "url": "https://m.baidu.com/s?word=%E6%A5%BC%E4%B8%8A%E6%A5%BC%E4%B8%8B%E5%9B%A0%E5%99%AA%E9%9F%B3%E7%BA%A0%E7%BA%B73%E5%B9%B4%E6%8A%A5%E8%AD%A6250%E5%A4%9A%E6%AC%A1&sa=fyb_news",
-          "kind": "platform"
-        }
-      ],
-      "itemId": "fa4b124922ec3d52"
-    }
-  ],
+  "events": [],
   "items": [
     {
-      "id": "e8fe6201f5a5612a",
-      "title": "在白月光面前人前显贵是多少人的终极幻想？",
+      "id": "39d1515ea12cb358",
+      "title": "新闻调查丨老人“去看病难” 陪诊行业需求大、订单少该如何破局？",
       "originalTitle": null,
-      "summary": "",
-      "url": "https://bbs.hupu.com/644926106.html",
+      "summary": "老人行动不便，子女分身乏术，看病多靠亲友邻居，难免欠下人情。陪诊，正成为补上家庭照护缺口的新选择。2025年末，全国60岁及以上人口达到3.2338亿，占总人口的23%。与此同时，持证陪诊师却等不到稳定的订单。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755430.shtml",
       "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-26T17:47:59.868Z",
-      "timeBasis": "fetch",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-26T22:07:17.000Z",
+      "timeBasis": "source",
       "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
       "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
         ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
       },
       "reversal": false,
       "translated": false,
-      "score": 77,
-      "ruleScore": 77,
-      "eventId": "ev-beda0dd137"
+      "score": 80,
+      "ruleScore": 80,
+      "eventId": "ev-fc7029cffb"
     },
     {
-      "id": "61c6af3730dc249c",
-      "title": "网红了不起？居然拿球砸人！！",
+      "id": "dd78834825377f40",
+      "title": "Ilhan Omar Investigation: Feds Issue 80 Subpoenas",
       "originalTitle": null,
-      "summary": "",
-      "url": "https://bbs.hupu.com/644906524.html",
+      "summary": "A whopping total of at least 80 subpoenas have been issued by the DOJ and the Department of Homeland Security as part of their investigation into Rep. Ilhan Omar.",
+      "url": "https://www.tmz.com/2026/12/26/ilhan-omar-investigation-subpoenas/",
       "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-26T17:47:59.868Z",
-      "timeBasis": "fetch",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-26T21:45:47.000Z",
+      "timeBasis": "source",
       "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
       "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
         ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
       "translated": false,
-      "score": 72,
-      "ruleScore": 72,
-      "eventId": "ev-73b0fdd70c"
-    },
-    {
-      "id": "81668800b0e81fda",
-      "title": "深圳新人手搓代码抢领证好日子",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E6%B7%B1%E5%9C%B3%E6%96%B0%E4%BA%BA%E6%89%8B%E6%90%93%E4%BB%A3%E7%A0%81%E6%8A%A2%E9%A2%86%E8%AF%81%E5%A5%BD%E6%97%A5%E5%AD%90&sa=fyb_news",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-26T17:48:01.495Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "baidu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 68,
-      "ruleScore": 68,
-      "eventId": "ev-ab3d80c0cc"
+      "score": 3,
+      "ruleScore": 3,
+      "eventId": "ev-4bd2b6c048"
     },
     {
       "id": "9405a5ee2c2620f9",
@@ -287,7 +215,7 @@
       "category": "family",
       "topicClass": "family",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-26T17:48:01.495Z",
+      "publishedAt": "2026-12-27T02:41:21.942Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "baidu",
@@ -295,9 +223,8 @@
       "sourceGroup": "cn",
       "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
       "fact": {
-        "platformCount": 2,
+        "platformCount": 1,
         "platformSources": [
-          "toutiao",
           "baidu"
         ],
         "mediaCount": 0,
@@ -308,21 +235,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 64,
-      "ruleScore": 64,
-      "eventId": "ev-685e22025a"
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-42a3a68526"
     },
     {
-      "id": "419e8ff65a71514b",
-      "title": "Emma Watson Reveals She Got A Master's Degree From Oxford",
+      "id": "0fb762bf8a89310b",
+      "title": "Blueface's Ex Jaidyn Alexis Leaks Texts, Calls Him & His Mom 'Disgusting'",
       "originalTitle": null,
-      "summary": "Emma Watson has added another incredible accolade to her resume ... a master's degree from Oxford. Taking to Instagram, Emma shared the news Friday that she just \"found out I have officially completed my Master's in Crea…",
-      "url": "https://www.tmz.com/2026/12/26/emma-watson-masters-degree-from-oxford/",
+      "summary": "12:50 PM PT -- In a follow-up post, Jaidyn Alexis claimed that Blueface's mom \"showed up [with] no warning and ruined her grandkids' day.\" Calling Blue \"mad disrespectful,\" Jaidyn said they were both \"terrible.\" Blueface…",
+      "url": "https://www.tmz.com/2026/12/26/jaidyn-alexis-slams-ex-blueface-and-his-mom-karlissa-after-fight/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-26T17:05:47.000Z",
+      "publishedAt": "2026-12-26T18:26:44.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -342,55 +269,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 5,
-      "ruleScore": 5,
-      "eventId": "ev-eb973abbea"
+      "score": 2,
+      "ruleScore": 2,
+      "eventId": "ev-e53d510a70"
     },
     {
-      "id": "4231de48acdcffa1",
-      "title": "Stars and Scars -- You Be the Judge",
+      "id": "62b063b3f14a47c6",
+      "title": "Demi Moore twins with her 3 daughters and granddaughter in heartwarming Christmas photos",
       "originalTitle": null,
-      "summary": "We lost a true Hollywood icon in Clint Eastwood, Britney Spears jumped to Justin Timberlake's defense, plus ... Jake Paul went down hard and the Avengers set box office records. So, we gotta ask ...",
-      "url": "https://www.tmz.com/2026/12/26/polls-you-be-the-judge/",
-      "image": "",
+      "summary": "The Golden Globe winner shares her three daughters with ex-husband Bruce Willis.",
+      "url": "https://pagesix.com/2026/12/26/parents/demi-moore-poses-with-her-3-daughters-granddaughter-for-christmas/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fdemi-moore-twins-3-daughters-153110442_e5b951.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-26T08:25:15.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "tmz",
-      "sourceName": "TMZ",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://www.tmz.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "tmz.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 4,
-      "ruleScore": 4,
-      "eventId": "ev-c4b22b2ad3"
-    },
-    {
-      "id": "987ae20b99c9cf2e",
-      "title": "‘RHOBH’ star Bozoma Saint John celebrates Christmas ‘miracle’ with family after near-fatal honeymoon fall",
-      "originalTitle": null,
-      "summary": "Saint John took to social media to share a very emotional message and photos.",
-      "url": "https://pagesix.com/2026/12/26/celebrity-news/rhobh-star-bozoma-saint-john-celebrates-christmas-miracle-with-family-after-near-fatal-honeymoon-fall/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fbozoma-saint-john-celebrates-christmas-153091750.jpg?w%3D768",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-26T17:05:37.000Z",
+      "publishedAt": "2026-12-27T00:57:22.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -412,42 +305,7 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-5debe19a71"
-    },
-    {
-      "id": "fa4b124922ec3d52",
-      "title": "楼上楼下因噪音纠纷3年报警250多次",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7723523218557796914/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723523218557796914%22%2C%22hot_board_impr_id%22%3A%2220261227014759B8C78B0F1E05619B5BDE%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%A5%BC%E4%B8%8A%E6%A5%BC%E4%B8%8B%E5%9B%A0%E5%99%AA%E9%9F%B3%E7%BA%A0%E7%BA%B73%E5%B9%B4%E6%8A%A5%E8%AD%A6250%E5%A4%9A%E6%AC%A1%22%7D&rank=&style_id=40132&topic_id=7723523218557796914",
-      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/58e47aaec33a43188d00330995281f47~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1800835200&x-signature=9tr7tHRQrtpGdeUkO4KBJ03LHGU%3D",
-      "category": "family",
-      "topicClass": "family",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-26T17:47:59.841Z",
-      "timeBasis": "fetch",
-      "heat": 8374682,
-      "sourceId": "toutiao",
-      "sourceName": "今日头条·热榜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.toutiao.com/",
-      "fact": {
-        "platformCount": 2,
-        "platformSources": [
-          "toutiao",
-          "baidu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 64,
-      "ruleScore": 64,
-      "eventId": "ev-685e22025a"
+      "eventId": "ev-d633324611"
     }
   ]
 }
