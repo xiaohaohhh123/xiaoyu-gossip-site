@@ -1,13 +1,13 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-27T18:11:44.916Z",
+  "generatedAt": "2026-12-28T03:00:10.745Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 285,
-    "afterFilter": 46,
-    "selected": 8,
-    "domesticSelected": 5,
-    "domesticRatio": 63,
+    "totalCollected": 293,
+    "afterFilter": 41,
+    "selected": 10,
+    "domesticSelected": 7,
+    "domesticRatio": 70,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1415
+        "ms": 2755
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 386
+        "ms": 701
       },
       {
         "id": "weibo",
@@ -37,17 +37,17 @@
         "count": 28,
         "error": null,
         "httpStatus": 200,
-        "ms": 548
+        "ms": 1793
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 10,
+        "count": 9,
         "error": null,
         "httpStatus": 200,
-        "ms": 294
+        "ms": 619
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 481
+        "ms": 754
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 693
+        "ms": 1848
       },
       {
         "id": "bilibili-hot",
@@ -77,17 +77,17 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 674
+        "ms": 1806
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 20,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 667
+        "ms": 1798
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 671
+        "ms": 1805
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 675
+        "ms": 1493
       }
     ],
     "ai": {
@@ -118,30 +118,103 @@
     "totalSources": 10
   },
   "mustEat": [
+    "f498a3d6ca262bfb",
+    "2b38e5a6a637abf7",
     "9cc605a17dec5147",
-    "1773291bfe159787"
+    "b1cfbaea897a2625"
   ],
   "sections": {
-    "life": [],
+    "life": [
+      "2b38e5a6a637abf7",
+      "58a890ef5d9f11e1"
+    ],
     "romance": [
       "1f3b22d91a398bbc"
     ],
     "oddity": [
-      "1ce932aef860bfe6"
+      "9cc605a17dec5147",
+      "be5be2ff603e5204"
     ],
     "twist": [],
     "entertainment": [
-      "77940752fb02a91e",
-      "6c247e848ca65251"
+      "77940752fb02a91e"
     ],
     "overseas": [
-      "1773291bfe159787",
-      "0e36e16fca8dc360",
-      "8c4591765a27f6ca"
+      "b1cfbaea897a2625",
+      "12f8c7ef5d44591b",
+      "c9b187199c6dab32"
     ]
   },
   "events": [],
   "items": [
+    {
+      "id": "f498a3d6ca262bfb",
+      "title": "鞋架柜子扎堆，家门口成“私人领地”？",
+      "originalTitle": null,
+      "summary": "楼道堆物是社区治理难题，在五花八门的“占道物”中，鞋柜是常见的一类。有居民认为，楼道是业主花了钱的公摊面积，鞋柜占用的是自家门前的楼道空间，属于个人所有，只要不影响日常通行即可放置；也有居民表示，楼道摆放鞋柜，侵占的是公摊面积，一旦发生火灾等紧急情况，鞋柜可能影响逃生。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755793.shtml",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-28T02:02:22.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 83,
+      "ruleScore": 83,
+      "eventId": "ev-fa70e9e2cb"
+    },
+    {
+      "id": "2b38e5a6a637abf7",
+      "title": "上海交大校友赴昆寻访“滇批”里的工业抗战记忆",
+      "originalTitle": null,
+      "summary": "中新网昆明12月28日电 (王茜 韩帅南)12月27日，位于昆明的全国重点文物保护单位中央电工器材厂一厂旧址迎来“寻亲人”：上海交通大学档案文博管理中心副主任、校史博物馆馆长欧七斤一行，循着上海交大“电气先驱”与工业抗战前辈的足迹来到昆明溯源“滇批”。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755810.shtml",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-28T02:39:07.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 82,
+      "ruleScore": 82,
+      "eventId": "ev-61a3d02f5c"
+    },
     {
       "id": "9cc605a17dec5147",
       "title": "暖气不够热 能少交供暖费吗？法官详解用暖纠纷",
@@ -172,21 +245,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 78,
-      "ruleScore": 78,
+      "score": 75,
+      "ruleScore": 75,
       "eventId": "ev-ac2960a156"
     },
     {
-      "id": "1773291bfe159787",
-      "title": "Timothée Chalamet 以最狂野的风格庆祝他的 31 岁生日！",
-      "originalTitle": "Timothée Chalamet's Wildest Styles To Celebrate His 31st Bday!",
-      "summary": "Timothée Chalamet 又迎来了阳光明媚的一年——今天他即将推出#31，所以我们看到了他多年来最狂野的风格……从迷彩工装短裤到钩针纽扣领上衣……",
-      "url": "https://www.tmz.com/2026/12/27/timothee-chalamet-31st-birthday/",
+      "id": "b1cfbaea897a2625",
+      "title": "Sydney Sweeney, Victoria Justice, More Pose With Holiday Lights",
+      "originalTitle": null,
+      "summary": "It's the season of lights and Hollywood's no stranger to gettin' lit with some holiday lights! Check out the gallery -- Victoria Justice dazzled in front of the Christmas Tree, Sydney Sweeney perked her lips for a twinkl…",
+      "url": "https://www.tmz.com/2026/12/27/celebs-pose-with-holiday-lights/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-27T09:00:55.000Z",
+      "publishedAt": "2026-12-27T20:00:30.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -205,10 +278,44 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": true,
+      "translated": false,
       "score": 2,
       "ruleScore": 2,
-      "eventId": "ev-801886e191"
+      "eventId": "ev-922adbb62c"
+    },
+    {
+      "id": "58a890ef5d9f11e1",
+      "title": "沈阳保洁大叔正在直播包饺子，6万人同时在线。不卖东西不卖课，也不聊干货啥的，就拉拉家常，包包饺子，像个老邻居一样聊聊天，就把钱赚了。",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644951479.html",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-28T03:00:04.504Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 62,
+      "ruleScore": 62,
+      "eventId": "ev-ce03a71346"
     },
     {
       "id": "1f3b22d91a398bbc",
@@ -220,7 +327,7 @@
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-27T18:11:38.289Z",
+      "publishedAt": "2026-12-28T03:00:04.504Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -245,26 +352,26 @@
       "eventId": "ev-9f0754b599"
     },
     {
-      "id": "1ce932aef860bfe6",
-      "title": "有网友发现 2027 年日历和 2021 年一模一样，为啥会出现这种情况？有多罕见？",
+      "id": "be5be2ff603e5204",
+      "title": "青稚竟然被赵冬苓夸了",
       "originalTitle": null,
       "summary": "",
-      "url": "https://www.zhihu.com/question/2120417386193089719",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E7%AB%9F%E7%84%B6%E8%A2%AB%E8%B5%B5%E5%86%AC%E8%8B%93%E5%A4%B8%E4%BA%86%23&t=31&band_rank=22&Refer=top",
       "image": "",
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-27T18:11:38.313Z",
+      "publishedAt": "2026-12-28T03:00:04.491Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "zhihu",
-      "sourceName": "知乎热榜",
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://www.zhihu.com/hot",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "zhihu"
+          "weibo"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -274,9 +381,9 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 63,
-      "ruleScore": 63,
-      "eventId": "ev-49451a6188"
+      "score": 70,
+      "ruleScore": 70,
+      "eventId": "ev-d687fac32b"
     },
     {
       "id": "77940752fb02a91e",
@@ -288,7 +395,7 @@
       "category": "entertainment",
       "topicClass": "entertainment",
       "contentLevel": "story",
-      "publishedAt": "2026-12-27T18:11:38.289Z",
+      "publishedAt": "2026-12-28T03:00:04.504Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -313,50 +420,50 @@
       "eventId": "ev-22f0475d70"
     },
     {
-      "id": "6c247e848ca65251",
-      "title": "第四届高校缅甸语短视频大赛在昆明颁奖 新增AI创意赛道",
+      "id": "12f8c7ef5d44591b",
+      "title": "Stars show up for the Knicks: Ben Stiller, Ryan Reynolds, John Legend and more",
       "originalTitle": null,
-      "summary": "中新网昆明12月27日电 (记者 陈静)“E-Light杯”第四届高校缅甸语短视频大赛颁奖仪式27日在云南大学举行，中缅两国嘉宾、高校师生代表齐聚一堂，以短视频为媒，共叙“胞波”情谊。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755683.shtml",
-      "image": "",
-      "category": "entertainment",
-      "topicClass": "entertainment",
+      "summary": "The New York Knicks beat the Brooklyn Nets on Sunday in a post-Christmas game at Madison Square Garden.",
+      "url": "https://pagesix.com/2026/12/27/photos/stars-show-up-for-the-knicks-ben-stiller-ryan-reynolds-john-legend-and-more/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fben-stiller-seen-arriving-knicks-153174505.jpg?w%3D1024",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-27T12:54:29.000Z",
+      "publishedAt": "2026-12-28T02:35:22.000Z",
       "timeBasis": "source",
       "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
       "fact": {
         "platformCount": 0,
         "platformSources": [],
         "mediaCount": 1,
         "mediaDomains": [
-          "chinanews.com.cn"
+          "pagesix.com"
         ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
       "translated": false,
-      "score": 38,
-      "ruleScore": 38,
-      "eventId": "ev-76850065c9"
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-345baff2e0"
     },
     {
-      "id": "0e36e16fca8dc360",
-      "title": "丽维·邓恩与美国职业棒球大联盟球星保罗·斯基内斯约会三年后订婚",
-      "originalTitle": "Livvy Dunne engaged to MLB star Paul Skenes after 3 years of dating",
-      "summary": "12 月 21 日，这位运动员在屋顶求婚时向《海滩救护队》明星提出了求婚。",
-      "url": "https://pagesix.com/2026/12/27/celebrity-news/livvy-dunne-engaged-to-mlb-star-paul-skenes/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-p-dhddeytdzxw-153148531.jpg?w%3D799",
+      "id": "c9b187199c6dab32",
+      "title": "Kate Beckinsale returns to social media after months with devastating message",
+      "originalTitle": null,
+      "summary": "The \"Pearl Harbor\" star scrubbed her social media in August amid fans worrying about her mental health.",
+      "url": "https://pagesix.com/2026/12/27/celebrity-news/kate-beckinsale-returns-to-social-media-after-months-with-devastating-message/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-p-dhdz80fil8x-153170545.jpg?w%3D768",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-27T17:52:57.000Z",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-28T02:19:53.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -375,44 +482,10 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": true,
+      "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-e0996792af"
-    },
-    {
-      "id": "8c4591765a27f6ca",
-      "title": "《王朝》明星麦克斯韦·考菲尔德透露与年长妻子 18 岁的年龄差距如何让他受益",
-      "originalTitle": "‘Dynasty’ star Maxwell Caulfield reveals how 18-year age gap with older wife benefited him",
-      "summary": "这位《油脂2》明星已与朱丽叶·米尔斯结婚 46 年。",
-      "url": "https://pagesix.com/2026/12/27/celebrity-news/maxwell-caulfield-reveals-how-18-year-age-gap-with-older-wife-benefited-him/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fmaxwell-caulfield-talks-wife-age-152916003.jpg",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-27T15:37:00.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": true,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-fe46f947bf"
+      "eventId": "ev-7d095e82e4"
     }
   ]
 }
