@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T13:33:05.414Z",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-28T22:52:20.766Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 299,
-    "afterFilter": 36,
+    "totalCollected": 297,
+    "afterFilter": 43,
     "selected": 6,
     "domesticSelected": 3,
     "domesticRatio": 50,
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1286
+        "ms": 1238
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 821
+        "ms": 503
       },
       {
         "id": "weibo",
@@ -37,7 +37,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 549
+        "ms": 643
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 9,
         "error": null,
         "httpStatus": 200,
-        "ms": 335
+        "ms": 340
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 386
+        "ms": 444
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 584
+        "ms": 716
       },
       {
         "id": "bilibili-hot",
@@ -77,7 +77,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 587
+        "ms": 699
       },
       {
         "id": "hupu",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 599
+        "ms": 648
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 582
+        "ms": 658
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 432
+        "ms": 755
       }
     ],
     "ai": {
@@ -118,26 +118,62 @@
     "totalSources": 10
   },
   "mustEat": [
+    "7ac347ea1928634c",
     "4402db36de105dda",
-    "9f93c632dd6877b6",
-    "a09c7628848b4871"
+    "c91cec4acaee2a4e"
   ],
   "sections": {
     "life": [],
-    "romance": [],
+    "romance": [
+      "c91cec4acaee2a4e"
+    ],
     "oddity": [
-      "9f93c632dd6877b6"
+      "4402db36de105dda"
     ],
     "twist": [],
     "entertainment": [],
     "overseas": [
-      "ab270e8dce4e954b",
-      "fceec65a5d6eeec5",
-      "482a8c829ddd225a"
+      "541c6364da6eb788",
+      "555cf21b60284efd",
+      "753ba40c79051b4d"
     ]
   },
   "events": [],
   "items": [
+    {
+      "id": "7ac347ea1928634c",
+      "title": "内地女子挑衅美国大叔“见过这么大商场吗”，大叔淡定回击“这在美国80年代很受欢迎”，女子当场破防",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644959409.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "scene",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-28T22:52:15.755Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": true,
+      "translated": false,
+      "score": 77,
+      "ruleScore": 77,
+      "eventId": "ev-7893b3d4fe"
+    },
     {
       "id": "4402db36de105dda",
       "title": "许艺馨同事那么多竟然没有一个人接受她的咖啡？也不能是集体孤立她吧？",
@@ -148,7 +184,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-28T13:32:59.371Z",
+      "publishedAt": "2026-12-28T22:52:15.755Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -173,26 +209,26 @@
       "eventId": "ev-30a67e5fd4"
     },
     {
-      "id": "9f93c632dd6877b6",
-      "title": "紫色大丽花手撕前夫爽翻了",
+      "id": "c91cec4acaee2a4e",
+      "title": "黄轩新剧相亲对象是张雪迎",
       "originalTitle": null,
       "summary": "",
-      "url": "https://www.douyin.com/hot/2840636",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E8%BD%A9%E6%96%B0%E5%89%A7%E7%9B%B8%E4%BA%B2%E5%AF%B9%E8%B1%A1%E6%98%AF%E5%BC%A0%E9%9B%AA%E8%BF%8E%23&t=31&band_rank=5&Refer=top",
       "image": "",
-      "category": "oddity",
-      "topicClass": "scene",
+      "category": "romance",
+      "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-28T13:32:59.355Z",
+      "publishedAt": "2026-12-28T22:52:15.747Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "douyin",
-      "sourceName": "抖音热搜",
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://www.douyin.com/hot",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "douyin"
+          "weibo"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -202,123 +238,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 62,
-      "ruleScore": 62,
-      "eventId": "ev-f7c1a5786b"
+      "score": 71,
+      "ruleScore": 71,
+      "eventId": "ev-e7779fec18"
     },
     {
-      "id": "a09c7628848b4871",
-      "title": "古巴国家主席：努力避免军事冲突升级",
+      "id": "541c6364da6eb788",
+      "title": "TikTok Psychic Allegedly Scams Woman Out of $88K With Promise To Fix Her Marriage",
       "originalTitle": null,
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%8F%A4%E5%B7%B4%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%EF%BC%9A%E5%8A%AA%E5%8A%9B%E9%81%BF%E5%85%8D%E5%86%9B%E4%BA%8B%E5%86%B2%E7%AA%81%E5%8D%87%E7%BA%A7&sa=fyb_news",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "scene",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-28T13:33:00.012Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "baidu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 59,
-      "ruleScore": 59,
-      "eventId": "ev-2db9b359aa"
-    },
-    {
-      "id": "ab270e8dce4e954b",
-      "title": "詹姆斯·泰勒揭示了马萨诸塞州房屋被烧毁的“令人震惊”的火灾的可能原因",
-      "originalTitle": "James Taylor reveals likely cause of ‘shocking’ fire that burned Massachusetts home to the ground",
-      "summary": "这位歌手告诉他的 Instagram 粉丝，“细节正在慢慢成为焦点，我们正在研究这一切的含义。”",
-      "url": "https://pagesix.com/2026/12/28/entertainment/james-taylor-reveals-likely-cause-of-shocking-fire-that-destroyed-massachusetts-home/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fphoto-dia-dipasupil-getty-images-151414182_213a6a.jpg?w%3D683",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-28T13:09:07.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": true,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-bc45883a0f"
-    },
-    {
-      "id": "fceec65a5d6eeec5",
-      "title": "《海滩救护队》明星卡门·伊莱克特拉直言不讳地警告要重启演员阵容，以免穿着标志性的红色泳衣",
-      "originalTitle": "‘Baywatch’ star Carmen Electra gives blunt warning to reboot cast about iconic red swimsuit",
-      "summary": "这位原创明星在福克斯重启首映式上与斯蒂芬·阿梅尔和回归演员们分享了她的经历。",
-      "url": "https://pagesix.com/2026/12/28/entertainment/baywatch-star-carmen-electra-gives-blunt-warning-to-reboot-cast-about-iconic-red-swimsuit/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F1997-carmen-electra-stars-lifeguard-153174022.jpg?w%3D671",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-28T12:14:38.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "pagesix",
-      "sourceName": "Page Six",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://pagesix.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "pagesix.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": true,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-21a5ac1551"
-    },
-    {
-      "id": "482a8c829ddd225a",
-      "title": "凯特·贝金赛尔在令人震惊的神秘帖子后重返社交媒体",
-      "originalTitle": "Kate Beckinsale Makes Social Media Return After Alarming Cryptic Post",
-      "summary": "凯特·贝金赛尔 (Kate Beckinsale) 在分享神秘信息后删除了所有帖子，几个月后又回归社交媒体。",
-      "url": "https://www.tmz.com/2026/12/27/kate-beckinsale-returns-to-social-media/",
+      "summary": "Valerie Mitchell -- a Fort Lauderdale-based TikTok psychic -- allegedly conned a woman out of $88K after promising to repair her marriage by cleansing out some bad spirits who were warded off by financial payments.",
+      "url": "https://www.tmz.com/2026/12/28/tiktok-psychic-allegedly-scams-woman-over-marriage/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-27T22:39:05.000Z",
+      "publishedAt": "2026-12-28T21:49:36.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -337,10 +271,78 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": true,
+      "translated": false,
+      "score": 4,
+      "ruleScore": 4,
+      "eventId": "ev-149de260b2"
+    },
+    {
+      "id": "555cf21b60284efd",
+      "title": "Nick Cannon's Baby Mama Bre Tiesi Reveals She's Building 'Dream Home' With Him",
+      "originalTitle": null,
+      "summary": "Nick Cannon's baby mama Bre Tiesi says she is building a \"dream home\" with the entertainer. The \"Raising the Cannons\" star made the revelation on The Viall Files podcast, weeks before the Netflix reality show dropped, bu…",
+      "url": "https://www.tmz.com/2026/12/28/nick-cannon-bre-tiesi-building-dream-home/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-28T21:10:22.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 4,
+      "ruleScore": 4,
+      "eventId": "ev-5a1b8c9c14"
+    },
+    {
+      "id": "753ba40c79051b4d",
+      "title": "‘Harry Potter’ star Kit Harington finally weighs in on J.K. Rowling transphobia backlash",
+      "originalTitle": null,
+      "summary": "The actor is playing celebrity wizard Gilderoy Lockhart in Season 2 of the HBO reboot.",
+      "url": "https://pagesix.com/2026/12/28/entertainment/harry-potter-star-kit-harington-finally-weighs-in-on-j-k-rowling-transphobia-backlash/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fphoto-hoda-davaine-dave-benett-153218444.jpg?w%3D683",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-28T22:43:34.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": true,
+      "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-d32999335d"
+      "eventId": "ev-2248a64436"
     }
   ]
 }

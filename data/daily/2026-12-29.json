@@ -1,0 +1,348 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-28T22:52:20.766Z",
+  "timezone": "Asia/Shanghai",
+  "meta": {
+    "totalCollected": 297,
+    "afterFilter": 43,
+    "selected": 6,
+    "domesticSelected": 3,
+    "domesticRatio": 50,
+    "sources": [
+      {
+        "id": "baidu",
+        "name": "百度热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 51,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1238
+      },
+      {
+        "id": "toutiao",
+        "name": "今日头条·热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 50,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 503
+      },
+      {
+        "id": "weibo",
+        "name": "微博热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 643
+      },
+      {
+        "id": "pagesix",
+        "name": "Page Six",
+        "group": "overseas",
+        "ok": true,
+        "count": 9,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 340
+      },
+      {
+        "id": "tmz",
+        "name": "TMZ",
+        "group": "overseas",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 444
+      },
+      {
+        "id": "zhihu",
+        "name": "知乎热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 716
+      },
+      {
+        "id": "bilibili-hot",
+        "name": "B站热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 699
+      },
+      {
+        "id": "hupu",
+        "name": "虎扑热帖",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 648
+      },
+      {
+        "id": "douyin",
+        "name": "抖音热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 658
+      },
+      {
+        "id": "chinanews-society",
+        "name": "中国新闻网·社会",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 755
+      }
+    ],
+    "ai": {
+      "applied": false,
+      "reason": "disabled(no DEEPSEEK_API_KEY)"
+    },
+    "okSources": 10,
+    "totalSources": 10
+  },
+  "mustEat": [
+    "7ac347ea1928634c",
+    "4402db36de105dda",
+    "c91cec4acaee2a4e"
+  ],
+  "sections": {
+    "life": [],
+    "romance": [
+      "c91cec4acaee2a4e"
+    ],
+    "oddity": [
+      "4402db36de105dda"
+    ],
+    "twist": [],
+    "entertainment": [],
+    "overseas": [
+      "541c6364da6eb788",
+      "555cf21b60284efd",
+      "753ba40c79051b4d"
+    ]
+  },
+  "events": [],
+  "items": [
+    {
+      "id": "7ac347ea1928634c",
+      "title": "内地女子挑衅美国大叔“见过这么大商场吗”，大叔淡定回击“这在美国80年代很受欢迎”，女子当场破防",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644959409.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "scene",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-28T22:52:15.755Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": true,
+      "translated": false,
+      "score": 77,
+      "ruleScore": 77,
+      "eventId": "ev-7893b3d4fe"
+    },
+    {
+      "id": "4402db36de105dda",
+      "title": "许艺馨同事那么多竟然没有一个人接受她的咖啡？也不能是集体孤立她吧？",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644938356.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-28T22:52:15.755Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 72,
+      "ruleScore": 72,
+      "eventId": "ev-30a67e5fd4"
+    },
+    {
+      "id": "c91cec4acaee2a4e",
+      "title": "黄轩新剧相亲对象是张雪迎",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E8%BD%A9%E6%96%B0%E5%89%A7%E7%9B%B8%E4%BA%B2%E5%AF%B9%E8%B1%A1%E6%98%AF%E5%BC%A0%E9%9B%AA%E8%BF%8E%23&t=31&band_rank=5&Refer=top",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-28T22:52:15.747Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "weibo"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 71,
+      "ruleScore": 71,
+      "eventId": "ev-e7779fec18"
+    },
+    {
+      "id": "541c6364da6eb788",
+      "title": "TikTok Psychic Allegedly Scams Woman Out of $88K With Promise To Fix Her Marriage",
+      "originalTitle": null,
+      "summary": "Valerie Mitchell -- a Fort Lauderdale-based TikTok psychic -- allegedly conned a woman out of $88K after promising to repair her marriage by cleansing out some bad spirits who were warded off by financial payments.",
+      "url": "https://www.tmz.com/2026/12/28/tiktok-psychic-allegedly-scams-woman-over-marriage/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-28T21:49:36.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 4,
+      "ruleScore": 4,
+      "eventId": "ev-149de260b2"
+    },
+    {
+      "id": "555cf21b60284efd",
+      "title": "Nick Cannon's Baby Mama Bre Tiesi Reveals She's Building 'Dream Home' With Him",
+      "originalTitle": null,
+      "summary": "Nick Cannon's baby mama Bre Tiesi says she is building a \"dream home\" with the entertainer. The \"Raising the Cannons\" star made the revelation on The Viall Files podcast, weeks before the Netflix reality show dropped, bu…",
+      "url": "https://www.tmz.com/2026/12/28/nick-cannon-bre-tiesi-building-dream-home/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-28T21:10:22.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 4,
+      "ruleScore": 4,
+      "eventId": "ev-5a1b8c9c14"
+    },
+    {
+      "id": "753ba40c79051b4d",
+      "title": "‘Harry Potter’ star Kit Harington finally weighs in on J.K. Rowling transphobia backlash",
+      "originalTitle": null,
+      "summary": "The actor is playing celebrity wizard Gilderoy Lockhart in Season 2 of the HBO reboot.",
+      "url": "https://pagesix.com/2026/12/28/entertainment/harry-potter-star-kit-harington-finally-weighs-in-on-j-k-rowling-transphobia-backlash/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fphoto-hoda-davaine-dave-benett-153218444.jpg?w%3D683",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-28T22:43:34.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": true,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-2248a64436"
+    }
+  ]
+}
