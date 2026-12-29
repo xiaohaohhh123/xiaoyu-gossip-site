@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-29T20:18:00.729Z",
+  "timezone": "Asia/Shanghai",
+  "meta": {
+    "totalCollected": 296,
+    "afterFilter": 44,
+    "selected": 6,
+    "domesticSelected": 3,
+    "domesticRatio": 50,
+    "sources": [
+      {
+        "id": "baidu",
+        "name": "百度热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 51,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1565
+      },
+      {
+        "id": "toutiao",
+        "name": "今日头条·热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 50,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 824
+      },
+      {
+        "id": "weibo",
+        "name": "微博热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 28,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 678
+      },
+      {
+        "id": "pagesix",
+        "name": "Page Six",
+        "group": "overseas",
+        "ok": true,
+        "count": 10,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 462
+      },
+      {
+        "id": "tmz",
+        "name": "TMZ",
+        "group": "overseas",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 606
+      },
+      {
+        "id": "zhihu",
+        "name": "知乎热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 833
+      },
+      {
+        "id": "bilibili-hot",
+        "name": "B站热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 880
+      },
+      {
+        "id": "hupu",
+        "name": "虎扑热帖",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 865
+      },
+      {
+        "id": "douyin",
+        "name": "抖音热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 880
+      },
+      {
+        "id": "chinanews-society",
+        "name": "中国新闻网·社会",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1332
+      }
+    ],
+    "ai": {
+      "applied": false,
+      "reason": "disabled(no DEEPSEEK_API_KEY)"
+    },
+    "okSources": 10,
+    "totalSources": 10
+  },
+  "mustEat": [
+    "390a745398204cbd",
+    "1699cbe38f9240a7",
+    "59c27877f11771bf"
+  ],
+  "sections": {
+    "life": [],
+    "romance": [],
+    "oddity": [
+      "1699cbe38f9240a7"
+    ],
+    "twist": [],
+    "entertainment": [],
+    "overseas": [
+      "555be5da02cbd0e7",
+      "09a1e2741ffde3b7",
+      "980e2df9cc4502b2"
+    ]
+  },
+  "events": [],
+  "items": [
+    {
+      "id": "390a745398204cbd",
+      "title": "以前我觉得红果短剧有些剧情离谱，但现在我觉得红果短剧还是拍得多少有点保守了！",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/644951361.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-29T20:17:55.284Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 72,
+      "ruleScore": 72,
+      "eventId": "ev-75e0483be9"
+    },
+    {
+      "id": "1699cbe38f9240a7",
+      "title": "美国对外动武的借口有多离谱",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%96%E5%8A%A8%E6%AD%A6%E7%9A%84%E5%80%9F%E5%8F%A3%E6%9C%89%E5%A4%9A%E7%A6%BB%E8%B0%B1&sa=fyb_news",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-29T20:17:55.950Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 67,
+      "ruleScore": 67,
+      "eventId": "ev-f03821c3da"
+    },
+    {
+      "id": "59c27877f11771bf",
+      "title": "贵州茅台释放了一个罕见信号",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E8%B4%B5%E5%B7%9E%E8%8C%85%E5%8F%B0%E9%87%8A%E6%94%BE%E4%BA%86%E4%B8%80%E4%B8%AA%E7%BD%95%E8%A7%81%E4%BF%A1%E5%8F%B7&sa=fyb_news",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-29T20:17:55.950Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-65ea5a7a5d"
+    },
+    {
+      "id": "555be5da02cbd0e7",
+      "title": "'Baywatch' Alum Traci Bingham Joins OnlyFans at 58",
+      "originalTitle": null,
+      "summary": "Traci Bingham is leaving the beach and diving into a new career ... the former \"Baywatch\" star is taking her talents to OnlyFans, and she's ready to give her longtime fans a more personal look at her life.",
+      "url": "https://www.tmz.com/2026/12/29/baywatch-traci-bingham-onlyfans/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-29T18:05:57.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 7,
+      "ruleScore": 7,
+      "eventId": "ev-79e4909663"
+    },
+    {
+      "id": "09a1e2741ffde3b7",
+      "title": "Elizabeth Holmes' Bid to Overturn Conviction Still Alive",
+      "originalTitle": null,
+      "summary": "The judge in the Elizabeth Holmes' case had a courtroom visitor today -- Holmes' baby daddy Billy Evans -- and he watched as her lawyers set the stage for what could be a monumental appeal to overturn her conviction.",
+      "url": "https://www.tmz.com/2026/12/29/elizabeth-holmes-can-challenge-theranos-fraud-conviction/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-29T19:34:11.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 4,
+      "ruleScore": 4,
+      "eventId": "ev-7a382d1eb2"
+    },
+    {
+      "id": "980e2df9cc4502b2",
+      "title": "Zac Brown’s ex-wife Kelly Yazdi described his ‘very scary’ behavior amid ugly divorce: ‘Extremely distressed’",
+      "originalTitle": null,
+      "summary": "\"I was scared. I was so scared,\" she repeated. \"I was extremely distressed.\"",
+      "url": "https://pagesix.com/2026/12/29/celebrity-news/zac-browns-ex-wife-kelly-yazdi-described-his-very-scary-behavior-amid-ugly-divorce/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fzac-brown-kelly-yazdi-keith-153250019_67be54.jpg",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-29T20:17:23.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-ccc1f6af89"
+    }
+  ]
+}
