@@ -1,13 +1,13 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-28T22:52:20.766Z",
+  "generatedAt": "2026-12-29T04:46:21.089Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 297,
-    "afterFilter": 43,
-    "selected": 6,
-    "domesticSelected": 3,
-    "domesticRatio": 50,
+    "totalCollected": 299,
+    "afterFilter": 47,
+    "selected": 9,
+    "domesticSelected": 6,
+    "domesticRatio": 67,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1238
+        "ms": 1474
       },
       {
         "id": "toutiao",
@@ -27,27 +27,27 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 503
+        "ms": 1370
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 643
+        "ms": 1085
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 9,
+        "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 340
+        "ms": 838
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 444
+        "ms": 955
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 716
+        "ms": 1097
       },
       {
         "id": "bilibili-hot",
@@ -77,7 +77,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 699
+        "ms": 1086
       },
       {
         "id": "hupu",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 648
+        "ms": 1095
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 658
+        "ms": 1078
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 755
+        "ms": 1594
       }
     ],
     "ai": {
@@ -119,26 +119,61 @@
   },
   "mustEat": [
     "7ac347ea1928634c",
-    "4402db36de105dda",
-    "c91cec4acaee2a4e"
+    "9b71a8448bf22d7f",
+    "8091f41e8bd8b433"
   ],
   "sections": {
-    "life": [],
+    "life": [
+      "546b100ef21a2027"
+    ],
     "romance": [
-      "c91cec4acaee2a4e"
+      "9b71a8448bf22d7f"
     ],
     "oddity": [
-      "4402db36de105dda"
+      "fe98ac266185dfb0"
     ],
     "twist": [],
     "entertainment": [],
     "overseas": [
-      "541c6364da6eb788",
-      "555cf21b60284efd",
-      "753ba40c79051b4d"
+      "13c5d8a522f83f8a",
+      "648c63000e0c791e",
+      "66ff8bfd167ef66e"
     ]
   },
-  "events": [],
+  "events": [
+    {
+      "id": "ev-f6743f794b",
+      "title": "男子厕所剁雪被邻居误以为分尸",
+      "sources": [
+        "toutiao",
+        "baidu"
+      ],
+      "fact": {
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准",
+        "mediaCount": 0,
+        "platformCount": 2
+      },
+      "timeline": [
+        {
+          "at": "2026-12-29T04:46:14.125Z",
+          "title": "男子厕所剁雪被邻居误以为分尸",
+          "source": "今日头条·热榜",
+          "url": "https://www.toutiao.com/trending/7724296849226629642/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724296849226629642%22%2C%22hot_board_impr_id%22%3A%2220261229124613F347176D28904C14384C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%94%B7%E5%AD%90%E5%8E%95%E6%89%80%E5%89%81%E9%9B%AA%E8%A2%AB%E9%82%BB%E5%B1%85%E8%AF%AF%E4%BB%A5%E4%B8%BA%E5%88%86%E5%B0%B8%22%7D&rank=&style_id=40132&topic_id=7724296849226629642",
+          "kind": "platform"
+        },
+        {
+          "at": "2026-12-29T04:46:14.193Z",
+          "title": "男子厕所剁雪被邻居误以为分尸",
+          "source": "百度热搜",
+          "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E5%8E%95%E6%89%80%E5%89%81%E9%9B%AA%E8%A2%AB%E9%82%BB%E5%B1%85%E8%AF%AF%E4%BB%A5%E4%B8%BA%E5%88%86%E5%B0%B8&sa=fyb_news",
+          "kind": "platform"
+        }
+      ],
+      "itemId": "1ab3d5fde15b43d2"
+    }
+  ],
   "items": [
     {
       "id": "7ac347ea1928634c",
@@ -150,7 +185,7 @@
       "category": "oddity",
       "topicClass": "scene",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-28T22:52:15.755Z",
+      "publishedAt": "2026-12-29T04:46:13.857Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -175,16 +210,16 @@
       "eventId": "ev-7893b3d4fe"
     },
     {
-      "id": "4402db36de105dda",
-      "title": "许艺馨同事那么多竟然没有一个人接受她的咖啡？也不能是集体孤立她吧？",
+      "id": "9b71a8448bf22d7f",
+      "title": "和对象提做婚检被分手",
       "originalTitle": null,
       "summary": "",
-      "url": "https://bbs.hupu.com/644938356.html",
+      "url": "https://bbs.hupu.com/644987515.html",
       "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
+      "category": "romance",
+      "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-28T22:52:15.755Z",
+      "publishedAt": "2026-12-29T04:46:13.857Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -204,21 +239,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 72,
-      "ruleScore": 72,
-      "eventId": "ev-30a67e5fd4"
+      "score": 73,
+      "ruleScore": 73,
+      "eventId": "ev-292aeb5cf0"
     },
     {
-      "id": "c91cec4acaee2a4e",
-      "title": "黄轩新剧相亲对象是张雪迎",
+      "id": "8091f41e8bd8b433",
+      "title": "婆婆指责产后抑郁儿媳抢孙子",
       "originalTitle": null,
       "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E8%BD%A9%E6%96%B0%E5%89%A7%E7%9B%B8%E4%BA%B2%E5%AF%B9%E8%B1%A1%E6%98%AF%E5%BC%A0%E9%9B%AA%E8%BF%8E%23&t=31&band_rank=5&Refer=top",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A9%86%E5%A9%86%E6%8C%87%E8%B4%A3%E4%BA%A7%E5%90%8E%E6%8A%91%E9%83%81%E5%84%BF%E5%AA%B3%E6%8A%A2%E5%AD%99%E5%AD%90%23&t=31&band_rank=6&Refer=top",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-28T22:52:15.747Z",
+      "publishedAt": "2026-12-29T04:46:13.841Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "weibo",
@@ -240,19 +275,122 @@
       "translated": false,
       "score": 71,
       "ruleScore": 71,
-      "eventId": "ev-e7779fec18"
+      "eventId": "ev-15f8117917"
     },
     {
-      "id": "541c6364da6eb788",
-      "title": "TikTok Psychic Allegedly Scams Woman Out of $88K With Promise To Fix Her Marriage",
+      "id": "546b100ef21a2027",
+      "title": "男子厕所剁雪被邻居误以为分尸",
       "originalTitle": null,
-      "summary": "Valerie Mitchell -- a Fort Lauderdale-based TikTok psychic -- allegedly conned a woman out of $88K after promising to repair her marriage by cleansing out some bad spirits who were warded off by financial payments.",
-      "url": "https://www.tmz.com/2026/12/28/tiktok-psychic-allegedly-scams-woman-over-marriage/",
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E5%8E%95%E6%89%80%E5%89%81%E9%9B%AA%E8%A2%AB%E9%82%BB%E5%B1%85%E8%AF%AF%E4%BB%A5%E4%B8%BA%E5%88%86%E5%B0%B8&sa=fyb_news",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-29T04:46:14.193Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 2,
+        "platformSources": [
+          "toutiao",
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 64,
+      "ruleScore": 64,
+      "eventId": "ev-f6743f794b"
+    },
+    {
+      "id": "fe98ac266185dfb0",
+      "title": "学者：美古短期不会爆发大规模冲突",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7724574442260532790/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724574442260532790%22%2C%22hot_board_impr_id%22%3A%2220261229124613F347176D28904C14384C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%AD%A6%E8%80%85%EF%BC%9A%E7%BE%8E%E5%8F%A4%E7%9F%AD%E6%9C%9F%E4%B8%8D%E4%BC%9A%E7%88%86%E5%8F%91%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%86%B2%E7%AA%81%22%7D&rank=&style_id=40132&topic_id=7724574442260532790",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/839186774db543c18274ba7efa216bc0~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1801094400&x-signature=ODXImbwbb1ltbK0WEMIg84LqSMU%3D",
+      "category": "oddity",
+      "topicClass": "scene",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-29T04:46:14.125Z",
+      "timeBasis": "fetch",
+      "heat": 1367278,
+      "sourceId": "toutiao",
+      "sourceName": "今日头条·热榜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.toutiao.com/",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "toutiao"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 59,
+      "ruleScore": 59,
+      "eventId": "ev-60d2560a3e"
+    },
+    {
+      "id": "13c5d8a522f83f8a",
+      "title": "蓝脸的小妈妈承认在他的门廊上大便",
+      "originalTitle": "Blueface's Baby Mama Admits to Pooping on His Porch",
+      "summary": "蓝脸让索蒂亚娜在舞池上大便……但他的宝贝妈妈似乎决定在他的门廊上大便。这是交易...",
+      "url": "https://www.tmz.com/2026/12/28/bluefaces-baby-mama-nevaeh-says-she-pooped-on-his-porch/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-28T21:49:36.000Z",
+      "publishedAt": "2026-12-29T02:15:49.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": true,
+      "translated": true,
+      "score": 7,
+      "ruleScore": 7,
+      "eventId": "ev-bbdf4987df"
+    },
+    {
+      "id": "648c63000e0c791e",
+      "title": "看看明星们是如何度过假期的！",
+      "originalTitle": "See How Celebs Spent Their Holidays!",
+      "summary": "提供一些节日魔法......好莱坞正在揭开其节日亮点，让我们体验所有快乐的时刻！配套睡衣风靡一时......",
+      "url": "https://www.tmz.com/2026/12/28/celebrity-holidays/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-28T23:33:52.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -271,56 +409,22 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": false,
-      "score": 4,
-      "ruleScore": 4,
-      "eventId": "ev-149de260b2"
+      "translated": true,
+      "score": 3,
+      "ruleScore": 3,
+      "eventId": "ev-886118ffc3"
     },
     {
-      "id": "555cf21b60284efd",
-      "title": "Nick Cannon's Baby Mama Bre Tiesi Reveals She's Building 'Dream Home' With Him",
-      "originalTitle": null,
-      "summary": "Nick Cannon's baby mama Bre Tiesi says she is building a \"dream home\" with the entertainer. The \"Raising the Cannons\" star made the revelation on The Viall Files podcast, weeks before the Netflix reality show dropped, bu…",
-      "url": "https://www.tmz.com/2026/12/28/nick-cannon-bre-tiesi-building-dream-home/",
-      "image": "",
+      "id": "66ff8bfd167ef66e",
+      "title": "海顿·潘妮蒂尔的父母对已故女儿价值 600 万美元的遗产采取了新的法律行动",
+      "originalTitle": "Hayden Panettiere’s parents make new legal move in late daughter’s $6M estate",
+      "summary": "这位《纳什维尔》校友留下了价值 620 万美元的遗产。",
+      "url": "https://pagesix.com/2026/12/28/celebrity-news/hayden-panettieres-parents-make-new-legal-move-in-late-daughters-6m-estate/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F2009-sydney-australia-hayden-visiting-153226035.jpg?w%3D1024",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-28T21:10:22.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "tmz",
-      "sourceName": "TMZ",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://www.tmz.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "tmz.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 4,
-      "ruleScore": 4,
-      "eventId": "ev-5a1b8c9c14"
-    },
-    {
-      "id": "753ba40c79051b4d",
-      "title": "‘Harry Potter’ star Kit Harington finally weighs in on J.K. Rowling transphobia backlash",
-      "originalTitle": null,
-      "summary": "The actor is playing celebrity wizard Gilderoy Lockhart in Season 2 of the HBO reboot.",
-      "url": "https://pagesix.com/2026/12/28/entertainment/harry-potter-star-kit-harington-finally-weighs-in-on-j-k-rowling-transphobia-backlash/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fphoto-hoda-davaine-dave-benett-153218444.jpg?w%3D683",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-28T22:43:34.000Z",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-29T02:26:48.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -338,11 +442,46 @@
         "label": "单源爆料",
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
-      "reversal": true,
-      "translated": false,
+      "reversal": false,
+      "translated": true,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-2248a64436"
+      "eventId": "ev-eb00ab1e15"
+    },
+    {
+      "id": "1ab3d5fde15b43d2",
+      "title": "男子厕所剁雪被邻居误以为分尸",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://www.toutiao.com/trending/7724296849226629642/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724296849226629642%22%2C%22hot_board_impr_id%22%3A%2220261229124613F347176D28904C14384C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%94%B7%E5%AD%90%E5%8E%95%E6%89%80%E5%89%81%E9%9B%AA%E8%A2%AB%E9%82%BB%E5%B1%85%E8%AF%AF%E4%BB%A5%E4%B8%BA%E5%88%86%E5%B0%B8%22%7D&rank=&style_id=40132&topic_id=7724296849226629642",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/597f6910f7654f10b6b9cd3ac2bd2a93~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1801094400&x-signature=TM1dRU%2FviTF%2BJEJHebpTwZK%2Bi3s%3D",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-29T04:46:14.125Z",
+      "timeBasis": "fetch",
+      "heat": 45278051,
+      "sourceId": "toutiao",
+      "sourceName": "今日头条·热榜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.toutiao.com/",
+      "fact": {
+        "platformCount": 2,
+        "platformSources": [
+          "toutiao",
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 64,
+      "ruleScore": 64,
+      "eventId": "ev-f6743f794b"
     }
   ]
 }
