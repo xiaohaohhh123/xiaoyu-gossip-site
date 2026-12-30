@@ -1,23 +1,23 @@
 {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-29T20:18:00.729Z",
+  "generatedAt": "2026-12-30T03:35:16.792Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 296,
-    "afterFilter": 44,
-    "selected": 6,
-    "domesticSelected": 3,
-    "domesticRatio": 50,
+    "totalCollected": 292,
+    "afterFilter": 43,
+    "selected": 8,
+    "domesticSelected": 5,
+    "domesticRatio": 63,
     "sources": [
       {
         "id": "baidu",
         "name": "百度热搜",
         "group": "cn",
         "ok": true,
-        "count": 51,
+        "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 1565
+        "ms": 1397
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 824
+        "ms": 481
       },
       {
         "id": "weibo",
@@ -37,7 +37,7 @@
         "count": 28,
         "error": null,
         "httpStatus": 200,
-        "ms": 678
+        "ms": 546
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 462
+        "ms": 316
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 606
+        "ms": 433
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 833
+        "ms": 662
       },
       {
         "id": "bilibili-hot",
@@ -77,7 +77,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 880
+        "ms": 628
       },
       {
         "id": "hupu",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 865
+        "ms": 702
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 880
+        "ms": 826
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1332
+        "ms": 765
       }
     ],
     "ai": {
@@ -118,47 +118,50 @@
     "totalSources": 10
   },
   "mustEat": [
-    "390a745398204cbd",
-    "1699cbe38f9240a7",
-    "59c27877f11771bf"
+    "29d430054fe7ee7a",
+    "e5499b5b8cfe02c1",
+    "58a462f063a62a30"
   ],
   "sections": {
     "life": [],
     "romance": [],
     "oddity": [
-      "1699cbe38f9240a7"
+      "e5499b5b8cfe02c1"
     ],
     "twist": [],
-    "entertainment": [],
+    "entertainment": [
+      "f3af1465153821ed",
+      "12bf9fef61dd49d7"
+    ],
     "overseas": [
-      "555be5da02cbd0e7",
-      "09a1e2741ffde3b7",
-      "980e2df9cc4502b2"
+      "ddc3e5048697d37e",
+      "20093ca1babafe9f",
+      "28a950d9df478056"
     ]
   },
   "events": [],
   "items": [
     {
-      "id": "390a745398204cbd",
-      "title": "以前我觉得红果短剧有些剧情离谱，但现在我觉得红果短剧还是拍得多少有点保守了！",
+      "id": "29d430054fe7ee7a",
+      "title": "美顺和婆婆好暖心的相处",
       "originalTitle": null,
       "summary": "",
-      "url": "https://bbs.hupu.com/644951361.html",
+      "url": "https://www.douyin.com/hot/2843706",
       "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
+      "category": "romance",
+      "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-29T20:17:55.284Z",
+      "publishedAt": "2026-12-30T03:35:10.688Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
+      "sourceId": "douyin",
+      "sourceName": "抖音热搜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "sourceHomepage": "https://www.douyin.com/hot",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "hupu"
+          "douyin"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -168,31 +171,31 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 72,
-      "ruleScore": 72,
-      "eventId": "ev-75e0483be9"
+      "score": 68,
+      "ruleScore": 68,
+      "eventId": "ev-890b34b3af"
     },
     {
-      "id": "1699cbe38f9240a7",
-      "title": "美国对外动武的借口有多离谱",
+      "id": "e5499b5b8cfe02c1",
+      "title": "中国代表当场驳斥美方造谣抹黑",
       "originalTitle": null,
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%96%E5%8A%A8%E6%AD%A6%E7%9A%84%E5%80%9F%E5%8F%A3%E6%9C%89%E5%A4%9A%E7%A6%BB%E8%B0%B1&sa=fyb_news",
-      "image": "",
+      "url": "https://www.toutiao.com/trending/7724779309121995290/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724779309121995290%22%2C%22hot_board_impr_id%22%3A%2220261230113510E0C470C6D9042DAD04A9%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BD%E4%BB%A3%E8%A1%A8%E5%BD%93%E5%9C%BA%E9%A9%B3%E6%96%A5%E7%BE%8E%E6%96%B9%E9%80%A0%E8%B0%A3%E6%8A%B9%E9%BB%91%22%7D&rank=&style_id=40132&topic_id=7724779309121995290",
+      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/828129085a2a4970bd4e02e4582ee692~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1801180800&x-signature=hnxy%2FJETceBeJ3l6uH3QxCXdwSU%3D",
       "category": "oddity",
-      "topicClass": "oddity",
+      "topicClass": "scene",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-29T20:17:55.950Z",
+      "publishedAt": "2026-12-30T03:35:10.333Z",
       "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
+      "heat": 2552026,
+      "sourceId": "toutiao",
+      "sourceName": "今日头条·热榜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "sourceHomepage": "https://www.toutiao.com/",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "baidu"
+          "toutiao"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -204,19 +207,19 @@
       "translated": false,
       "score": 67,
       "ruleScore": 67,
-      "eventId": "ev-f03821c3da"
+      "eventId": "ev-06108ef62b"
     },
     {
-      "id": "59c27877f11771bf",
-      "title": "贵州茅台释放了一个罕见信号",
+      "id": "58a462f063a62a30",
+      "title": "英法罕见不支持美国",
       "originalTitle": null,
       "summary": "",
-      "url": "https://m.baidu.com/s?word=%E8%B4%B5%E5%B7%9E%E8%8C%85%E5%8F%B0%E9%87%8A%E6%94%BE%E4%BA%86%E4%B8%80%E4%B8%AA%E7%BD%95%E8%A7%81%E4%BF%A1%E5%8F%B7&sa=fyb_news",
+      "url": "https://m.baidu.com/s?word=%E8%8B%B1%E6%B3%95%E7%BD%95%E8%A7%81%E4%B8%8D%E6%94%AF%E6%8C%81%E7%BE%8E%E5%9B%BD&sa=fyb_news",
       "image": "",
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-29T20:17:55.950Z",
+      "publishedAt": "2026-12-30T03:35:11.212Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "baidu",
@@ -238,19 +241,87 @@
       "translated": false,
       "score": 63,
       "ruleScore": 63,
-      "eventId": "ev-65ea5a7a5d"
+      "eventId": "ev-86775b4df5"
     },
     {
-      "id": "555be5da02cbd0e7",
-      "title": "'Baywatch' Alum Traci Bingham Joins OnlyFans at 58",
+      "id": "f3af1465153821ed",
+      "title": "金晨事件风波升级，王楚然被牵连，海底捞官方沦陷，客服也发声了",
       "originalTitle": null,
-      "summary": "Traci Bingham is leaving the beach and diving into a new career ... the former \"Baywatch\" star is taking her talents to OnlyFans, and she's ready to give her longtime fans a more personal look at her life.",
-      "url": "https://www.tmz.com/2026/12/29/baywatch-traci-bingham-onlyfans/",
+      "summary": "金晨这回大概没想到，一盘午餐肉能把事情闹这么大。\n 2026年12月24日是平安夜，那天晚上她开了一场直播，边涮火锅边跟网友聊天。\n 她在直播里解释了自己怎么会去录《现在就出发4》。\n 吃着吃着，她端起一盘午餐肉看了看。\n “这午餐肉怎么这么像假的呢，白白的。”\n \n \n 第二天，“金晨 午餐肉怎么这么像假的”上了热搜。\n 金晨说的是“像假的”，到了海底捞的评论区，问的已经是“是不是假的”了。\n 卖火锅的海底捞被网友堵在评论区追问，参加过同一档综艺的王楚然被拉进各种猜测。\n 一份号称来自圈内的群聊截图，又把金晨的“态度问题”翻了出来。\n 网上有人干脆给她扣了顶“人品差”的帽子。",
+      "url": "https://bbs.hupu.com/645000654.html",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-30T03:35:10.562Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 53,
+      "ruleScore": 53,
+      "eventId": "ev-8a1826e50b"
+    },
+    {
+      "id": "12bf9fef61dd49d7",
+      "title": "山西祁县举办油画写生展 91幅作品展现古城秋韵",
+      "originalTitle": null,
+      "summary": "中新网晋中12月30日电 (高雨晴 郭坚)“2026秋季白羽平工作室山西写生作品·祁县展”29日在山西晋中祁县王维美术馆开幕，集中展出45位画家创作的91幅作品，展现古城秋韵与晋地山河之美。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757004.shtml",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-30T01:27:08.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 39,
+      "ruleScore": 39,
+      "eventId": "ev-1e22f4ddb5"
+    },
+    {
+      "id": "ddc3e5048697d37e",
+      "title": "Keke Palmer VS. Ivana Knoll - Snow Babes Edition",
+      "originalTitle": "Keke Palmer vs. Ivana Knoll -- Snow Babes Edition",
+      "summary": "“为你页面”上堆满了下雪天和冬日辣妹……好好看看Keke Palmer和Ivana Knoll在山顶滴水中拉起的，谁是你最​​喜欢的雪宝贝？！",
+      "url": "https://www.tmz.com/2026/12/29/keke-palmer-vs-ivana-knoll-snow-babes/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-29T18:05:57.000Z",
+      "publishedAt": "2026-12-30T01:00:25.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -269,22 +340,22 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": false,
-      "score": 7,
-      "ruleScore": 7,
-      "eventId": "ev-79e4909663"
+      "translated": true,
+      "score": 5,
+      "ruleScore": 5,
+      "eventId": "ev-17a1381ece"
     },
     {
-      "id": "09a1e2741ffde3b7",
-      "title": "Elizabeth Holmes' Bid to Overturn Conviction Still Alive",
-      "originalTitle": null,
-      "summary": "The judge in the Elizabeth Holmes' case had a courtroom visitor today -- Holmes' baby daddy Billy Evans -- and he watched as her lawyers set the stage for what could be a monumental appeal to overturn her conviction.",
-      "url": "https://www.tmz.com/2026/12/29/elizabeth-holmes-can-challenge-theranos-fraud-conviction/",
+      "id": "20093ca1babafe9f",
+      "title": "Tristan Schukraft 的 MISTR：回击对 PrEP 计划的批评",
+      "originalTitle": "Tristan Schukraft’s MISTR: Fires Back at Criticism of PrEP Program",
+      "summary": "特里斯坦·舒克拉夫特（Tristan Schukraft）是一位远程医疗大亨，他还拥有洛杉矶 The Abbey 等受欢迎的俱乐部，他被指控使用艾滋病药物来发财……但他的公司对这种仇恨进行了反击。",
+      "url": "https://www.tmz.com/2026/12/29/tristan-schukraft-company-denies-him-exploiting-laws-to-profit-from-prep/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-29T19:34:11.000Z",
+      "publishedAt": "2026-12-30T02:38:03.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -303,22 +374,22 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": false,
+      "translated": true,
       "score": 4,
       "ruleScore": 4,
-      "eventId": "ev-7a382d1eb2"
+      "eventId": "ev-72ad33e82f"
     },
     {
-      "id": "980e2df9cc4502b2",
-      "title": "Zac Brown’s ex-wife Kelly Yazdi described his ‘very scary’ behavior amid ugly divorce: ‘Extremely distressed’",
-      "originalTitle": null,
-      "summary": "\"I was scared. I was so scared,\" she repeated. \"I was extremely distressed.\"",
-      "url": "https://pagesix.com/2026/12/29/celebrity-news/zac-browns-ex-wife-kelly-yazdi-described-his-very-scary-behavior-amid-ugly-divorce/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fzac-brown-kelly-yazdi-keith-153250019_67be54.jpg",
+      "id": "28a950d9df478056",
+      "title": "53 岁的海蒂·克拉姆在度假时在泳池里跳舞时摇动丁字裤：“超级名模！”",
+      "originalTitle": "Heidi Klum, 53, rocks thong while dancing in a pool on holiday getaway: ‘Supermodel!’",
+      "summary": "克鲁姆此前曾与丈夫汤姆·考利茨度过了一个浪漫的约会之夜。",
+      "url": "https://pagesix.com/2026/12/29/celebrity-news/heidi-klum-dances-in-pool-during-holiday-getaway/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-p-dhihkyerx8t-153292027.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-29T20:17:23.000Z",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-30T02:59:57.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -337,10 +408,10 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": false,
+      "translated": true,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-ccc1f6af89"
+      "eventId": "ev-0a090a54e8"
     }
   ]
 }
