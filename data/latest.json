@@ -1,23 +1,23 @@
 {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T03:35:16.792Z",
+  "generatedAt": "2026-12-30T12:06:29.211Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 292,
-    "afterFilter": 43,
-    "selected": 8,
-    "domesticSelected": 5,
-    "domesticRatio": 63,
+    "totalCollected": 295,
+    "afterFilter": 47,
+    "selected": 7,
+    "domesticSelected": 4,
+    "domesticRatio": 57,
     "sources": [
       {
         "id": "baidu",
         "name": "百度热搜",
         "group": "cn",
         "ok": true,
-        "count": 50,
+        "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1397
+        "ms": 1556
       },
       {
         "id": "toutiao",
@@ -27,17 +27,17 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 481
+        "ms": 793
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 28,
+        "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 546
+        "ms": 694
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 316
+        "ms": 517
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 433
+        "ms": 618
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 662
+        "ms": 785
       },
       {
         "id": "bilibili-hot",
@@ -77,7 +77,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 628
+        "ms": 801
       },
       {
         "id": "hupu",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 702
+        "ms": 833
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 826
+        "ms": 806
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 765
+        "ms": 1291
       }
     ],
     "ai": {
@@ -118,142 +118,41 @@
     "totalSources": 10
   },
   "mustEat": [
-    "29d430054fe7ee7a",
-    "e5499b5b8cfe02c1",
-    "58a462f063a62a30"
+    "390a745398204cbd",
+    "63e974ebb42ac6e2",
+    "fc1ddae9f54aa959"
   ],
   "sections": {
     "life": [],
-    "romance": [],
+    "romance": [
+      "fc1ddae9f54aa959"
+    ],
     "oddity": [
-      "e5499b5b8cfe02c1"
+      "63e974ebb42ac6e2"
     ],
     "twist": [],
     "entertainment": [
-      "f3af1465153821ed",
-      "12bf9fef61dd49d7"
+      "170a4adc2ef45ab5"
     ],
     "overseas": [
-      "ddc3e5048697d37e",
-      "20093ca1babafe9f",
-      "28a950d9df478056"
+      "6a72ef8ddb30a800",
+      "a44c33f1850c2058",
+      "a41cefd6682932ea"
     ]
   },
   "events": [],
   "items": [
     {
-      "id": "29d430054fe7ee7a",
-      "title": "美顺和婆婆好暖心的相处",
+      "id": "390a745398204cbd",
+      "title": "以前我觉得红果短剧有些剧情离谱，但现在我觉得红果短剧还是拍得多少有点保守了！",
       "originalTitle": null,
       "summary": "",
-      "url": "https://www.douyin.com/hot/2843706",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-30T03:35:10.688Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "douyin",
-      "sourceName": "抖音热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.douyin.com/hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "douyin"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 68,
-      "ruleScore": 68,
-      "eventId": "ev-890b34b3af"
-    },
-    {
-      "id": "e5499b5b8cfe02c1",
-      "title": "中国代表当场驳斥美方造谣抹黑",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://www.toutiao.com/trending/7724779309121995290/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724779309121995290%22%2C%22hot_board_impr_id%22%3A%2220261230113510E0C470C6D9042DAD04A9%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BD%E4%BB%A3%E8%A1%A8%E5%BD%93%E5%9C%BA%E9%A9%B3%E6%96%A5%E7%BE%8E%E6%96%B9%E9%80%A0%E8%B0%A3%E6%8A%B9%E9%BB%91%22%7D&rank=&style_id=40132&topic_id=7724779309121995290",
-      "image": "https://p3-sign.toutiaoimg.com/tos-cn-i-qvj2lq49k0/828129085a2a4970bd4e02e4582ee692~tplv-tt-shrink:960:540.jpeg?_iz=30575&from=sign_default&lk3s=8d617dac&x-expires=1801180800&x-signature=hnxy%2FJETceBeJ3l6uH3QxCXdwSU%3D",
-      "category": "oddity",
-      "topicClass": "scene",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-30T03:35:10.333Z",
-      "timeBasis": "fetch",
-      "heat": 2552026,
-      "sourceId": "toutiao",
-      "sourceName": "今日头条·热榜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.toutiao.com/",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "toutiao"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 67,
-      "ruleScore": 67,
-      "eventId": "ev-06108ef62b"
-    },
-    {
-      "id": "58a462f063a62a30",
-      "title": "英法罕见不支持美国",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E8%8B%B1%E6%B3%95%E7%BD%95%E8%A7%81%E4%B8%8D%E6%94%AF%E6%8C%81%E7%BE%8E%E5%9B%BD&sa=fyb_news",
+      "url": "https://bbs.hupu.com/644951361.html",
       "image": "",
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-30T03:35:11.212Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "baidu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 63,
-      "ruleScore": 63,
-      "eventId": "ev-86775b4df5"
-    },
-    {
-      "id": "f3af1465153821ed",
-      "title": "金晨事件风波升级，王楚然被牵连，海底捞官方沦陷，客服也发声了",
-      "originalTitle": null,
-      "summary": "金晨这回大概没想到，一盘午餐肉能把事情闹这么大。\n 2026年12月24日是平安夜，那天晚上她开了一场直播，边涮火锅边跟网友聊天。\n 她在直播里解释了自己怎么会去录《现在就出发4》。\n 吃着吃着，她端起一盘午餐肉看了看。\n “这午餐肉怎么这么像假的呢，白白的。”\n \n \n 第二天，“金晨 午餐肉怎么这么像假的”上了热搜。\n 金晨说的是“像假的”，到了海底捞的评论区，问的已经是“是不是假的”了。\n 卖火锅的海底捞被网友堵在评论区追问，参加过同一档综艺的王楚然被拉进各种猜测。\n 一份号称来自圈内的群聊截图，又把金晨的“态度问题”翻了出来。\n 网上有人干脆给她扣了顶“人品差”的帽子。",
-      "url": "https://bbs.hupu.com/645000654.html",
-      "image": "",
-      "category": "entertainment",
-      "topicClass": "entertainment",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-30T03:35:10.562Z",
+      "publishedAt": "2026-12-30T12:06:22.440Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -273,21 +172,89 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 53,
-      "ruleScore": 53,
-      "eventId": "ev-8a1826e50b"
+      "score": 72,
+      "ruleScore": 72,
+      "eventId": "ev-75e0483be9"
     },
     {
-      "id": "12bf9fef61dd49d7",
-      "title": "山西祁县举办油画写生展 91幅作品展现古城秋韵",
+      "id": "63e974ebb42ac6e2",
+      "title": "严禁使用乒乓球拍XX。。果然每个离谱的规定都有离谱的原因。某些群体名不虚传！",
       "originalTitle": null,
-      "summary": "中新网晋中12月30日电 (高雨晴 郭坚)“2026秋季白羽平工作室山西写生作品·祁县展”29日在山西晋中祁县王维美术馆开幕，集中展出45位画家创作的91幅作品，展现古城秋韵与晋地山河之美。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757004.shtml",
+      "summary": "",
+      "url": "https://bbs.hupu.com/645012496.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-30T12:06:22.440Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 72,
+      "ruleScore": 72,
+      "eventId": "ev-c15579ede1"
+    },
+    {
+      "id": "fc1ddae9f54aa959",
+      "title": "妈妈每月给女儿3000不催婚",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%E5%A6%88%E5%A6%88%E6%AF%8F%E6%9C%88%E7%BB%99%E5%A5%B3%E5%84%BF3000%E4%B8%8D%E5%82%AC%E5%A9%9A&t=31&band_rank=13&Refer=top",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-30T12:06:22.297Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "weibo"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 71,
+      "ruleScore": 71,
+      "eventId": "ev-d172d63d2b"
+    },
+    {
+      "id": "170a4adc2ef45ab5",
+      "title": "演唱会票根、来沪车票变“优惠券” 上海浦东商圈迎跨年消费热潮",
+      "originalTitle": null,
+      "summary": "中新网上海12月30日电 (记者 李姝徵)看完跨年演唱会，凭票根可在周边商场享受消费优惠；搭乘飞机、火车来沪迎新，手中的机票、车票也能派上用场。随着2027年元旦临近，上海浦东世博前滩商圈借力“票根经济”，将演出、旅游客流引向餐饮、购物等消费场景。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757465.shtml",
       "image": "",
       "category": "entertainment",
       "topicClass": "entertainment",
       "contentLevel": "story",
-      "publishedAt": "2026-12-30T01:27:08.000Z",
+      "publishedAt": "2026-12-30T11:51:49.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "chinanews-society",
@@ -307,21 +274,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 39,
-      "ruleScore": 39,
-      "eventId": "ev-1e22f4ddb5"
+      "score": 42,
+      "ruleScore": 42,
+      "eventId": "ev-7dbadcca4e"
     },
     {
-      "id": "ddc3e5048697d37e",
-      "title": "Keke Palmer VS. Ivana Knoll - Snow Babes Edition",
-      "originalTitle": "Keke Palmer vs. Ivana Knoll -- Snow Babes Edition",
-      "summary": "“为你页面”上堆满了下雪天和冬日辣妹……好好看看Keke Palmer和Ivana Knoll在山顶滴水中拉起的，谁是你最​​喜欢的雪宝贝？！",
-      "url": "https://www.tmz.com/2026/12/29/keke-palmer-vs-ivana-knoll-snow-babes/",
+      "id": "6a72ef8ddb30a800",
+      "title": "2026 年热门镜头……365 天好莱坞最热门明星！",
+      "originalTitle": "2026 Hot Shots ... 365 Days Of Hollywood's Hottest Stars!",
+      "summary": "谈论值得双击的一年！ 2026 年，Saweetie、Amelia Gray Hamlin 和 Bebe Rexha 等性感明星带来了戏剧性的表演、令人眼花缭乱的皮肤和丰富的皮肤——我们有热门镜头来证明这一点！",
+      "url": "https://www.tmz.com/2026/12/30/hottest-pictures-of-celebrities-and-influencers-in-2026/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-30T01:00:25.000Z",
+      "publishedAt": "2026-12-30T08:45:52.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -341,21 +308,21 @@
       },
       "reversal": false,
       "translated": true,
-      "score": 5,
-      "ruleScore": 5,
-      "eventId": "ev-17a1381ece"
+      "score": 3,
+      "ruleScore": 3,
+      "eventId": "ev-8d44d9d7bc"
     },
     {
-      "id": "20093ca1babafe9f",
-      "title": "Tristan Schukraft 的 MISTR：回击对 PrEP 计划的批评",
-      "originalTitle": "Tristan Schukraft’s MISTR: Fires Back at Criticism of PrEP Program",
-      "summary": "特里斯坦·舒克拉夫特（Tristan Schukraft）是一位远程医疗大亨，他还拥有洛杉矶 The Abbey 等受欢迎的俱乐部，他被指控使用艾滋病药物来发财……但他的公司对这种仇恨进行了反击。",
-      "url": "https://www.tmz.com/2026/12/29/tristan-schukraft-company-denies-him-exploiting-laws-to-profit-from-prep/",
+      "id": "a44c33f1850c2058",
+      "title": "Netflix 上的 Chix 猜猜是谁！出售日落",
+      "originalTitle": "Chix On Netflix Guess Who! Selling Sunset",
+      "summary": "Netflix 上的 Chix 本周将推出“推销日落”身材，这身材是在弗莱克上托特包！根据这些线索你能猜出她是谁吗？",
+      "url": "https://www.tmz.com/2026/12/30/amanza-smith-hot-bikini-picture/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-30T02:38:03.000Z",
+      "publishedAt": "2026-12-30T08:01:54.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -375,21 +342,21 @@
       },
       "reversal": false,
       "translated": true,
-      "score": 4,
-      "ruleScore": 4,
-      "eventId": "ev-72ad33e82f"
+      "score": 2,
+      "ruleScore": 2,
+      "eventId": "ev-df726375ef"
     },
     {
-      "id": "28a950d9df478056",
-      "title": "53 岁的海蒂·克拉姆在度假时在泳池里跳舞时摇动丁字裤：“超级名模！”",
-      "originalTitle": "Heidi Klum, 53, rocks thong while dancing in a pool on holiday getaway: ‘Supermodel!’",
-      "summary": "克鲁姆此前曾与丈夫汤姆·考利茨度过了一个浪漫的约会之夜。",
-      "url": "https://pagesix.com/2026/12/29/celebrity-news/heidi-klum-dances-in-pool-during-holiday-getaway/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-p-dhihkyerx8t-153292027.jpg",
+      "id": "a41cefd6682932ea",
+      "title": "《狼人》观众因恐怖片的恐怖场景而逃离影院：“我无法忍受”",
+      "originalTitle": "‘Werwulf’ audiences flee theaters over horror film’s grisly scenes: ‘I could not stomach it’",
+      "summary": "亚伦·泰勒-约翰逊主演的这部哥特式恐怖片显然让一些观众难以承受。",
+      "url": "https://pagesix.com/2026/12/30/entertainment/werwulf-audiences-flee-theaters-over-horror-films-grisly-scenes/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Faaron-taylor-johnson-lily-rose-152963884.jpg?w%3D1024",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-30T02:59:57.000Z",
+      "publishedAt": "2026-12-30T06:25:23.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -411,7 +378,7 @@
       "translated": true,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-0a090a54e8"
+      "eventId": "ev-fc837c5eaf"
     }
   ]
 }
