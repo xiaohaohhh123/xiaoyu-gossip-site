@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T12:06:29.211Z",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-30T19:49:53.943Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 295,
-    "afterFilter": 47,
+    "totalCollected": 276,
+    "afterFilter": 38,
     "selected": 7,
     "domesticSelected": 4,
     "domesticRatio": 57,
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1556
+        "ms": 1360
       },
       {
         "id": "toutiao",
@@ -27,27 +27,27 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 793
+        "ms": 836
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 29,
+        "count": 28,
         "error": null,
         "httpStatus": 200,
-        "ms": 694
+        "ms": 645
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 10,
+        "count": 7,
         "error": null,
         "httpStatus": 200,
-        "ms": 517
+        "ms": 455
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 618
+        "ms": 514
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 785
+        "ms": 764
       },
       {
         "id": "bilibili-hot",
@@ -77,17 +77,17 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 801
+        "ms": 778
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 833
+        "ms": 729
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 806
+        "ms": 737
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1291
+        "ms": 473
       }
     ],
     "ai": {
@@ -118,109 +118,143 @@
     "totalSources": 10
   },
   "mustEat": [
-    "390a745398204cbd",
-    "63e974ebb42ac6e2",
-    "fc1ddae9f54aa959"
+    "3cacb2a8737530ad",
+    "e0fdddfb03a01841",
+    "5205cef72639a9b3"
   ],
   "sections": {
-    "life": [],
+    "life": [
+      "5205cef72639a9b3"
+    ],
     "romance": [
-      "fc1ddae9f54aa959"
+      "76a68b2307062706"
     ],
     "oddity": [
-      "63e974ebb42ac6e2"
+      "e0fdddfb03a01841"
     ],
     "twist": [],
-    "entertainment": [
-      "170a4adc2ef45ab5"
-    ],
+    "entertainment": [],
     "overseas": [
-      "6a72ef8ddb30a800",
-      "a44c33f1850c2058",
-      "a41cefd6682932ea"
+      "ea993d527b4f171b",
+      "b3cf23c7218bdafb",
+      "f66de655fa511ab6"
     ]
   },
   "events": [],
   "items": [
     {
-      "id": "390a745398204cbd",
-      "title": "以前我觉得红果短剧有些剧情离谱，但现在我觉得红果短剧还是拍得多少有点保守了！",
+      "id": "3cacb2a8737530ad",
+      "title": "多地元旦领证预约爆满",
       "originalTitle": null,
       "summary": "",
-      "url": "https://bbs.hupu.com/644951361.html",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-30T12:06:22.440Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 72,
-      "ruleScore": 72,
-      "eventId": "ev-75e0483be9"
-    },
-    {
-      "id": "63e974ebb42ac6e2",
-      "title": "严禁使用乒乓球拍XX。。果然每个离谱的规定都有离谱的原因。某些群体名不虚传！",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://bbs.hupu.com/645012496.html",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-30T12:06:22.440Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 72,
-      "ruleScore": 72,
-      "eventId": "ev-c15579ede1"
-    },
-    {
-      "id": "fc1ddae9f54aa959",
-      "title": "妈妈每月给女儿3000不催婚",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%E5%A6%88%E5%A6%88%E6%AF%8F%E6%9C%88%E7%BB%99%E5%A5%B3%E5%84%BF3000%E4%B8%8D%E5%82%AC%E5%A9%9A&t=31&band_rank=13&Refer=top",
+      "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%9C%B0%E5%85%83%E6%97%A6%E9%A2%86%E8%AF%81%E9%A2%84%E7%BA%A6%E7%88%86%E6%BB%A1&sa=fyb_news",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-30T12:06:22.297Z",
+      "publishedAt": "2026-12-30T19:49:49.146Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 68,
+      "ruleScore": 68,
+      "eventId": "ev-382d2a4b07"
+    },
+    {
+      "id": "e0fdddfb03a01841",
+      "title": "球员去掉头发和胡子的照片，哪张你绷不住了？",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/645019979.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-30T19:49:48.558Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 67,
+      "ruleScore": 67,
+      "eventId": "ev-89e7fd618c"
+    },
+    {
+      "id": "5205cef72639a9b3",
+      "title": "男的跟精神小伙女朋友一起打麻将被狂揍",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/645013805.html",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-30T19:49:48.558Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 65,
+      "ruleScore": 65,
+      "eventId": "ev-1f9ceac643"
+    },
+    {
+      "id": "76a68b2307062706",
+      "title": "年度心情 别到时候抓小三抓到我了",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%E5%B9%B4%E5%BA%A6%E5%BF%83%E6%83%85%20%E5%88%AB%E5%88%B0%E6%97%B6%E5%80%99%E6%8A%93%E5%B0%8F%E4%B8%89%E6%8A%93%E5%88%B0%E6%88%91%E4%BA%86&t=31&band_rank=23&Refer=top",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-30T19:49:48.468Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "weibo",
@@ -240,55 +274,55 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 71,
-      "ruleScore": 71,
-      "eventId": "ev-d172d63d2b"
+      "score": 55,
+      "ruleScore": 55,
+      "eventId": "ev-3bb7e40569"
     },
     {
-      "id": "170a4adc2ef45ab5",
-      "title": "演唱会票根、来沪车票变“优惠券” 上海浦东商圈迎跨年消费热潮",
-      "originalTitle": null,
-      "summary": "中新网上海12月30日电 (记者 李姝徵)看完跨年演唱会，凭票根可在周边商场享受消费优惠；搭乘飞机、火车来沪迎新，手中的机票、车票也能派上用场。随着2027年元旦临近，上海浦东世博前滩商圈借力“票根经济”，将演出、旅游客流引向餐饮、购物等消费场景。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757465.shtml",
+      "id": "ea993d527b4f171b",
+      "title": "古驰所有者首席执行官为称品牌像奶牛一样榨取大钱的人而道歉",
+      "originalTitle": "CEO of Gucci Owner Apologizes for Saying Brand Milks Big Spenders Like Cows",
+      "summary": "卢卡·德·梅奥 (Luca de Meo) 在将 Gucci 最大的消费者比作牲畜后收回了自己的言论……这家奢侈时装公司母公司的首席执行官已公开道歉。",
+      "url": "https://www.tmz.com/2026/12/30/gucci-owner-apologizes-for-milking-customers-like-cows/",
       "image": "",
-      "category": "entertainment",
-      "topicClass": "entertainment",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-30T11:51:49.000Z",
+      "publishedAt": "2026-12-30T16:36:40.000Z",
       "timeBasis": "source",
       "heat": 0,
-      "sourceId": "chinanews-society",
-      "sourceName": "中国新闻网·社会",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
       "fact": {
         "platformCount": 0,
         "platformSources": [],
         "mediaCount": 1,
         "mediaDomains": [
-          "chinanews.com.cn"
+          "tmz.com"
         ],
-        "key": "media",
-        "label": "单一媒体",
-        "hint": "一家媒体站点报道，未见其他媒体跟进"
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
-      "reversal": false,
-      "translated": false,
-      "score": 42,
-      "ruleScore": 42,
-      "eventId": "ev-7dbadcca4e"
+      "reversal": true,
+      "translated": true,
+      "score": 6,
+      "ruleScore": 6,
+      "eventId": "ev-3472adb0ab"
     },
     {
-      "id": "6a72ef8ddb30a800",
-      "title": "2026 年热门镜头……365 天好莱坞最热门明星！",
-      "originalTitle": "2026 Hot Shots ... 365 Days Of Hollywood's Hottest Stars!",
-      "summary": "谈论值得双击的一年！ 2026 年，Saweetie、Amelia Gray Hamlin 和 Bebe Rexha 等性感明星带来了戏剧性的表演、令人眼花缭乱的皮肤和丰富的皮肤——我们有热门镜头来证明这一点！",
-      "url": "https://www.tmz.com/2026/12/30/hottest-pictures-of-celebrities-and-influencers-in-2026/",
+      "id": "b3cf23c7218bdafb",
+      "title": "老年驾车者开着SUV穿过爱好大厅商店，留下了破坏痕迹",
+      "originalTitle": "Elderly Motorist Plows SUV Through Hobby Lobby Store, Leaves Trail of Destruction",
+      "summary": "科罗拉多州的一名老年驾车者驾驶着SUV深入一家Hobby Lobby商店……导致三人受伤，并留下了一片破坏痕迹。商店内部的无人机镜头显示了后果......",
+      "url": "https://www.tmz.com/2026/12/30/elderly-driver-plows-suv-through-hobby-lobby/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-30T08:45:52.000Z",
+      "publishedAt": "2026-12-30T19:29:48.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -308,55 +342,21 @@
       },
       "reversal": false,
       "translated": true,
-      "score": 3,
-      "ruleScore": 3,
-      "eventId": "ev-8d44d9d7bc"
+      "score": 4,
+      "ruleScore": 4,
+      "eventId": "ev-953ec1decf"
     },
     {
-      "id": "a44c33f1850c2058",
-      "title": "Netflix 上的 Chix 猜猜是谁！出售日落",
-      "originalTitle": "Chix On Netflix Guess Who! Selling Sunset",
-      "summary": "Netflix 上的 Chix 本周将推出“推销日落”身材，这身材是在弗莱克上托特包！根据这些线索你能猜出她是谁吗？",
-      "url": "https://www.tmz.com/2026/12/30/amanza-smith-hot-bikini-picture/",
-      "image": "",
-      "category": "overseas-ent",
-      "topicClass": "overseas-ent",
-      "contentLevel": "story",
-      "publishedAt": "2026-12-30T08:01:54.000Z",
-      "timeBasis": "source",
-      "heat": 0,
-      "sourceId": "tmz",
-      "sourceName": "TMZ",
-      "sourceGroup": "overseas",
-      "sourceHomepage": "https://www.tmz.com/",
-      "fact": {
-        "platformCount": 0,
-        "platformSources": [],
-        "mediaCount": 1,
-        "mediaDomains": [
-          "tmz.com"
-        ],
-        "key": "tabloid",
-        "label": "单源爆料",
-        "hint": "娱乐媒体爆料，未经其他媒体确认"
-      },
-      "reversal": false,
-      "translated": true,
-      "score": 2,
-      "ruleScore": 2,
-      "eventId": "ev-df726375ef"
-    },
-    {
-      "id": "a41cefd6682932ea",
-      "title": "《狼人》观众因恐怖片的恐怖场景而逃离影院：“我无法忍受”",
-      "originalTitle": "‘Werwulf’ audiences flee theaters over horror film’s grisly scenes: ‘I could not stomach it’",
-      "summary": "亚伦·泰勒-约翰逊主演的这部哥特式恐怖片显然让一些观众难以承受。",
-      "url": "https://pagesix.com/2026/12/30/entertainment/werwulf-audiences-flee-theaters-over-horror-films-grisly-scenes/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Faaron-taylor-johnson-lily-rose-152963884.jpg?w%3D1024",
+      "id": "f66de655fa511ab6",
+      "title": "尼克·卡农在腿上纹上了伴侣艾莉莎·斯科特的性感肖像",
+      "originalTitle": "Nick Cannon tattoos steamy portrait of partner Alyssa Scott on his leg",
+      "summary": "这位模特是他十二个孩子中两个孩子的妈妈。",
+      "url": "https://pagesix.com/2026/12/30/style/nick-cannon-tattoos-steamy-portrait-of-partner-alyssa-scott-on-his-leg/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fnick-cannons-tattoos-baby-mama-153328046.jpg?w%3D664",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-30T06:25:23.000Z",
+      "publishedAt": "2026-12-30T19:31:26.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -378,7 +378,7 @@
       "translated": true,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-fc837c5eaf"
+      "eventId": "ev-624eaff62f"
     }
   ]
 }
