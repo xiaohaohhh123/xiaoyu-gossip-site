@@ -1,0 +1,418 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2026-12-31T20:04:39.190Z",
+  "timezone": "Asia/Shanghai",
+  "meta": {
+    "totalCollected": 294,
+    "afterFilter": 56,
+    "selected": 8,
+    "domesticSelected": 5,
+    "domesticRatio": 63,
+    "sources": [
+      {
+        "id": "baidu",
+        "name": "百度热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 51,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1278
+      },
+      {
+        "id": "toutiao",
+        "name": "今日头条·热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 50,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1290
+      },
+      {
+        "id": "weibo",
+        "name": "微博热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 833
+      },
+      {
+        "id": "pagesix",
+        "name": "Page Six",
+        "group": "overseas",
+        "ok": true,
+        "count": 9,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 654
+      },
+      {
+        "id": "tmz",
+        "name": "TMZ",
+        "group": "overseas",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 727
+      },
+      {
+        "id": "zhihu",
+        "name": "知乎热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1056
+      },
+      {
+        "id": "bilibili-hot",
+        "name": "B站热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 930
+      },
+      {
+        "id": "hupu",
+        "name": "虎扑热帖",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 938
+      },
+      {
+        "id": "douyin",
+        "name": "抖音热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 937
+      },
+      {
+        "id": "chinanews-society",
+        "name": "中国新闻网·社会",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1196
+      }
+    ],
+    "ai": {
+      "applied": false,
+      "reason": "disabled(no DEEPSEEK_API_KEY)"
+    },
+    "okSources": 10,
+    "totalSources": 10
+  },
+  "mustEat": [
+    "3e0d24b237514122",
+    "943de250e70c53a6",
+    "e0fdddfb03a01841"
+  ],
+  "sections": {
+    "life": [],
+    "romance": [
+      "373db6c79713e74b"
+    ],
+    "oddity": [
+      "943de250e70c53a6"
+    ],
+    "twist": [],
+    "entertainment": [
+      "611d55737e089da8"
+    ],
+    "overseas": [
+      "2e6c94a8df2ffa02",
+      "342cca3b162aa5b0",
+      "d1c7c997cd349007"
+    ]
+  },
+  "events": [],
+  "items": [
+    {
+      "id": "3e0d24b237514122",
+      "title": "巴西游客对比了去中国和欧洲旅行的感受，然后评论区的网友不干了，因为他眼中中国唯一输的方面居然是饮食。",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/645048519.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-31T20:04:33.599Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 72,
+      "ruleScore": 72,
+      "eventId": "ev-d150c2ef3d"
+    },
+    {
+      "id": "943de250e70c53a6",
+      "title": "刘浩存一开口我惊呆了",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E6%B5%A9%E5%AD%98%E4%B8%80%E5%BC%80%E5%8F%A3%E6%88%91%E6%83%8A%E5%91%86%E4%BA%86%23&t=31&band_rank=21&Refer=top",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-31T20:04:33.489Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "weibo",
+      "sourceName": "微博热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "weibo"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 70,
+      "ruleScore": 70,
+      "eventId": "ev-5cd00eb632"
+    },
+    {
+      "id": "e0fdddfb03a01841",
+      "title": "球员去掉头发和胡子的照片，哪张你绷不住了？",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/645019979.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-31T20:04:33.599Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 67,
+      "ruleScore": 67,
+      "eventId": "ev-89e7fd618c"
+    },
+    {
+      "id": "373db6c79713e74b",
+      "title": "黑寡妇斯嘉丽约翰逊出轨离婚！",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/645059404.html",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-31T20:04:33.599Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 57,
+      "ruleScore": 57,
+      "eventId": "ev-33a9d4b816"
+    },
+    {
+      "id": "611d55737e089da8",
+      "title": "各家跨年演唱会节目单出来了，你看哪个？",
+      "originalTitle": null,
+      "summary": "今年整体看上去很拉胯～\n 东方 \n \n 四川 \n \n 天津 \n \n 湖南 \n \n \n \n \n \n 浙江 \n \n 江苏 \n \n 北京 \n \n B站",
+      "url": "https://bbs.hupu.com/645054139.html",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-31T20:04:33.599Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 40,
+      "ruleScore": 40,
+      "eventId": "ev-a5de7dc27c"
+    },
+    {
+      "id": "2e6c94a8df2ffa02",
+      "title": "Andy Cohen Gets Engaged to Boyfriend Kevin Sobieski",
+      "originalTitle": null,
+      "summary": "Andy Cohen will soon be walking down the aisle ... because he just popped the question to his boyfriend, Kevin Sobieski -- and Kevin said yes! The Bravo star shared a pic from a tropical locale on Thursday ...",
+      "url": "https://www.tmz.com/2026/12/31/andy-cohen-engaged-to-kevin-sobieski/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-31T17:27:22.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 3,
+      "ruleScore": 3,
+      "eventId": "ev-a9379882de"
+    },
+    {
+      "id": "342cca3b162aa5b0",
+      "title": "Brandi Glanville Restarting OnlyFans As She Struggles to Pay Medical Bills",
+      "originalTitle": null,
+      "summary": "Brandi Glanville is spending the holidays creating new risque content for her OnlyFans … to help cover her mounting medical bills, including a breast implant removal, TMZ has learned.",
+      "url": "https://www.tmz.com/2026/12/31/brandi-glanville-relaunches-onlyfans-to-pay-medical-bills/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-31T19:30:17.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 2,
+      "ruleScore": 2,
+      "eventId": "ev-5f45e5f540"
+    },
+    {
+      "id": "d1c7c997cd349007",
+      "title": "How to watch the ball drop on New Year’s Eve 2026: All the TV specials, performers and more",
+      "originalTitle": null,
+      "summary": "Ryan Seacrest, Andy Cohen, Anderson Cooper and more are helping the world say goodbye to 2026 and hello to 2027.",
+      "url": "https://pagesix.com/2026/12/31/entertainment/how-to-watch-the-ball-drop-on-new-years-eve-2026/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fryan-seacrest-smiles-crowd-new-153328216_936d0a.jpg",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-31T20:00:00.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 1,
+      "ruleScore": 1,
+      "eventId": "ev-a147ed73d4"
+    }
+  ]
+}
