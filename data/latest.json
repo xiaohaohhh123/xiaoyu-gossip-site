@@ -1,13 +1,13 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T03:45:39.877Z",
+  "generatedAt": "2026-12-31T12:36:02.049Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 285,
-    "afterFilter": 50,
-    "selected": 7,
-    "domesticSelected": 4,
-    "domesticRatio": 57,
+    "totalCollected": 296,
+    "afterFilter": 47,
+    "selected": 9,
+    "domesticSelected": 6,
+    "domesticRatio": 67,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1106
+        "ms": 3006
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 1026
+        "ms": 762
       },
       {
         "id": "weibo",
@@ -37,7 +37,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 688
+        "ms": 567
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 552
+        "ms": 360
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 540
+        "ms": 479
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 773
+        "ms": 715
       },
       {
         "id": "bilibili-hot",
@@ -77,17 +77,17 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 736
+        "ms": 688
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 20,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 747
+        "ms": 657
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 770
+        "ms": 720
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1142
+        "ms": 1297
       }
     ],
     "ai": {
@@ -118,163 +118,134 @@
     "totalSources": 10
   },
   "mustEat": [
-    "e0fdddfb03a01841",
-    "5205cef72639a9b3",
-    "d84bf186c1260acb"
+    "9b895afcb8dc078d",
+    "a07e461a0dbf6a4e",
+    "72e20b7519b7f543",
+    "e24f05152e13f6b7"
   ],
   "sections": {
     "life": [
+      "a07e461a0dbf6a4e",
+      "72e20b7519b7f543",
       "5205cef72639a9b3"
     ],
     "romance": [],
     "oddity": [
-      "4fcb24f5149165a2"
+      "3e0d24b237514122"
     ],
     "twist": [],
-    "entertainment": [],
+    "entertainment": [
+      "17162a8917b44c77"
+    ],
     "overseas": [
       "e24f05152e13f6b7",
-      "e6784b810a233e5c",
-      "02273973b25f9895"
+      "65d230b5f87edb92",
+      "e61b6e33e8e6a440"
     ]
   },
   "events": [],
   "items": [
     {
-      "id": "e0fdddfb03a01841",
-      "title": "球员去掉头发和胡子的照片，哪张你绷不住了？",
+      "id": "9b895afcb8dc078d",
+      "title": "打造民生服务综合体 漳州将幸福生活送到民众“家门口”",
       "originalTitle": null,
-      "summary": "",
-      "url": "https://bbs.hupu.com/645019979.html",
-      "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-31T03:45:35.374Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 67,
-      "ruleScore": 67,
-      "eventId": "ev-89e7fd618c"
-    },
-    {
-      "id": "5205cef72639a9b3",
-      "title": "男的跟精神小伙女朋友一起打麻将被狂揍",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://bbs.hupu.com/645013805.html",
+      "summary": "中新网漳州12月31日电 (彭莉芳 陈悦 张金川)一个普通的工作日傍晚，家住漳州后港小区的居民康带莲结束健身，走出“好客邻里中心”二楼的健身房，走下楼就到“城市餐厅”解决晚餐，花十几元吃一顿热乎的两菜一汤。在家门口能享受到这样的便捷社区生活，放在几年前她“想都不敢想”。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758114.shtml",
       "image": "",
       "category": "family",
       "topicClass": "family",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-31T03:45:35.374Z",
-      "timeBasis": "fetch",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-31T11:02:07.000Z",
+      "timeBasis": "source",
       "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
       "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
         ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
       },
       "reversal": false,
       "translated": false,
-      "score": 65,
-      "ruleScore": 65,
-      "eventId": "ev-1f9ceac643"
+      "score": 83,
+      "ruleScore": 83,
+      "eventId": "ev-b8490920cc"
     },
     {
-      "id": "d84bf186c1260acb",
-      "title": "发朋友圈忘记屏蔽房东",
+      "id": "a07e461a0dbf6a4e",
+      "title": "宁夏“十五五”推动文化遗产走出库房 打造可看可玩可体验文脉场景",
       "originalTitle": null,
-      "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%E5%8F%91%E6%9C%8B%E5%8F%8B%E5%9C%88%E5%BF%98%E8%AE%B0%E5%B1%8F%E8%94%BD%E6%88%BF%E4%B8%9C&t=31&band_rank=25&Refer=top",
+      "summary": "中新网银川12月31日电 (记者 于晶)当下文博、非遗热度持续走高，宁夏提出新的传承路径。记者12月31日从宁夏回族自治区文化和旅游厅获悉，“十五五”期间，宁夏将推动文化遗产走出库房、融入日常，让千年文脉从静态陈列转向活态呈现，实现可看、可玩、可体验。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758037.shtml",
       "image": "",
       "category": "family",
       "topicClass": "family",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-31T03:45:35.309Z",
-      "timeBasis": "fetch",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-31T09:10:32.000Z",
+      "timeBasis": "source",
       "heat": 0,
-      "sourceId": "weibo",
-      "sourceName": "微博热搜",
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
       "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "weibo"
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
         ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
       },
       "reversal": false,
       "translated": false,
-      "score": 63,
-      "ruleScore": 63,
-      "eventId": "ev-1dfcc4a9be"
+      "score": 81,
+      "ruleScore": 81,
+      "eventId": "ev-27f6026a81"
     },
     {
-      "id": "4fcb24f5149165a2",
-      "title": "一年一度离谱新闻大赛",
+      "id": "72e20b7519b7f543",
+      "title": "跨境医疗服务走俏 中蒙边城二连浩特以医为媒联通邻里",
       "originalTitle": null,
-      "summary": "",
-      "url": "https://search.bilibili.com/all?keyword=%E4%B8%80%E5%B9%B4%E4%B8%80%E5%BA%A6%E7%A6%BB%E8%B0%B1%E6%96%B0%E9%97%BB%E5%A4%A7%E8%B5%9B",
+      "summary": "中新网二连浩特12月31日电 题：跨境医疗服务走俏 中蒙边城二连浩特以医为媒联通邻里",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758076.shtml",
       "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-31T03:45:35.362Z",
-      "timeBasis": "fetch",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-31T10:18:16.000Z",
+      "timeBasis": "source",
       "heat": 0,
-      "sourceId": "bilibili-hot",
-      "sourceName": "B站热搜",
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://www.bilibili.com/v/popular/rank/all",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
       "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "bilibili-hot"
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
         ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
       },
       "reversal": false,
       "translated": false,
-      "score": 60,
-      "ruleScore": 60,
-      "eventId": "ev-c1b861f1ba"
+      "score": 76,
+      "ruleScore": 76,
+      "eventId": "ev-1b4fe30095"
     },
     {
       "id": "e24f05152e13f6b7",
@@ -306,21 +277,123 @@
       },
       "reversal": true,
       "translated": false,
-      "score": 8,
-      "ruleScore": 8,
+      "score": 6,
+      "ruleScore": 6,
       "eventId": "ev-8aa028ec54"
     },
     {
-      "id": "e6784b810a233e5c",
-      "title": "Guess The Celebrity Baby Bumps",
+      "id": "5205cef72639a9b3",
+      "title": "男的跟精神小伙女朋友一起打麻将被狂揍",
       "originalTitle": null,
-      "summary": "Can you guess which hot Hollywood mama put her (5th) baby bump on blast in this eye-popping pic?!? Here are your hints to push you towards the celebrity name ...",
-      "url": "https://www.tmz.com/2026/12/30/guess-the-celebrity-baby-bump/",
+      "summary": "",
+      "url": "https://bbs.hupu.com/645013805.html",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-31T12:35:54.412Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 65,
+      "ruleScore": 65,
+      "eventId": "ev-1f9ceac643"
+    },
+    {
+      "id": "3e0d24b237514122",
+      "title": "巴西游客对比了去中国和欧洲旅行的感受，然后评论区的网友不干了，因为他眼中中国唯一输的方面居然是饮食。",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/645048519.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-31T12:35:54.412Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 72,
+      "ruleScore": 72,
+      "eventId": "ev-d150c2ef3d"
+    },
+    {
+      "id": "17162a8917b44c77",
+      "title": "西藏拉林铁路“全科医生”首次深夜“问诊”",
+      "originalTitle": null,
+      "summary": "中新网拉萨12月31日电 (马生明)高原的冬夜，寒风呼啸，拉林铁路扎其站头灯摇曳，一辆造型别致的橘黄色“小车”缓缓出动……",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758165.shtml",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-31T12:15:41.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 38,
+      "ruleScore": 38,
+      "eventId": "ev-6b515774d3"
+    },
+    {
+      "id": "65d230b5f87edb92",
+      "title": "Kiss 2026 Goodbye With These Smoochin' Stars",
+      "originalTitle": null,
+      "summary": "Sealing 2026 with a kiss is the least we can do for you -- the celebs couldn't keep their hands to themselves this year, so pack on the PDA with Hollywood for one last steamy sendoff before the ball drops ...",
+      "url": "https://www.tmz.com/2026/12/31/cute-pictures-of-celebrities-and-influencers-kissing/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-30T22:00:58.000Z",
+      "publishedAt": "2026-12-31T08:01:46.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -340,21 +413,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 3,
-      "ruleScore": 3,
-      "eventId": "ev-14e9cda667"
+      "score": 6,
+      "ruleScore": 6,
+      "eventId": "ev-f2772c0eb2"
     },
     {
-      "id": "02273973b25f9895",
-      "title": "Margaret Cho renews shocking claim of a ‘very famous’ producer offering her $1M to have sex with him",
+      "id": "e61b6e33e8e6a440",
+      "title": "Katherine Schwarzenegger’s holiday photos with Arnold and Maria Shriver stir up major family controversy",
       "originalTitle": null,
-      "summary": "The comedian quipped, \"That's a lot of money.\"",
-      "url": "https://pagesix.com/2026/12/30/celebrity-news/margaret-cho-claims-she-turned-down-1m-offer-from-very-famous-producer-to-have-sex-with-him/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Ficon-award-winner-margaret-cho-153356793.jpg",
+      "summary": "\"The most wonderful time of the year ❤️,\" Chris Pratt's wife captioned festive Instagram snaps with her parents and siblings Wednesday.",
+      "url": "https://pagesix.com/2026/12/31/celebrity-news/katherine-schwarzeneggers-holiday-pics-with-arnold-maria-shriver-stir-up-family-controversy/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-p-dhl-153376649.jpg?w%3D768",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-31T03:15:52.000Z",
+      "publishedAt": "2026-12-31T12:07:25.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -376,7 +449,7 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-461fbdb708"
+      "eventId": "ev-102b75a59b"
     }
   ]
 }
