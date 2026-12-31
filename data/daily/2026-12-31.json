@@ -1,10 +1,10 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-30T19:49:53.943Z",
+  "generatedAt": "2026-12-31T03:45:39.877Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 276,
-    "afterFilter": 38,
+    "totalCollected": 285,
+    "afterFilter": 50,
     "selected": 7,
     "domesticSelected": 4,
     "domesticRatio": 57,
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1360
+        "ms": 1106
       },
       {
         "id": "toutiao",
@@ -27,27 +27,27 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 836
+        "ms": 1026
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 28,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 645
+        "ms": 688
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 7,
+        "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 455
+        "ms": 552
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 514
+        "ms": 540
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 764
+        "ms": 773
       },
       {
         "id": "bilibili-hot",
@@ -77,7 +77,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 778
+        "ms": 736
       },
       {
         "id": "hupu",
@@ -87,7 +87,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 729
+        "ms": 747
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 737
+        "ms": 770
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 473
+        "ms": 1142
       }
     ],
     "ai": {
@@ -118,64 +118,28 @@
     "totalSources": 10
   },
   "mustEat": [
-    "3cacb2a8737530ad",
     "e0fdddfb03a01841",
-    "5205cef72639a9b3"
+    "5205cef72639a9b3",
+    "d84bf186c1260acb"
   ],
   "sections": {
     "life": [
       "5205cef72639a9b3"
     ],
-    "romance": [
-      "76a68b2307062706"
-    ],
+    "romance": [],
     "oddity": [
-      "e0fdddfb03a01841"
+      "4fcb24f5149165a2"
     ],
     "twist": [],
     "entertainment": [],
     "overseas": [
-      "ea993d527b4f171b",
-      "b3cf23c7218bdafb",
-      "f66de655fa511ab6"
+      "e24f05152e13f6b7",
+      "e6784b810a233e5c",
+      "02273973b25f9895"
     ]
   },
   "events": [],
   "items": [
-    {
-      "id": "3cacb2a8737530ad",
-      "title": "多地元旦领证预约爆满",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%9C%B0%E5%85%83%E6%97%A6%E9%A2%86%E8%AF%81%E9%A2%84%E7%BA%A6%E7%88%86%E6%BB%A1&sa=fyb_news",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-30T19:49:49.146Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "baidu",
-      "sourceName": "百度热搜",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "baidu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 68,
-      "ruleScore": 68,
-      "eventId": "ev-382d2a4b07"
-    },
     {
       "id": "e0fdddfb03a01841",
       "title": "球员去掉头发和胡子的照片，哪张你绷不住了？",
@@ -186,7 +150,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-30T19:49:48.558Z",
+      "publishedAt": "2026-12-31T03:45:35.374Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -220,7 +184,7 @@
       "category": "family",
       "topicClass": "family",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-30T19:49:48.558Z",
+      "publishedAt": "2026-12-31T03:45:35.374Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -245,16 +209,16 @@
       "eventId": "ev-1f9ceac643"
     },
     {
-      "id": "76a68b2307062706",
-      "title": "年度心情 别到时候抓小三抓到我了",
+      "id": "d84bf186c1260acb",
+      "title": "发朋友圈忘记屏蔽房东",
       "originalTitle": null,
       "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%E5%B9%B4%E5%BA%A6%E5%BF%83%E6%83%85%20%E5%88%AB%E5%88%B0%E6%97%B6%E5%80%99%E6%8A%93%E5%B0%8F%E4%B8%89%E6%8A%93%E5%88%B0%E6%88%91%E4%BA%86&t=31&band_rank=23&Refer=top",
+      "url": "https://s.weibo.com/weibo?q=%E5%8F%91%E6%9C%8B%E5%8F%8B%E5%9C%88%E5%BF%98%E8%AE%B0%E5%B1%8F%E8%94%BD%E6%88%BF%E4%B8%9C&t=31&band_rank=25&Refer=top",
       "image": "",
-      "category": "romance",
-      "topicClass": "romance",
+      "category": "family",
+      "topicClass": "family",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-30T19:49:48.468Z",
+      "publishedAt": "2026-12-31T03:45:35.309Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "weibo",
@@ -274,21 +238,55 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 55,
-      "ruleScore": 55,
-      "eventId": "ev-3bb7e40569"
+      "score": 63,
+      "ruleScore": 63,
+      "eventId": "ev-1dfcc4a9be"
     },
     {
-      "id": "ea993d527b4f171b",
-      "title": "古驰所有者首席执行官为称品牌像奶牛一样榨取大钱的人而道歉",
-      "originalTitle": "CEO of Gucci Owner Apologizes for Saying Brand Milks Big Spenders Like Cows",
-      "summary": "卢卡·德·梅奥 (Luca de Meo) 在将 Gucci 最大的消费者比作牲畜后收回了自己的言论……这家奢侈时装公司母公司的首席执行官已公开道歉。",
-      "url": "https://www.tmz.com/2026/12/30/gucci-owner-apologizes-for-milking-customers-like-cows/",
+      "id": "4fcb24f5149165a2",
+      "title": "一年一度离谱新闻大赛",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://search.bilibili.com/all?keyword=%E4%B8%80%E5%B9%B4%E4%B8%80%E5%BA%A6%E7%A6%BB%E8%B0%B1%E6%96%B0%E9%97%BB%E5%A4%A7%E8%B5%9B",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2026-12-31T03:45:35.362Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.bilibili.com/v/popular/rank/all",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "bilibili-hot"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 60,
+      "ruleScore": 60,
+      "eventId": "ev-c1b861f1ba"
+    },
+    {
+      "id": "e24f05152e13f6b7",
+      "title": "Bill Clinton Denies Allegations of Sexually Abusing Child at Jeffrey Epstein's Ranch",
+      "originalTitle": null,
+      "summary": "Bill Clinton has been accused of sexually abusing a child at Jeffrey Epstein's notorious New Mexico ranch ... according to a newly released government report ... but Clinton's camp is vehemently denying the claims.",
+      "url": "https://www.tmz.com/2026/12/30/bill-clinton-epstein-zorro-ranch-report/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-30T16:36:40.000Z",
+      "publishedAt": "2026-12-30T22:51:02.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -307,22 +305,22 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": true,
-      "translated": true,
-      "score": 6,
-      "ruleScore": 6,
-      "eventId": "ev-3472adb0ab"
+      "translated": false,
+      "score": 8,
+      "ruleScore": 8,
+      "eventId": "ev-8aa028ec54"
     },
     {
-      "id": "b3cf23c7218bdafb",
-      "title": "老年驾车者开着SUV穿过爱好大厅商店，留下了破坏痕迹",
-      "originalTitle": "Elderly Motorist Plows SUV Through Hobby Lobby Store, Leaves Trail of Destruction",
-      "summary": "科罗拉多州的一名老年驾车者驾驶着SUV深入一家Hobby Lobby商店……导致三人受伤，并留下了一片破坏痕迹。商店内部的无人机镜头显示了后果......",
-      "url": "https://www.tmz.com/2026/12/30/elderly-driver-plows-suv-through-hobby-lobby/",
+      "id": "e6784b810a233e5c",
+      "title": "Guess The Celebrity Baby Bumps",
+      "originalTitle": null,
+      "summary": "Can you guess which hot Hollywood mama put her (5th) baby bump on blast in this eye-popping pic?!? Here are your hints to push you towards the celebrity name ...",
+      "url": "https://www.tmz.com/2026/12/30/guess-the-celebrity-baby-bump/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-30T19:29:48.000Z",
+      "publishedAt": "2026-12-30T22:00:58.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -341,22 +339,22 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": true,
-      "score": 4,
-      "ruleScore": 4,
-      "eventId": "ev-953ec1decf"
+      "translated": false,
+      "score": 3,
+      "ruleScore": 3,
+      "eventId": "ev-14e9cda667"
     },
     {
-      "id": "f66de655fa511ab6",
-      "title": "尼克·卡农在腿上纹上了伴侣艾莉莎·斯科特的性感肖像",
-      "originalTitle": "Nick Cannon tattoos steamy portrait of partner Alyssa Scott on his leg",
-      "summary": "这位模特是他十二个孩子中两个孩子的妈妈。",
-      "url": "https://pagesix.com/2026/12/30/style/nick-cannon-tattoos-steamy-portrait-of-partner-alyssa-scott-on-his-leg/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fnick-cannons-tattoos-baby-mama-153328046.jpg?w%3D664",
+      "id": "02273973b25f9895",
+      "title": "Margaret Cho renews shocking claim of a ‘very famous’ producer offering her $1M to have sex with him",
+      "originalTitle": null,
+      "summary": "The comedian quipped, \"That's a lot of money.\"",
+      "url": "https://pagesix.com/2026/12/30/celebrity-news/margaret-cho-claims-she-turned-down-1m-offer-from-very-famous-producer-to-have-sex-with-him/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Ficon-award-winner-margaret-cho-153356793.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-30T19:31:26.000Z",
+      "contentLevel": "story",
+      "publishedAt": "2026-12-31T03:15:52.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -375,10 +373,10 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": true,
+      "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-624eaff62f"
+      "eventId": "ev-461fbdb708"
     }
   ]
 }
