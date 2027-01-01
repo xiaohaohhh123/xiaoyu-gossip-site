@@ -1,0 +1,383 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-01T20:17:02.338Z",
+  "timezone": "Asia/Shanghai",
+  "meta": {
+    "totalCollected": 285,
+    "afterFilter": 54,
+    "selected": 7,
+    "domesticSelected": 4,
+    "domesticRatio": 57,
+    "sources": [
+      {
+        "id": "baidu",
+        "name": "百度热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 51,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1530
+      },
+      {
+        "id": "toutiao",
+        "name": "今日头条·热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 50,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1218
+      },
+      {
+        "id": "weibo",
+        "name": "微博热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 29,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 973
+      },
+      {
+        "id": "pagesix",
+        "name": "Page Six",
+        "group": "overseas",
+        "ok": true,
+        "count": 9,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 766
+      },
+      {
+        "id": "tmz",
+        "name": "TMZ",
+        "group": "overseas",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 901
+      },
+      {
+        "id": "zhihu",
+        "name": "知乎热榜",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1007
+      },
+      {
+        "id": "bilibili-hot",
+        "name": "B站热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 989
+      },
+      {
+        "id": "hupu",
+        "name": "虎扑热帖",
+        "group": "cn",
+        "ok": true,
+        "count": 20,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1018
+      },
+      {
+        "id": "douyin",
+        "name": "抖音热搜",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1037
+      },
+      {
+        "id": "chinanews-society",
+        "name": "中国新闻网·社会",
+        "group": "cn",
+        "ok": true,
+        "count": 30,
+        "error": null,
+        "httpStatus": 200,
+        "ms": 1811
+      }
+    ],
+    "ai": {
+      "applied": false,
+      "reason": "disabled(no DEEPSEEK_API_KEY)"
+    },
+    "okSources": 10,
+    "totalSources": 10
+  },
+  "mustEat": [
+    "f530523aa12cf8ad",
+    "74944f6bfb15826f"
+  ],
+  "sections": {
+    "life": [
+      "c98fb2959dd04a1c"
+    ],
+    "romance": [
+      "0b0e37f75d128c52"
+    ],
+    "oddity": [
+      "e0fdddfb03a01841"
+    ],
+    "twist": [],
+    "entertainment": [],
+    "overseas": [
+      "74944f6bfb15826f",
+      "7785d1d383c39663",
+      "e54cb718ae330189"
+    ]
+  },
+  "events": [],
+  "items": [
+    {
+      "id": "f530523aa12cf8ad",
+      "title": "广州元旦结婚登记量创历年单日新高",
+      "originalTitle": null,
+      "summary": "中新社广州1月1日电 (记者 蔡敏婕)2027年1月1日，广州各民政局婚姻登记处迎来领证高峰。截至当天19时，广州共办理结婚登记2662对，刷新广州历年单日结婚登记量纪录。",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758777.shtml",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "story",
+      "publishedAt": "2027-01-01T13:56:34.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 85,
+      "ruleScore": 85,
+      "eventId": "ev-2e143de22f"
+    },
+    {
+      "id": "74944f6bfb15826f",
+      "title": "Rose Bowl Game Postponed After Flooding",
+      "originalTitle": null,
+      "summary": "The Rose Bowl game -- which will feature Texas and Wake Forest -- has officially been postponed to Saturday as Los Angeles has been battered with storms and amid widespread flooding.",
+      "url": "https://www.tmz.com/2027/01/01/rose-bowl-game-postponed/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2027-01-01T19:03:45.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 6,
+      "ruleScore": 6,
+      "eventId": "ev-2302918ea3"
+    },
+    {
+      "id": "c98fb2959dd04a1c",
+      "title": "大学生对着楼下开强光手电 全网点赞",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%AF%B9%E7%9D%80%E6%A5%BC%E4%B8%8B%E5%BC%80%E5%BC%BA%E5%85%89%E6%89%8B%E7%94%B5+%E5%85%A8%E7%BD%91%E7%82%B9%E8%B5%9E&sa=fyb_news",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2027-01-01T20:16:56.243Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-1c624d0563"
+    },
+    {
+      "id": "0b0e37f75d128c52",
+      "title": "杭州的舔狗真的是有福啦",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/645057484.html",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2027-01-01T20:16:55.766Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 77,
+      "ruleScore": 77,
+      "eventId": "ev-229ae71d16"
+    },
+    {
+      "id": "e0fdddfb03a01841",
+      "title": "球员去掉头发和胡子的照片，哪张你绷不住了？",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/645019979.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "headline",
+      "publishedAt": "2027-01-01T20:16:55.766Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 67,
+      "ruleScore": 67,
+      "eventId": "ev-89e7fd618c"
+    },
+    {
+      "id": "7785d1d383c39663",
+      "title": "Tom In 'Bridget Jones's Diary' 'Memba Him?!",
+      "originalTitle": null,
+      "summary": "English actor James Callis was 30 years old when \"Bridget Jones's Diary\" hit theaters back in 2001. James played Tom -- one of Bridget Jones' closest friends, known for his sharp wit and impeccable style -- in the classi…",
+      "url": "https://www.tmz.com/2027/01/01/james-callis-as-tom-in-bridget-jones-diary/",
+      "image": "",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2027-01-01T08:01:53.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "tmz",
+      "sourceName": "TMZ",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://www.tmz.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "tmz.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 5,
+      "ruleScore": 5,
+      "eventId": "ev-a5cbd3c298"
+    },
+    {
+      "id": "e54cb718ae330189",
+      "title": "Divisive Bravo show ‘Small Town Trouble: Texas’ mysteriously yanked from streaming platforms days after season finale",
+      "originalTitle": null,
+      "summary": "The show sparked backlash for the casting of Aaryn Williams, who was involved in a racism scandal on \"Big Brother\" in 2013.",
+      "url": "https://pagesix.com/2027/01/01/entertainment/divisive-bravo-show-small-town-trouble-texas-pulled-from-streaming-platforms/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2027%2F01%2Ftexas-rodeo-rendezvous-episode-101-153461400.jpg",
+      "category": "overseas-ent",
+      "topicClass": "overseas-ent",
+      "contentLevel": "story",
+      "publishedAt": "2027-01-01T20:15:02.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "pagesix",
+      "sourceName": "Page Six",
+      "sourceGroup": "overseas",
+      "sourceHomepage": "https://pagesix.com/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "pagesix.com"
+        ],
+        "key": "tabloid",
+        "label": "单源爆料",
+        "hint": "娱乐媒体爆料，未经其他媒体确认"
+      },
+      "reversal": true,
+      "translated": false,
+      "score": 4,
+      "ruleScore": 4,
+      "eventId": "ev-af357013a0"
+    }
+  ]
+}

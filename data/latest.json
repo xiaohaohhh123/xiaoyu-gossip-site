@@ -1,13 +1,13 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T13:02:58.257Z",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-01T20:17:02.338Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 294,
-    "afterFilter": 42,
-    "selected": 6,
-    "domesticSelected": 3,
-    "domesticRatio": 50,
+    "totalCollected": 285,
+    "afterFilter": 54,
+    "selected": 7,
+    "domesticSelected": 4,
+    "domesticRatio": 57,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 2737
+        "ms": 1530
       },
       {
         "id": "toutiao",
@@ -27,27 +27,27 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 869
+        "ms": 1218
       },
       {
         "id": "weibo",
         "name": "微博热搜",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 798
+        "ms": 973
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 8,
+        "count": 9,
         "error": null,
         "httpStatus": 200,
-        "ms": 544
+        "ms": 766
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 667
+        "ms": 901
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 943
+        "ms": 1007
       },
       {
         "id": "bilibili-hot",
@@ -77,17 +77,17 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 932
+        "ms": 989
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 30,
+        "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 983
+        "ms": 1018
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 950
+        "ms": 1037
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1419
+        "ms": 1811
       }
     ],
     "ai": {
@@ -118,11 +118,13 @@
     "totalSources": 10
   },
   "mustEat": [
-    "e24d3158f7046790",
-    "7785d1d383c39663"
+    "f530523aa12cf8ad",
+    "74944f6bfb15826f"
   ],
   "sections": {
-    "life": [],
+    "life": [
+      "c98fb2959dd04a1c"
+    ],
     "romance": [
       "0b0e37f75d128c52"
     ],
@@ -132,24 +134,24 @@
     "twist": [],
     "entertainment": [],
     "overseas": [
+      "74944f6bfb15826f",
       "7785d1d383c39663",
-      "d6c7d5c30246b1cb",
-      "40ec6840d383d96e"
+      "e54cb718ae330189"
     ]
   },
   "events": [],
   "items": [
     {
-      "id": "e24d3158f7046790",
-      "title": "元旦采新芽 贵州早春茶抢“鲜”上市",
+      "id": "f530523aa12cf8ad",
+      "title": "广州元旦结婚登记量创历年单日新高",
       "originalTitle": null,
-      "summary": "中新社贵州六盘水1月1日电 (记者 周燕玲)2027年元旦，中国早茶大会暨2027年“贵州绿茶”第一采活动在贵州多地同步举行，多个茶园迎来新年“第一采”。随着新芽入篓、鲜叶下锅，贵州早春茶抢“鲜”上市。",
-      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758636.shtml",
+      "summary": "中新社广州1月1日电 (记者 蔡敏婕)2027年1月1日，广州各民政局婚姻登记处迎来领证高峰。截至当天19时，广州共办理结婚登记2662对，刷新广州历年单日结婚登记量纪录。",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758777.shtml",
       "image": "",
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "story",
-      "publishedAt": "2027-01-01T11:12:32.000Z",
+      "publishedAt": "2027-01-01T13:56:34.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "chinanews-society",
@@ -169,21 +171,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 88,
-      "ruleScore": 88,
-      "eventId": "ev-7b6d7fd9d7"
+      "score": 85,
+      "ruleScore": 85,
+      "eventId": "ev-2e143de22f"
     },
     {
-      "id": "7785d1d383c39663",
-      "title": "汤姆在《布里奇特·琼斯的日记》中“Memba Him？！”",
-      "originalTitle": "Tom In 'Bridget Jones's Diary' 'Memba Him?!",
-      "summary": "2001 年，《布里奇特·琼斯的日记》上映时，英国演员詹姆斯·卡利斯 (James Callis) 30 岁。詹姆斯在这部经典影片中饰演汤姆——布里奇特·琼斯最亲密的朋友之一，以其敏锐的智慧和无可挑剔的风格而闻名。",
-      "url": "https://www.tmz.com/2027/01/01/james-callis-as-tom-in-bridget-jones-diary/",
+      "id": "74944f6bfb15826f",
+      "title": "Rose Bowl Game Postponed After Flooding",
+      "originalTitle": null,
+      "summary": "The Rose Bowl game -- which will feature Texas and Wake Forest -- has officially been postponed to Saturday as Los Angeles has been battered with storms and amid widespread flooding.",
+      "url": "https://www.tmz.com/2027/01/01/rose-bowl-game-postponed/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2027-01-01T08:01:53.000Z",
+      "publishedAt": "2027-01-01T19:03:45.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -202,10 +204,44 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": true,
-      "score": 7,
-      "ruleScore": 7,
-      "eventId": "ev-a5cbd3c298"
+      "translated": false,
+      "score": 6,
+      "ruleScore": 6,
+      "eventId": "ev-2302918ea3"
+    },
+    {
+      "id": "c98fb2959dd04a1c",
+      "title": "大学生对着楼下开强光手电 全网点赞",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://m.baidu.com/s?word=%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%AF%B9%E7%9D%80%E6%A5%BC%E4%B8%8B%E5%BC%80%E5%BC%BA%E5%85%89%E6%89%8B%E7%94%B5+%E5%85%A8%E7%BD%91%E7%82%B9%E8%B5%9E&sa=fyb_news",
+      "image": "",
+      "category": "family",
+      "topicClass": "family",
+      "contentLevel": "headline",
+      "publishedAt": "2027-01-01T20:16:56.243Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "baidu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-1c624d0563"
     },
     {
       "id": "0b0e37f75d128c52",
@@ -217,7 +253,7 @@
       "category": "romance",
       "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2027-01-01T13:02:49.176Z",
+      "publishedAt": "2027-01-01T20:16:55.766Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -251,7 +287,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2027-01-01T13:02:49.176Z",
+      "publishedAt": "2027-01-01T20:16:55.766Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -276,16 +312,16 @@
       "eventId": "ev-89e7fd618c"
     },
     {
-      "id": "d6c7d5c30246b1cb",
-      "title": "用她最热门的镜头为 Ice Spice 的 27 岁生日增添色彩！",
-      "originalTitle": "Spice Up Ice Spice's 27th Birthday With Her Hottest Shots!",
-      "summary": "新的一年，新一批 Ice Spice 热门人物……她将为 2027 年第 27 期带来热度！从在镜子中捕捉她的曲线轮廓到度假时的金属比基尼，Ice Spice 从各个角度为身体服务......",
-      "url": "https://www.tmz.com/2027/01/01/ice-spice-birthday-hot-pictures/",
+      "id": "7785d1d383c39663",
+      "title": "Tom In 'Bridget Jones's Diary' 'Memba Him?!",
+      "originalTitle": null,
+      "summary": "English actor James Callis was 30 years old when \"Bridget Jones's Diary\" hit theaters back in 2001. James played Tom -- one of Bridget Jones' closest friends, known for his sharp wit and impeccable style -- in the classi…",
+      "url": "https://www.tmz.com/2027/01/01/james-callis-as-tom-in-bridget-jones-diary/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2027-01-01T08:45:45.000Z",
+      "publishedAt": "2027-01-01T08:01:53.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -304,22 +340,22 @@
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
       "reversal": false,
-      "translated": true,
-      "score": 3,
-      "ruleScore": 3,
-      "eventId": "ev-c49ecb508b"
+      "translated": false,
+      "score": 5,
+      "ruleScore": 5,
+      "eventId": "ev-a5cbd3c298"
     },
     {
-      "id": "40ec6840d383d96e",
-      "title": "据报道，拉塞尔·布兰德因非法藏匿监狱而被捕，因为警卫突袭了强奸犯的牢房",
-      "originalTitle": "Russell Brand reportedly busted for illicit prison stash as guards raid rapist’s cell",
-      "summary": "布兰德本月早些时候提出上诉，希望推翻他的判决。",
-      "url": "https://pagesix.com/2026/12/31/celebrity-news/russell-brand-reportedly-busted-for-illicit-prison-stash/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F2006-itv-london-television-studios-152137316_6f841c.jpg",
+      "id": "e54cb718ae330189",
+      "title": "Divisive Bravo show ‘Small Town Trouble: Texas’ mysteriously yanked from streaming platforms days after season finale",
+      "originalTitle": null,
+      "summary": "The show sparked backlash for the casting of Aaryn Williams, who was involved in a racism scandal on \"Big Brother\" in 2013.",
+      "url": "https://pagesix.com/2027/01/01/entertainment/divisive-bravo-show-small-town-trouble-texas-pulled-from-streaming-platforms/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2027%2F01%2Ftexas-rodeo-rendezvous-episode-101-153461400.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
-      "contentLevel": "headline",
-      "publishedAt": "2027-01-01T02:22:42.000Z",
+      "contentLevel": "story",
+      "publishedAt": "2027-01-01T20:15:02.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -337,11 +373,11 @@
         "label": "单源爆料",
         "hint": "娱乐媒体爆料，未经其他媒体确认"
       },
-      "reversal": false,
-      "translated": true,
-      "score": 1,
-      "ruleScore": 1,
-      "eventId": "ev-1b6e03bc55"
+      "reversal": true,
+      "translated": false,
+      "score": 4,
+      "ruleScore": 4,
+      "eventId": "ev-af357013a0"
     }
   ]
 }
