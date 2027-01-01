@@ -1,10 +1,10 @@
 {
   "date": "2027-01-01",
-  "generatedAt": "2026-12-31T20:04:39.190Z",
+  "generatedAt": "2027-01-01T03:52:50.465Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 294,
-    "afterFilter": 56,
+    "totalCollected": 295,
+    "afterFilter": 60,
     "selected": 8,
     "domesticSelected": 5,
     "domesticRatio": 63,
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 1278
+        "ms": 3022
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 1290
+        "ms": 843
       },
       {
         "id": "weibo",
@@ -37,17 +37,17 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 833
+        "ms": 823
       },
       {
         "id": "pagesix",
         "name": "Page Six",
         "group": "overseas",
         "ok": true,
-        "count": 9,
+        "count": 8,
         "error": null,
         "httpStatus": 200,
-        "ms": 654
+        "ms": 585
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 727
+        "ms": 611
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 1056
+        "ms": 857
       },
       {
         "id": "bilibili-hot",
@@ -77,7 +77,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 930
+        "ms": 866
       },
       {
         "id": "hupu",
@@ -87,7 +87,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 938
+        "ms": 835
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 937
+        "ms": 880
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 1196
+        "ms": 1289
       }
     ],
     "ai": {
@@ -118,30 +118,66 @@
     "totalSources": 10
   },
   "mustEat": [
+    "0b0e37f75d128c52",
     "3e0d24b237514122",
-    "943de250e70c53a6",
-    "e0fdddfb03a01841"
+    "43287fcb3a59dab2"
   ],
   "sections": {
-    "life": [],
+    "life": [
+      "c98fb2959dd04a1c"
+    ],
     "romance": [
-      "373db6c79713e74b"
+      "43287fcb3a59dab2"
     ],
     "oddity": [
-      "943de250e70c53a6"
+      "3e0d24b237514122"
     ],
     "twist": [],
     "entertainment": [
       "611d55737e089da8"
     ],
     "overseas": [
-      "2e6c94a8df2ffa02",
-      "342cca3b162aa5b0",
-      "d1c7c997cd349007"
+      "347267acc69bd5d3",
+      "8555b32deb3405c2",
+      "40ec6840d383d96e"
     ]
   },
   "events": [],
   "items": [
+    {
+      "id": "0b0e37f75d128c52",
+      "title": "杭州的舔狗真的是有福啦",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/645057484.html",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2027-01-01T03:52:42.618Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 77,
+      "ruleScore": 77,
+      "eventId": "ev-229ae71d16"
+    },
     {
       "id": "3e0d24b237514122",
       "title": "巴西游客对比了去中国和欧洲旅行的感受，然后评论区的网友不干了，因为他眼中中国唯一输的方面居然是饮食。",
@@ -152,7 +188,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-31T20:04:33.599Z",
+      "publishedAt": "2027-01-01T03:52:42.618Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -177,16 +213,16 @@
       "eventId": "ev-d150c2ef3d"
     },
     {
-      "id": "943de250e70c53a6",
-      "title": "刘浩存一开口我惊呆了",
+      "id": "43287fcb3a59dab2",
+      "title": "ally黄思洋分手",
       "originalTitle": null,
       "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E6%B5%A9%E5%AD%98%E4%B8%80%E5%BC%80%E5%8F%A3%E6%88%91%E6%83%8A%E5%91%86%E4%BA%86%23&t=31&band_rank=21&Refer=top",
+      "url": "https://s.weibo.com/weibo?q=%23ally%E9%BB%84%E6%80%9D%E6%B4%8B%E5%88%86%E6%89%8B%23&t=31&band_rank=12&Refer=top",
       "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
+      "category": "romance",
+      "topicClass": "romance",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-31T20:04:33.489Z",
+      "publishedAt": "2027-01-01T03:52:42.600Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "weibo",
@@ -206,31 +242,31 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 70,
-      "ruleScore": 70,
-      "eventId": "ev-5cd00eb632"
+      "score": 71,
+      "ruleScore": 71,
+      "eventId": "ev-ed8b4851ac"
     },
     {
-      "id": "e0fdddfb03a01841",
-      "title": "球员去掉头发和胡子的照片，哪张你绷不住了？",
+      "id": "c98fb2959dd04a1c",
+      "title": "大学生对着楼下开强光手电 全网点赞",
       "originalTitle": null,
       "summary": "",
-      "url": "https://bbs.hupu.com/645019979.html",
+      "url": "https://m.baidu.com/s?word=%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%AF%B9%E7%9D%80%E6%A5%BC%E4%B8%8B%E5%BC%80%E5%BC%BA%E5%85%89%E6%89%8B%E7%94%B5+%E5%85%A8%E7%BD%91%E7%82%B9%E8%B5%9E&sa=fyb_news",
       "image": "",
-      "category": "oddity",
-      "topicClass": "oddity",
+      "category": "family",
+      "topicClass": "family",
       "contentLevel": "headline",
-      "publishedAt": "2026-12-31T20:04:33.599Z",
+      "publishedAt": "2027-01-01T03:52:44.763Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
+      "sourceId": "baidu",
+      "sourceName": "百度热搜",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "sourceHomepage": "https://top.baidu.com/board?tab=realtime",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "hupu"
+          "baidu"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -240,43 +276,9 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 67,
-      "ruleScore": 67,
-      "eventId": "ev-89e7fd618c"
-    },
-    {
-      "id": "373db6c79713e74b",
-      "title": "黑寡妇斯嘉丽约翰逊出轨离婚！",
-      "originalTitle": null,
-      "summary": "",
-      "url": "https://bbs.hupu.com/645059404.html",
-      "image": "",
-      "category": "romance",
-      "topicClass": "romance",
-      "contentLevel": "headline",
-      "publishedAt": "2026-12-31T20:04:33.599Z",
-      "timeBasis": "fetch",
-      "heat": 0,
-      "sourceId": "hupu",
-      "sourceName": "虎扑热帖",
-      "sourceGroup": "cn",
-      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
-      "fact": {
-        "platformCount": 1,
-        "platformSources": [
-          "hupu"
-        ],
-        "mediaCount": 0,
-        "mediaDomains": [],
-        "key": "platform",
-        "label": "平台热榜",
-        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
-      },
-      "reversal": false,
-      "translated": false,
-      "score": 57,
-      "ruleScore": 57,
-      "eventId": "ev-33a9d4b816"
+      "score": 61,
+      "ruleScore": 61,
+      "eventId": "ev-1c624d0563"
     },
     {
       "id": "611d55737e089da8",
@@ -288,7 +290,7 @@
       "category": "entertainment",
       "topicClass": "entertainment",
       "contentLevel": "story",
-      "publishedAt": "2026-12-31T20:04:33.599Z",
+      "publishedAt": "2027-01-01T03:52:42.618Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -313,16 +315,16 @@
       "eventId": "ev-a5de7dc27c"
     },
     {
-      "id": "2e6c94a8df2ffa02",
-      "title": "Andy Cohen Gets Engaged to Boyfriend Kevin Sobieski",
+      "id": "347267acc69bd5d3",
+      "title": "Kim Kardashian's SKIMS Sued Over Push-Up Bra That Allegedly Caused Burns",
       "originalTitle": null,
-      "summary": "Andy Cohen will soon be walking down the aisle ... because he just popped the question to his boyfriend, Kevin Sobieski -- and Kevin said yes! The Bravo star shared a pic from a tropical locale on Thursday ...",
-      "url": "https://www.tmz.com/2026/12/31/andy-cohen-engaged-to-kevin-sobieski/",
+      "summary": "2:54 PM PT -- A rep for SKIMS tells TMZ ... “The claims are completely without merit, and we look forward to presenting the facts and defending our reputation in the legal process.\" Kim Kardashian's SKIMS is facing a leg…",
+      "url": "https://www.tmz.com/2026/12/31/kim-kardashian-skims-bra-chemical-burn-lawsuit/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-31T17:27:22.000Z",
+      "publishedAt": "2026-12-31T22:08:23.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -344,19 +346,19 @@
       "translated": false,
       "score": 3,
       "ruleScore": 3,
-      "eventId": "ev-a9379882de"
+      "eventId": "ev-fed45d81de"
     },
     {
-      "id": "342cca3b162aa5b0",
-      "title": "Brandi Glanville Restarting OnlyFans As She Struggles to Pay Medical Bills",
+      "id": "8555b32deb3405c2",
+      "title": "'Love & Hip Hop' Star Brooke Valentine Suffered Heart Attack After Giving Birth to Twins",
       "originalTitle": null,
-      "summary": "Brandi Glanville is spending the holidays creating new risque content for her OnlyFans … to help cover her mounting medical bills, including a breast implant removal, TMZ has learned.",
-      "url": "https://www.tmz.com/2026/12/31/brandi-glanville-relaunches-onlyfans-to-pay-medical-bills/",
+      "summary": "\"Love & Hip Hop\" star Brooke Valentine suffered a heart attack just days after giving birth to twin boys ... according to her husband, Marcus Black, who's opening up about the terrifying medical ordeal.",
+      "url": "https://www.tmz.com/2026/12/31/brooke-valentine-suffered-heart-attack-after-giving-birth/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-31T19:30:17.000Z",
+      "publishedAt": "2027-01-01T00:45:55.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -378,19 +380,19 @@
       "translated": false,
       "score": 2,
       "ruleScore": 2,
-      "eventId": "ev-5f45e5f540"
+      "eventId": "ev-091bf07faa"
     },
     {
-      "id": "d1c7c997cd349007",
-      "title": "How to watch the ball drop on New Year’s Eve 2026: All the TV specials, performers and more",
+      "id": "40ec6840d383d96e",
+      "title": "Russell Brand reportedly busted for illicit prison stash as guards raid rapist’s cell",
       "originalTitle": null,
-      "summary": "Ryan Seacrest, Andy Cohen, Anderson Cooper and more are helping the world say goodbye to 2026 and hello to 2027.",
-      "url": "https://pagesix.com/2026/12/31/entertainment/how-to-watch-the-ball-drop-on-new-years-eve-2026/",
-      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fryan-seacrest-smiles-crowd-new-153328216_936d0a.jpg",
+      "summary": "Brand launched an appeal earlier this month in hopes of overturning his conviction.",
+      "url": "https://pagesix.com/2026/12/31/celebrity-news/russell-brand-reportedly-busted-for-illicit-prison-stash/",
+      "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F2006-itv-london-television-studios-152137316_6f841c.jpg",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2026-12-31T20:00:00.000Z",
+      "publishedAt": "2027-01-01T02:22:42.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "pagesix",
@@ -412,7 +414,7 @@
       "translated": false,
       "score": 1,
       "ruleScore": 1,
-      "eventId": "ev-a147ed73d4"
+      "eventId": "ev-1b6e03bc55"
     }
   ]
 }
