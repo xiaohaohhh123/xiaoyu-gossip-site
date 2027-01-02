@@ -1,13 +1,13 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T03:33:24.770Z",
+  "generatedAt": "2027-01-02T11:40:23.170Z",
   "timezone": "Asia/Shanghai",
   "meta": {
-    "totalCollected": 284,
-    "afterFilter": 51,
-    "selected": 6,
-    "domesticSelected": 3,
-    "domesticRatio": 50,
+    "totalCollected": 287,
+    "afterFilter": 55,
+    "selected": 9,
+    "domesticSelected": 6,
+    "domesticRatio": 67,
     "sources": [
       {
         "id": "baidu",
@@ -17,7 +17,7 @@
         "count": 51,
         "error": null,
         "httpStatus": 200,
-        "ms": 2746
+        "ms": 1251
       },
       {
         "id": "toutiao",
@@ -27,7 +27,7 @@
         "count": 50,
         "error": null,
         "httpStatus": 200,
-        "ms": 927
+        "ms": 1263
       },
       {
         "id": "weibo",
@@ -37,7 +37,7 @@
         "count": 29,
         "error": null,
         "httpStatus": 200,
-        "ms": 771
+        "ms": 917
       },
       {
         "id": "pagesix",
@@ -47,7 +47,7 @@
         "count": 10,
         "error": null,
         "httpStatus": 200,
-        "ms": 532
+        "ms": 648
       },
       {
         "id": "tmz",
@@ -57,7 +57,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 614
+        "ms": 768
       },
       {
         "id": "zhihu",
@@ -67,7 +67,7 @@
         "count": 20,
         "error": null,
         "httpStatus": 200,
-        "ms": 879
+        "ms": 994
       },
       {
         "id": "bilibili-hot",
@@ -77,17 +77,17 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 843
+        "ms": 962
       },
       {
         "id": "hupu",
         "name": "虎扑热帖",
         "group": "cn",
         "ok": true,
-        "count": 20,
+        "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 839
+        "ms": 961
       },
       {
         "id": "douyin",
@@ -97,7 +97,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 857
+        "ms": 975
       },
       {
         "id": "chinanews-society",
@@ -107,7 +107,7 @@
         "count": 30,
         "error": null,
         "httpStatus": 200,
-        "ms": 763
+        "ms": 1229
       }
     ],
     "ai": {
@@ -118,27 +118,67 @@
     "totalSources": 10
   },
   "mustEat": [
+    "9fc6984b3912af24",
     "f530523aa12cf8ad",
-    "8846e9dd1351daef"
+    "1c884be76a04b6d0"
   ],
   "sections": {
-    "life": [],
+    "life": [
+      "d60929503f99888f"
+    ],
     "romance": [
-      "1072feadffe1fed4"
+      "f530523aa12cf8ad",
+      "0b0e37f75d128c52"
     ],
     "oddity": [
       "e0fdddfb03a01841"
     ],
     "twist": [],
-    "entertainment": [],
+    "entertainment": [
+      "fc472aa8f11c5c7b"
+    ],
     "overseas": [
-      "8846e9dd1351daef",
-      "cea36dbd4817dbd6",
+      "1c884be76a04b6d0",
+      "8cbc2d4ac7618d7a",
       "c39a24f7d0255c84"
     ]
   },
   "events": [],
   "items": [
+    {
+      "id": "9fc6984b3912af24",
+      "title": "为什么抖音这么多要求双休的？",
+      "originalTitle": null,
+      "summary": "我是没想到连个双休也要上蹿下跳，找不到双休的工作不先反思自己能力不足，反而怪国家怪社会，这种人是不是典型的没有自知之明？",
+      "url": "https://bbs.hupu.com/645076758.html",
+      "image": "",
+      "category": "oddity",
+      "topicClass": "oddity",
+      "contentLevel": "story",
+      "publishedAt": "2027-01-02T11:40:18.185Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 81,
+      "ruleScore": 81,
+      "eventId": "ev-18158a92cb"
+    },
     {
       "id": "f530523aa12cf8ad",
       "title": "广州元旦结婚登记量创历年单日新高",
@@ -169,21 +209,21 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 83,
-      "ruleScore": 83,
+      "score": 80,
+      "ruleScore": 80,
       "eventId": "ev-2e143de22f"
     },
     {
-      "id": "8846e9dd1351daef",
-      "title": "比赛前，玫瑰碗球场发生严重洪水，视频中",
-      "originalTitle": "Wild Flooding at Rose Bowl Ahead of Game, On Video",
-      "summary": "一段新视频显示，在开赛前几个小时，玫瑰碗体育场外发生了严重的洪水。在视频中，可以看到周五早上，水从为电视媒体设置的户外集结区涌出。",
-      "url": "https://www.tmz.com/2027/01/01/rose-bowl-flooding-video/",
+      "id": "1c884be76a04b6d0",
+      "title": "Ryan Seacrest 和 Rita Ora 戒指将于 2027 年推出",
+      "originalTitle": "Ryan Seacrest and Rita Ora Ring In 2027",
+      "summary": "长发，别在意，因为现在是新年，同一位“迪克·克拉克的新年摇滚前夜”主持人由 Ryan Seacrest 和 Rita Ora 担任主角……你能找到我们对这两张图片所做的偷偷摸摸的切换吗？",
+      "url": "https://www.tmz.com/2027/01/02/ryan-seacrest-and-rita-ora-sneaky-switch-game/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2027-01-01T17:39:35.000Z",
+      "publishedAt": "2027-01-02T08:01:59.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -203,31 +243,31 @@
       },
       "reversal": false,
       "translated": true,
-      "score": 4,
-      "ruleScore": 4,
-      "eventId": "ev-55b2afabb4"
+      "score": 6,
+      "ruleScore": 6,
+      "eventId": "ev-3752a7160a"
     },
     {
-      "id": "1072feadffe1fed4",
-      "title": "D社曝朴宝英孔明恋爱",
+      "id": "d60929503f99888f",
+      "title": "为什么现在几乎没有一个物业能把物业费全收了?",
       "originalTitle": null,
       "summary": "",
-      "url": "https://s.weibo.com/weibo?q=%23D%E7%A4%BE%E6%9B%9D%E6%9C%B4%E5%AE%9D%E8%8B%B1%E5%AD%94%E6%98%8E%E6%81%8B%E7%88%B1%23&t=31&band_rank=12&Refer=top",
+      "url": "https://bbs.hupu.com/645054283.html",
       "image": "",
-      "category": "romance",
-      "topicClass": "romance",
+      "category": "family",
+      "topicClass": "family",
       "contentLevel": "headline",
-      "publishedAt": "2027-01-02T03:33:17.159Z",
+      "publishedAt": "2027-01-02T11:40:18.185Z",
       "timeBasis": "fetch",
       "heat": 0,
-      "sourceId": "weibo",
-      "sourceName": "微博热搜",
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
       "sourceGroup": "cn",
-      "sourceHomepage": "https://s.weibo.com/top/summary",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
       "fact": {
         "platformCount": 1,
         "platformSources": [
-          "weibo"
+          "hupu"
         ],
         "mediaCount": 0,
         "mediaDomains": [],
@@ -237,9 +277,43 @@
       },
       "reversal": false,
       "translated": false,
-      "score": 71,
-      "ruleScore": 71,
-      "eventId": "ev-63cd078674"
+      "score": 65,
+      "ruleScore": 65,
+      "eventId": "ev-602f40d5ec"
+    },
+    {
+      "id": "0b0e37f75d128c52",
+      "title": "杭州的舔狗真的是有福啦",
+      "originalTitle": null,
+      "summary": "",
+      "url": "https://bbs.hupu.com/645057484.html",
+      "image": "",
+      "category": "romance",
+      "topicClass": "romance",
+      "contentLevel": "headline",
+      "publishedAt": "2027-01-02T11:40:18.185Z",
+      "timeBasis": "fetch",
+      "heat": 0,
+      "sourceId": "hupu",
+      "sourceName": "虎扑热帖",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://bbs.hupu.com/topic-hot",
+      "fact": {
+        "platformCount": 1,
+        "platformSources": [
+          "hupu"
+        ],
+        "mediaCount": 0,
+        "mediaDomains": [],
+        "key": "platform",
+        "label": "平台热榜",
+        "hint": "仅出现在热榜，未经任何媒体核实，请以原文为准"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 77,
+      "ruleScore": 77,
+      "eventId": "ev-229ae71d16"
     },
     {
       "id": "e0fdddfb03a01841",
@@ -251,7 +325,7 @@
       "category": "oddity",
       "topicClass": "oddity",
       "contentLevel": "headline",
-      "publishedAt": "2027-01-02T03:33:17.230Z",
+      "publishedAt": "2027-01-02T11:40:18.185Z",
       "timeBasis": "fetch",
       "heat": 0,
       "sourceId": "hupu",
@@ -276,16 +350,50 @@
       "eventId": "ev-89e7fd618c"
     },
     {
-      "id": "cea36dbd4817dbd6",
-      "title": "2027 年，性感的银球坠落，索默·雷即将敲响！",
-      "originalTitle": "Sommer Ray Rings In 2027 As A Sexy Silver Ball Drop!",
-      "summary": "Sommer Ray 在 2027 年以极其性感的风格响起时，令人瞠目结舌！这位健身辣妹以令人眼花缭乱的造型在社交媒体上引人注目，证明她已经采取了所有正确的动作来让这个新年......",
-      "url": "https://www.tmz.com/2027/01/01/sommer-ray-hot-new-years-pictures/",
+      "id": "fc472aa8f11c5c7b",
+      "title": "弦声迎新年 琵琶造型舞台亮相无锡古运河畔",
+      "originalTitle": null,
+      "summary": "中新网无锡1月2日电 (孙权 唐娟)古运河畔，弦声迎新。2027年1月1日下午，无锡映月里龙头河水面，一个长约10米的琵琶造型舞台全新亮相。此前，长约9米、宽约3.3米的小提琴造型舞台于去年国庆期间出圈。如今，水上琵琶与水上小提琴一中一西、隔水相望，在无锡古运河畔“奏响”新年乐章，也让无锡“世界音乐之都”的城市底蕴更加可感。",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758984.shtml",
+      "image": "",
+      "category": "entertainment",
+      "topicClass": "entertainment",
+      "contentLevel": "story",
+      "publishedAt": "2027-01-02T08:46:03.000Z",
+      "timeBasis": "source",
+      "heat": 0,
+      "sourceId": "chinanews-society",
+      "sourceName": "中国新闻网·社会",
+      "sourceGroup": "cn",
+      "sourceHomepage": "https://www.chinanews.com.cn/society/",
+      "fact": {
+        "platformCount": 0,
+        "platformSources": [],
+        "mediaCount": 1,
+        "mediaDomains": [
+          "chinanews.com.cn"
+        ],
+        "key": "media",
+        "label": "单一媒体",
+        "hint": "一家媒体站点报道，未见其他媒体跟进"
+      },
+      "reversal": false,
+      "translated": false,
+      "score": 44,
+      "ruleScore": 44,
+      "eventId": "ev-638a8aa330"
+    },
+    {
+      "id": "8cbc2d4ac7618d7a",
+      "title": "Gabby Windey 36 岁生日最热门照片！",
+      "originalTitle": "Gabby Windey's Hottest Pics For 36th Birthday!",
+      "summary": "你们最好结束了，因为今天是 Gabby Windey 的 36 岁生日，我们有幸为您呈现她最热门的照片……所以坐下来，放松一下，让生日女孩给您带来惊喜！",
+      "url": "https://www.tmz.com/2027/01/02/gabby-windey-pictures-to-celebrate-her-birthday/",
       "image": "",
       "category": "overseas-ent",
       "topicClass": "overseas-ent",
       "contentLevel": "story",
-      "publishedAt": "2027-01-01T22:00:15.000Z",
+      "publishedAt": "2027-01-02T08:45:52.000Z",
       "timeBasis": "source",
       "heat": 0,
       "sourceId": "tmz",
@@ -305,9 +413,9 @@
       },
       "reversal": false,
       "translated": true,
-      "score": 3,
-      "ruleScore": 3,
-      "eventId": "ev-0266b9f85a"
+      "score": 5,
+      "ruleScore": 5,
+      "eventId": "ev-78be16d091"
     },
     {
       "id": "c39a24f7d0255c84",
